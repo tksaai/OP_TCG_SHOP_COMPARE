@@ -1,17 +1,14 @@
 {
   "schemaVersion": 1,
-  "savedAt": "2026-11-28T23:50:31.674Z",
-  "lease": {
-    "runId": "46238262566",
-    "until": "2026-11-30T09:30:13.083Z"
-  },
+  "savedAt": "2026-11-29T07:32:04.858Z",
+  "lease": null,
   "files": {
     ".cache/http/http.json": {
       "hosts": {
         "https://www.cardrush-op.jp": {
           "windowStart": 1795278199244.3254,
-          "count": 18,
-          "last": 1795909399316,
+          "count": 20,
+          "last": 1795937427298,
           "cooldown": 0,
           "requests": [
             1795852330642,
@@ -31,7 +28,9 @@
             1795909367818,
             1795909378670,
             1795909388785,
-            1795909399316
+            1795909399316,
+            1795937416453,
+            1795937427298
           ]
         },
         "https://yuyu-tei.jp": {
@@ -45,8 +44,8 @@
         },
         "https://fullahead-onepiece-cardgame.com": {
           "windowStart": 1795278199538.4387,
-          "count": 18,
-          "last": 1795909453005,
+          "count": 20,
+          "last": 1795937439217,
           "cooldown": 0,
           "requests": [
             1795852384115,
@@ -66,13 +65,15 @@
             1795909422126,
             1795909432508,
             1795909442869,
-            1795909453005
+            1795909453005,
+            1795937428500,
+            1795937439217
           ]
         },
         "https://www.tcg-raftel.com": {
           "windowStart": 1795278317648.9937,
-          "count": 18,
-          "last": 1795909506690,
+          "count": 20,
+          "last": 1795937450249,
           "cooldown": 1795326456696,
           "requests": [
             1795852438130,
@@ -92,13 +93,15 @@
             1795909475068,
             1795909485498,
             1795909496405,
-            1795909506690
+            1795909506690,
+            1795937440117,
+            1795937450249
           ]
         },
         "https://www.mercardop.jp": {
           "windowStart": 1795278318135.4165,
-          "count": 18,
-          "last": 1795909559414,
+          "count": 20,
+          "last": 1795937462158,
           "cooldown": 0,
           "requests": [
             1795852491192,
@@ -118,13 +121,15 @@
             1795909528179,
             1795909538634,
             1795909548981,
-            1795909559414
+            1795909559414,
+            1795937451158,
+            1795937462158
           ]
         },
         "https://www.torezamunet.com": {
           "windowStart": 1795278352515.5693,
-          "count": 18,
-          "last": 1795909612985,
+          "count": 20,
+          "last": 1795937473344,
           "cooldown": 0,
           "requests": [
             1795852547509,
@@ -144,13 +149,15 @@
             1795909581223,
             1795909592132,
             1795909602586,
-            1795909612985
+            1795909612985,
+            1795937463288,
+            1795937473344
           ]
         },
         "https://www.onehappy.co.jp": {
           "windowStart": 1795278352745.3442,
-          "count": 18,
-          "last": 1795909666010,
+          "count": 20,
+          "last": 1795937484436,
           "cooldown": 0,
           "requests": [
             1795852602389,
@@ -170,13 +177,15 @@
             1795909634907,
             1795909645630,
             1795909655637,
-            1795909666010
+            1795909666010,
+            1795937474224,
+            1795937484436
           ]
         },
         "https://tier-one-onepiece.jp": {
           "windowStart": 1795438381210,
-          "count": 18,
-          "last": 1795909719008,
+          "count": 20,
+          "last": 1795937496274,
           "cooldown": 0,
           "requests": [
             1795852656114,
@@ -196,13 +205,15 @@
             1795909687382,
             1795909698193,
             1795909708441,
-            1795909719008
+            1795909719008,
+            1795937485668,
+            1795937496274
           ]
         },
         "https://onepiece.fukufukutoreka.com": {
           "windowStart": 1795438435081,
-          "count": 18,
-          "last": 1795909773046,
+          "count": 20,
+          "last": 1795937508280,
           "cooldown": 0,
           "requests": [
             1795852709628,
@@ -222,13 +233,15 @@
             1795909741081,
             1795909751841,
             1795909762078,
-            1795909773046
+            1795909773046,
+            1795937497372,
+            1795937508280
           ]
         },
         "https://www.torecolo.jp": {
           "windowStart": 1795438476788,
-          "count": 18,
-          "last": 1795909826245,
+          "count": 20,
+          "last": 1795937519787,
           "cooldown": 0,
           "requests": [
             1795852762449,
@@ -248,13 +261,15 @@
             1795909794744,
             1795909805382,
             1795909815679,
-            1795909826245
+            1795909826245,
+            1795937509281,
+            1795937519787
           ]
         }
       },
       "pages": {
         "https://www.cardrush-op.jp/robots.txt": {
-          "checkedAt": 1795909348055,
+          "checkedAt": 1795937417319,
           "etag": null,
           "modified": null
         },
@@ -262,27 +277,27 @@
           "checkedAt": 1795278200251.3845
         },
         "https://fullahead-onepiece-cardgame.com/robots.txt": {
-          "checkedAt": 1795909401667,
+          "checkedAt": 1795937429151,
           "etag": null,
           "modified": null
         },
         "https://www.tcg-raftel.com/robots.txt": {
-          "checkedAt": 1795909455238,
+          "checkedAt": 1795937440794,
           "etag": null,
           "modified": null
         },
         "https://www.mercardop.jp/robots.txt": {
-          "checkedAt": 1795909508993,
+          "checkedAt": 1795937452428,
           "etag": null,
           "modified": null
         },
         "https://www.torezamunet.com/robots.txt": {
-          "checkedAt": 1795909561145,
+          "checkedAt": 1795937463976,
           "etag": null,
           "modified": null
         },
         "https://www.onehappy.co.jp/robots.txt": {
-          "checkedAt": 1795909615060,
+          "checkedAt": 1795937475671,
           "etag": null,
           "modified": null
         },
@@ -419,7 +434,7 @@
           "modified": null
         },
         "https://www.onehappy.co.jp/view/category/OP18_ALL": {
-          "checkedAt": 1795909625735,
+          "checkedAt": 1795937485641,
           "etag": null,
           "modified": null
         },
@@ -824,7 +839,7 @@
           "modified": null
         },
         "https://www.tcg-raftel.com/product-list?keyword=EB02-017": {
-          "checkedAt": 1795909465913,
+          "checkedAt": 1795937451093,
           "etag": null,
           "modified": null
         },
@@ -869,7 +884,7 @@
           "modified": null
         },
         "https://tier-one-onepiece.jp/robots.txt": {
-          "checkedAt": 1795909667352,
+          "checkedAt": 1795937486304,
           "etag": null,
           "modified": null
         },
@@ -894,12 +909,12 @@
           "modified": null
         },
         "https://tier-one-onepiece.jp/view/category/eb02": {
-          "checkedAt": 1795909678070,
+          "checkedAt": 1795937497322,
           "etag": null,
           "modified": null
         },
         "https://onepiece.fukufukutoreka.com/robots.txt": {
-          "checkedAt": 1795909720839,
+          "checkedAt": 1795937498030,
           "etag": "\"20-60bf51a87147d\"",
           "modified": "Fri, 08 Dec 2023 01:00:00 GMT"
         },
@@ -924,7 +939,7 @@
           "modified": null
         },
         "https://www.torecolo.jp/robots.txt": {
-          "checkedAt": 1795909774268,
+          "checkedAt": 1795937509934,
           "etag": "\"18f7afd44a7fdd1:0\"",
           "modified": "Sat, 28 Nov 2026 15:12:06 GMT"
         },
@@ -949,12 +964,12 @@
           "modified": null
         },
         "https://www.torecolo.jp/shop/c/c10732078/": {
-          "checkedAt": 1795909787013,
+          "checkedAt": 1795937522524,
           "etag": null,
           "modified": null
         },
         "https://www.cardrush-op.jp/product-list?keyword=EB02-017": {
-          "checkedAt": 1795909358767,
+          "checkedAt": 1795937428409,
           "etag": null,
           "modified": null
         },
@@ -979,7 +994,7 @@
           "modified": null
         },
         "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=EB02-017": {
-          "checkedAt": 1795909412680,
+          "checkedAt": 1795937440070,
           "etag": null,
           "modified": null
         },
@@ -999,7 +1014,7 @@
           "modified": null
         },
         "https://www.mercardop.jp/product-list?keyword=EB02-017": {
-          "checkedAt": 1795909519162,
+          "checkedAt": 1795937463237,
           "etag": null,
           "modified": null
         },
@@ -1029,7 +1044,7 @@
           "modified": null
         },
         "https://www.torezamunet.com/product-list?keyword=OP09-078": {
-          "checkedAt": 1795909571316,
+          "checkedAt": 1795937474201,
           "etag": null,
           "modified": null
         },
@@ -1079,7 +1094,7 @@
           "modified": null
         },
         "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017": {
-          "checkedAt": 1795909731905,
+          "checkedAt": 1795937509249,
           "etag": null,
           "modified": null
         },
@@ -19189,8 +19204,258 @@
       },
       "https://www.onehappy.co.jp/view/category/OP18_ALL": {
         "shopId": "onehappy",
-        "observedAt": "2026-11-28T23:47:05.735Z",
+        "observedAt": "2026-11-29T07:31:25.641Z",
         "offers": [
+          {
+            "title": "Mr.5＆ミス・バレンタイン「UC」(青)[OP18-052]",
+            "model": "",
+            "price": 80,
+            "stock": "in",
+            "stockQuantity": 31,
+            "url": "https://www.onehappy.co.jp/view/item/000000007328?category_page_id=OP18_ALL",
+            "productId": "000000007328",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "クエ～ッ!!!「R」(赤)[OP18-019]",
+            "model": "",
+            "price": 30,
+            "stock": "in",
+            "stockQuantity": 55,
+            "url": "https://www.onehappy.co.jp/view/item/000000007295?category_page_id=OP18_ALL",
+            "productId": "000000007295",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "チャカ「R」(赤)[OP18-008]",
+            "model": "",
+            "price": 30,
+            "stock": "in",
+            "stockQuantity": 28,
+            "url": "https://www.onehappy.co.jp/view/item/000000007284?category_page_id=OP18_ALL",
+            "productId": "000000007284",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "海ネコ「C」(赤)[OP18-003]",
+            "model": "",
+            "price": 30,
+            "stock": "in",
+            "stockQuantity": 44,
+            "url": "https://www.onehappy.co.jp/view/item/000000007279?category_page_id=OP18_ALL",
+            "productId": "000000007279",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "Ｆ-ワニ「C」(青)[OP18-043]",
+            "model": "",
+            "price": 30,
+            "stock": "in",
+            "stockQuantity": 30,
+            "url": "https://www.onehappy.co.jp/view/item/000000007319?category_page_id=OP18_ALL",
+            "productId": "000000007319",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "トニートニー・チョッパー「UC」(赤)[OP18-010]",
+            "model": "",
+            "price": 30,
+            "stock": "in",
+            "stockQuantity": 33,
+            "url": "https://www.onehappy.co.jp/view/item/000000007286?category_page_id=OP18_ALL",
+            "productId": "000000007286",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "超カルガモ部隊「R」(赤)[OP18-009]",
+            "model": "",
+            "price": 30,
+            "stock": "in",
+            "stockQuantity": 51,
+            "url": "https://www.onehappy.co.jp/view/item/000000007285?category_page_id=OP18_ALL",
+            "productId": "000000007285",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "カルー「R」(赤)[OP18-004]",
+            "model": "",
+            "price": 80,
+            "stock": "in",
+            "stockQuantity": 24,
+            "url": "https://www.onehappy.co.jp/view/item/000000007280?category_page_id=OP18_ALL",
+            "productId": "000000007280",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "ネフェルタリ・ビビ「SR」(赤)[OP18-011]",
+            "model": "",
+            "price": 180,
+            "stock": "in",
+            "stockQuantity": 4,
+            "url": "https://www.onehappy.co.jp/view/item/000000007287?category_page_id=OP18_ALL",
+            "productId": "000000007287",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "マツゲ「UC」(赤)[OP18-015]",
+            "model": "",
+            "price": 30,
+            "stock": "in",
+            "stockQuantity": 38,
+            "url": "https://www.onehappy.co.jp/view/item/000000007291?category_page_id=OP18_ALL",
+            "productId": "000000007291",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "イガラム「UC」(赤)[OP18-002]",
+            "model": "",
+            "price": 80,
+            "stock": "in",
+            "stockQuantity": 20,
+            "url": "https://www.onehappy.co.jp/view/item/000000007278?category_page_id=OP18_ALL",
+            "productId": "000000007278",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "カルー「L」(赤/青)[OP18-001]",
+            "model": "",
+            "price": 30,
+            "stock": "in",
+            "stockQuantity": 45,
+            "url": "https://www.onehappy.co.jp/view/item/000000007277?category_page_id=OP18_ALL",
+            "productId": "000000007277",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "五芒星「UC」(黒)[OP18-097]",
+            "model": "",
+            "price": 180,
+            "stock": "in",
+            "stockQuantity": 57,
+            "url": "https://www.onehappy.co.jp/view/item/000000007375?category_page_id=OP18_ALL",
+            "productId": "000000007375",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "呼ぶぞ「R」(黒)[OP18-096]",
+            "model": "",
+            "price": 180,
+            "stock": "in",
+            "stockQuantity": 14,
+            "url": "https://www.onehappy.co.jp/view/item/000000007374?category_page_id=OP18_ALL",
+            "productId": "000000007374",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "遅刻だ遅刻ゥ～!!「UC」(黒)[OP18-095]",
+            "model": "",
+            "price": 180,
+            "stock": "in",
+            "stockQuantity": 27,
+            "url": "https://www.onehappy.co.jp/view/item/000000007373?category_page_id=OP18_ALL",
+            "productId": "000000007373",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "【絵柄:右】MMA「R」(黒)[OP18-093]",
+            "model": "",
+            "price": 80,
+            "stock": "in",
+            "stockQuantity": 123,
+            "url": "https://www.onehappy.co.jp/view/item/000000007371?category_page_id=OP18_ALL",
+            "productId": "000000007371",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "【絵柄:中央】MMA「R」(黒)[OP18-093]",
+            "model": "",
+            "price": 80,
+            "stock": "in",
+            "stockQuantity": 136,
+            "url": "https://www.onehappy.co.jp/view/item/000000007370?category_page_id=OP18_ALL",
+            "productId": "000000007370",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "【絵柄:左】MMA「R」(黒)[OP18-093]",
+            "model": "",
+            "price": 80,
+            "stock": "in",
+            "stockQuantity": 144,
+            "url": "https://www.onehappy.co.jp/view/item/000000007369?category_page_id=OP18_ALL",
+            "productId": "000000007369",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "ソマーズ聖「R」(黒)[OP18-088]",
+            "model": "",
+            "price": 120,
+            "stock": "in",
+            "stockQuantity": 27,
+            "url": "https://www.onehappy.co.jp/view/item/000000007364?category_page_id=OP18_ALL",
+            "productId": "000000007364",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "キリンガム聖「R」(黒)[OP18-083]",
+            "model": "",
+            "price": 180,
+            "stock": "in",
+            "stockQuantity": 19,
+            "url": "https://www.onehappy.co.jp/view/item/000000007359?category_page_id=OP18_ALL",
+            "productId": "000000007359",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "キリンガム聖「UC」(紫)[OP18-064]",
+            "model": "",
+            "price": 120,
+            "stock": "in",
+            "stockQuantity": 2,
+            "url": "https://www.onehappy.co.jp/view/item/000000007340?category_page_id=OP18_ALL",
+            "productId": "000000007340",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "ケルベロス「UC」(黒)[OP18-085]",
+            "model": "",
+            "price": 180,
+            "stock": "in",
+            "stockQuantity": 23,
+            "url": "https://www.onehappy.co.jp/view/item/000000007361?category_page_id=OP18_ALL",
+            "productId": "000000007361",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "軍子宮「L」(紫/黒)[OP18-060]",
+            "model": "",
+            "price": 50,
+            "stock": "in",
+            "stockQuantity": 56,
+            "url": "https://www.onehappy.co.jp/view/item/000000007336?category_page_id=OP18_ALL",
+            "productId": "000000007336",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "〈OP-18収録〉【パラレル】ロキ「SEC」(黒)[OP17-119]",
+            "model": "",
+            "price": 1480,
+            "stock": "in",
+            "stockQuantity": 1,
+            "url": "https://www.onehappy.co.jp/view/item/000000007398?category_page_id=OP18_ALL",
+            "productId": "000000007398",
+            "sourceSeries": "OP18"
+          },
+          {
+            "title": "軍子宮「SR」(紫)[OP18-065]",
+            "model": "",
+            "price": 420,
+            "stock": "in",
+            "stockQuantity": 17,
+            "url": "https://www.onehappy.co.jp/view/item/000000007341?category_page_id=OP18_ALL",
+            "productId": "000000007341",
+            "sourceSeries": "OP18"
+          },
           {
             "title": "カリファ「SR」(黄)[OP18-100]",
             "model": "",
@@ -19202,16 +19467,6 @@
             "sourceSeries": "OP18"
           },
           {
-            "title": "ネフェルタリ・ビビ「SR」(赤)[OP18-011]",
-            "model": "",
-            "price": 180,
-            "stock": "in",
-            "stockQuantity": 10,
-            "url": "https://www.onehappy.co.jp/view/item/000000007287?category_page_id=OP18_ALL",
-            "productId": "000000007287",
-            "sourceSeries": "OP18"
-          },
-          {
             "title": "〈OP-18収録〉【SP】リリス「R」(黄)[OP13-113]",
             "model": "",
             "price": 4980,
@@ -19219,16 +19474,6 @@
             "stockQuantity": 1,
             "url": "https://www.onehappy.co.jp/view/item/000000007431?category_page_id=OP18_ALL",
             "productId": "000000007431",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "軍子宮「SR」(紫)[OP18-065]",
-            "model": "",
-            "price": 420,
-            "stock": "in",
-            "stockQuantity": 16,
-            "url": "https://www.onehappy.co.jp/view/item/000000007341?category_page_id=OP18_ALL",
-            "productId": "000000007341",
             "sourceSeries": "OP18"
           },
           {
@@ -19252,76 +19497,6 @@
             "sourceSeries": "OP18"
           },
           {
-            "title": "五芒星「UC」(黒)[OP18-097]",
-            "model": "",
-            "price": 180,
-            "stock": "in",
-            "stockQuantity": 61,
-            "url": "https://www.onehappy.co.jp/view/item/000000007375?category_page_id=OP18_ALL",
-            "productId": "000000007375",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "遅刻だ遅刻ゥ～!!「UC」(黒)[OP18-095]",
-            "model": "",
-            "price": 180,
-            "stock": "in",
-            "stockQuantity": 31,
-            "url": "https://www.onehappy.co.jp/view/item/000000007373?category_page_id=OP18_ALL",
-            "productId": "000000007373",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "【絵柄:右】MMA「R」(黒)[OP18-093]",
-            "model": "",
-            "price": 80,
-            "stock": "in",
-            "stockQuantity": 125,
-            "url": "https://www.onehappy.co.jp/view/item/000000007371?category_page_id=OP18_ALL",
-            "productId": "000000007371",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "【絵柄:中央】MMA「R」(黒)[OP18-093]",
-            "model": "",
-            "price": 80,
-            "stock": "in",
-            "stockQuantity": 138,
-            "url": "https://www.onehappy.co.jp/view/item/000000007370?category_page_id=OP18_ALL",
-            "productId": "000000007370",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "【絵柄:左】MMA「R」(黒)[OP18-093]",
-            "model": "",
-            "price": 80,
-            "stock": "in",
-            "stockQuantity": 146,
-            "url": "https://www.onehappy.co.jp/view/item/000000007369?category_page_id=OP18_ALL",
-            "productId": "000000007369",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "ソマーズ聖「R」(黒)[OP18-088]",
-            "model": "",
-            "price": 120,
-            "stock": "in",
-            "stockQuantity": 32,
-            "url": "https://www.onehappy.co.jp/view/item/000000007364?category_page_id=OP18_ALL",
-            "productId": "000000007364",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "ケルベロス「UC」(黒)[OP18-085]",
-            "model": "",
-            "price": 180,
-            "stock": "in",
-            "stockQuantity": 27,
-            "url": "https://www.onehappy.co.jp/view/item/000000007361?category_page_id=OP18_ALL",
-            "productId": "000000007361",
-            "sourceSeries": "OP18"
-          },
-          {
             "title": "軍子宮「SR」(黒)[OP18-084]",
             "model": "",
             "price": 520,
@@ -19329,26 +19504,6 @@
             "stockQuantity": 4,
             "url": "https://www.onehappy.co.jp/view/item/000000007360?category_page_id=OP18_ALL",
             "productId": "000000007360",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "キリンガム聖「R」(黒)[OP18-083]",
-            "model": "",
-            "price": 180,
-            "stock": "in",
-            "stockQuantity": 23,
-            "url": "https://www.onehappy.co.jp/view/item/000000007359?category_page_id=OP18_ALL",
-            "productId": "000000007359",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "キリンガム聖「UC」(紫)[OP18-064]",
-            "model": "",
-            "price": 120,
-            "stock": "in",
-            "stockQuantity": 8,
-            "url": "https://www.onehappy.co.jp/view/item/000000007340?category_page_id=OP18_ALL",
-            "productId": "000000007340",
             "sourceSeries": "OP18"
           },
           {
@@ -19382,16 +19537,6 @@
             "sourceSeries": "OP18"
           },
           {
-            "title": "フランキー「SR」(緑)[OP18-034]",
-            "model": "",
-            "price": 220,
-            "stock": "in",
-            "stockQuantity": 6,
-            "url": "https://www.onehappy.co.jp/view/item/000000007310?category_page_id=OP18_ALL",
-            "productId": "000000007310",
-            "sourceSeries": "OP18"
-          },
-          {
             "title": "Mr.1＆ミス・ダブルフィンガー「SR」(青)[OP18-048]",
             "model": "",
             "price": 180,
@@ -19406,7 +19551,7 @@
             "model": "",
             "price": 120,
             "stock": "in",
-            "stockQuantity": 18,
+            "stockQuantity": 14,
             "url": "https://www.onehappy.co.jp/view/item/000000007337?category_page_id=OP18_ALL",
             "productId": "000000007337",
             "sourceSeries": "OP18"
@@ -19422,31 +19567,11 @@
             "sourceSeries": "OP18"
           },
           {
-            "title": "呼ぶぞ「R」(黒)[OP18-096]",
-            "model": "",
-            "price": 180,
-            "stock": "in",
-            "stockQuantity": 22,
-            "url": "https://www.onehappy.co.jp/view/item/000000007374?category_page_id=OP18_ALL",
-            "productId": "000000007374",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "軍子宮「L」(紫/黒)[OP18-060]",
-            "model": "",
-            "price": 50,
-            "stock": "in",
-            "stockQuantity": 57,
-            "url": "https://www.onehappy.co.jp/view/item/000000007336?category_page_id=OP18_ALL",
-            "productId": "000000007336",
-            "sourceSeries": "OP18"
-          },
-          {
             "title": "【パラレル】アイスバーグ「SR」(紫)[OP18-061]",
             "model": "",
             "price": 1000,
             "stock": "in",
-            "stockQuantity": 11,
+            "stockQuantity": 7,
             "url": "https://www.onehappy.co.jp/view/item/000000007415?category_page_id=OP18_ALL",
             "productId": "000000007415",
             "sourceSeries": "OP18"
@@ -19549,126 +19674,6 @@
             "stockQuantity": 40,
             "url": "https://www.onehappy.co.jp/view/item/000000007381?category_page_id=OP18_ALL",
             "productId": "000000007381",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "フクロウ「UC」(黄)[OP18-109]",
-            "model": "",
-            "price": 80,
-            "stock": "in",
-            "stockQuantity": 19,
-            "url": "https://www.onehappy.co.jp/view/item/000000007387?category_page_id=OP18_ALL",
-            "productId": "000000007387",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "ブルーノ「R」(黄)[OP18-110]",
-            "model": "",
-            "price": 80,
-            "stock": "in",
-            "stockQuantity": 40,
-            "url": "https://www.onehappy.co.jp/view/item/000000007388?category_page_id=OP18_ALL",
-            "productId": "000000007388",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "スパンダム「R」(黄)[OP18-105]",
-            "model": "",
-            "price": 80,
-            "stock": "in",
-            "stockQuantity": 50,
-            "url": "https://www.onehappy.co.jp/view/item/000000007383?category_page_id=OP18_ALL",
-            "productId": "000000007383",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "スパンダム「L」(黒/黄)[OP18-079]",
-            "model": "",
-            "price": 30,
-            "stock": "in",
-            "stockQuantity": 33,
-            "url": "https://www.onehappy.co.jp/view/item/000000007355?category_page_id=OP18_ALL",
-            "productId": "000000007355",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "ロロノア・ゾロ「UC」(黒)[OP18-092]",
-            "model": "",
-            "price": 80,
-            "stock": "in",
-            "stockQuantity": 59,
-            "url": "https://www.onehappy.co.jp/view/item/000000007368?category_page_id=OP18_ALL",
-            "productId": "000000007368",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "フランキー一家「R」(紫)[OP18-072]",
-            "model": "",
-            "price": 80,
-            "stock": "in",
-            "stockQuantity": 27,
-            "url": "https://www.onehappy.co.jp/view/item/000000007348?category_page_id=OP18_ALL",
-            "productId": "000000007348",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "トム「R」(紫)[OP18-070]",
-            "model": "",
-            "price": 30,
-            "stock": "in",
-            "stockQuantity": 47,
-            "url": "https://www.onehappy.co.jp/view/item/000000007346?category_page_id=OP18_ALL",
-            "productId": "000000007346",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "おれの造ったその船に乗ってってくれねェか!!!?「R」(紫)[OP18-074]",
-            "model": "",
-            "price": 50,
-            "stock": "in",
-            "stockQuantity": 44,
-            "url": "https://www.onehappy.co.jp/view/item/000000007350?category_page_id=OP18_ALL",
-            "productId": "000000007350",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "武運を祈る「R」(青)[OP18-059]",
-            "model": "",
-            "price": 120,
-            "stock": "in",
-            "stockQuantity": 28,
-            "url": "https://www.onehappy.co.jp/view/item/000000007335?category_page_id=OP18_ALL",
-            "productId": "000000007335",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "Mr.2・ボン・クレー(ベンサム)「R」(青)[OP18-049]",
-            "model": "",
-            "price": 120,
-            "stock": "in",
-            "stockQuantity": 30,
-            "url": "https://www.onehappy.co.jp/view/item/000000007325?category_page_id=OP18_ALL",
-            "productId": "000000007325",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "Mr.3＆ミス・ゴールデンウィーク「R」(青)[OP18-050]",
-            "model": "",
-            "price": 120,
-            "stock": "in",
-            "stockQuantity": 42,
-            "url": "https://www.onehappy.co.jp/view/item/000000007326?category_page_id=OP18_ALL",
-            "productId": "000000007326",
-            "sourceSeries": "OP18"
-          },
-          {
-            "title": "ゾロ＆そげキング「R」(緑)[OP18-027]",
-            "model": "",
-            "price": 120,
-            "stock": "in",
-            "stockQuantity": 73,
-            "url": "https://www.onehappy.co.jp/view/item/000000007303?category_page_id=OP18_ALL",
-            "productId": "000000007303",
             "sourceSeries": "OP18"
           }
         ]
@@ -64108,7 +64113,7 @@
       },
       "https://www.tcg-raftel.com/product-list?keyword=EB02-017": {
         "shopId": "raftel",
-        "observedAt": "2026-11-28T23:44:25.913Z",
+        "observedAt": "2026-11-29T07:30:51.093Z",
         "offers": [
           {
             "title": "ナミ 【R】【緑】【 EB02-017",
@@ -69746,7 +69751,7 @@
       },
       "https://tier-one-onepiece.jp/view/category/eb02": {
         "shopId": "tierone",
-        "observedAt": "2026-11-28T23:47:58.070Z",
+        "observedAt": "2026-11-29T07:31:37.322Z",
         "offers": [
           {
             "title": "【L】サボ（スペシャル）《OP05-001》",
@@ -74484,7 +74489,7 @@
       },
       "https://www.torecolo.jp/shop/c/c10732078/": {
         "shopId": "torecolo",
-        "observedAt": "2026-11-28T23:49:47.013Z",
+        "observedAt": "2026-11-29T07:32:02.524Z",
         "offers": [
           {
             "title": "モンキー・Ｄ・ルフィ【】（商品状態・中古良品）",
@@ -74594,17 +74599,6 @@
             "stockQuantity": 2,
             "forceUnverified": true,
             "productId": "/shop/g/gOPEB02-020R/",
-            "sourceSeries": "EB02"
-          },
-          {
-            "title": "ナミ【】（商品状態・中古良品）",
-            "model": "OPEB02-017R",
-            "price": 320,
-            "url": "https://www.torecolo.jp/shop/g/gOPEB02-017R/",
-            "stock": "in",
-            "stockQuantity": 2,
-            "forceUnverified": true,
-            "productId": "/shop/g/gOPEB02-017R/",
             "sourceSeries": "EB02"
           },
           {
@@ -75046,7 +75040,7 @@
             "price": 280,
             "url": "https://www.torecolo.jp/shop/g/gOPEB02-061SEC-K/",
             "stock": "in",
-            "stockQuantity": 31,
+            "stockQuantity": 29,
             "forceUnverified": true,
             "conditionHint": "damaged",
             "productId": "/shop/g/gOPEB02-061SEC-K/",
@@ -75062,12 +75056,23 @@
             "forceUnverified": true,
             "productId": "/shop/g/gOPEB02-026SR/",
             "sourceSeries": "EB02"
+          },
+          {
+            "title": "ナミ[パラレル][フルアート]【】（商品状態・中古良品）",
+            "model": "OPEB02-017R1",
+            "price": 3980,
+            "url": "https://www.torecolo.jp/shop/g/gOPEB02-017R1/",
+            "stock": "in",
+            "stockQuantity": 2,
+            "forceUnverified": true,
+            "productId": "/shop/g/gOPEB02-017R1/",
+            "sourceSeries": "EB02"
           }
         ]
       },
       "https://www.cardrush-op.jp/product-list?keyword=EB02-017": {
         "shopId": "cardrush",
-        "observedAt": "2026-11-28T23:42:38.767Z",
+        "observedAt": "2026-11-29T07:30:28.409Z",
         "offers": [
           {
             "title": "ナミ(漫画絵)【R】{ EB02-017",
@@ -75075,7 +75080,7 @@
             "price": 3980,
             "url": "https://www.cardrush-op.jp/product/9314",
             "stock": "in",
-            "stockQuantity": 13,
+            "stockQuantity": 5,
             "productId": "9314"
           },
           {
@@ -75084,7 +75089,7 @@
             "price": 780,
             "url": "https://www.cardrush-op.jp/product/7081",
             "stock": "in",
-            "stockQuantity": 22,
+            "stockQuantity": 19,
             "productId": "7081"
           },
           {
@@ -77379,7 +77384,7 @@
       },
       "https://www.mercardop.jp/product-list?keyword=EB02-017": {
         "shopId": "mercard",
-        "observedAt": "2026-11-28T23:45:19.162Z",
+        "observedAt": "2026-11-29T07:31:03.237Z",
         "offers": [
           {
             "title": "ナミ【プロモ】《緑》",
@@ -78810,7 +78815,7 @@
       },
       "https://www.torezamunet.com/product-list?keyword=OP09-078": {
         "shopId": "samurai",
-        "observedAt": "2026-11-28T23:46:11.316Z",
+        "observedAt": "2026-11-29T07:31:14.201Z",
         "offers": [
           {
             "title": "ゴムゴムの巨人(R)( OP09-078",
@@ -82486,7 +82491,7 @@
       },
       "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017": {
         "shopId": "fukufuku",
-        "observedAt": "2026-11-28T23:48:51.905Z",
+        "observedAt": "2026-11-29T07:31:49.249Z",
         "offers": [
           {
             "title": "ナミ(原作絵)【プロモ】【R】【EB02-017】",
@@ -116771,6 +116776,8 @@
     },
     ".cache/queues.json": {
       "cardrush": [
+        "https://www.cardrush-op.jp/product-list?keyword=P-003",
+        "https://www.cardrush-op.jp/product-list?keyword=OP18-021",
         "https://www.cardrush-op.jp/product-list?page=137",
         "https://www.cardrush-op.jp/product-list?page=138",
         "https://www.cardrush-op.jp/product-list?page=139",
@@ -116873,11 +116880,10 @@
         "https://www.cardrush-op.jp/product-list?page=152",
         "https://www.cardrush-op.jp/product-list?keyword=PRB01-001",
         "https://www.cardrush-op.jp/product-list?page=147",
-        "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-        "https://www.cardrush-op.jp/product-list?keyword=OP09-078",
         "https://www.cardrush-op.jp/product-list?keyword=ST03-001",
-        "https://www.cardrush-op.jp/product-list?keyword=OP18-021",
-        "https://www.cardrush-op.jp/product-list?page=142"
+        "https://www.cardrush-op.jp/product-list?page=142",
+        "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
+        "https://www.cardrush-op.jp/product-list?keyword=OP09-078"
       ],
       "yuyutei": [
         "https://yuyu-tei.jp/sell/opc/s/search?search_word=OP09-078",
@@ -116905,6 +116911,8 @@
         "https://yuyu-tei.jp/sell/opc/s/search?search_word=EB02-017"
       ],
       "fullahead": [
+        "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=P-003",
+        "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=OP18-021",
         "https://fullahead-onepiece-cardgame.com/shopbrand/onepiece/page78/recommend/",
         "https://fullahead-onepiece-cardgame.com/shopbrand/onepiece/page79/recommend/",
         "https://fullahead-onepiece-cardgame.com/shopbrand/onepiece/page75/recommend/",
@@ -117003,13 +117011,14 @@
         "https://fullahead-onepiece-cardgame.com/shopbrand/onepiece/page68/recommend/",
         "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=PRB01-001",
         "https://fullahead-onepiece-cardgame.com/shopbrand/onepiece/page72/recommend/",
-        "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=EB02-017",
-        "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=OP09-078",
         "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=ST03-001",
-        "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=OP18-021",
-        "https://fullahead-onepiece-cardgame.com/shopbrand/onepiece/page74/recommend/"
+        "https://fullahead-onepiece-cardgame.com/shopbrand/onepiece/page74/recommend/",
+        "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=EB02-017",
+        "https://fullahead-onepiece-cardgame.com/shop/shopbrand.html?search=OP09-078"
       ],
       "raftel": [
+        "https://www.tcg-raftel.com/product-list?keyword=P-003",
+        "https://www.tcg-raftel.com/product-list?keyword=OP18-021",
         "https://www.tcg-raftel.com/product-list?page=3",
         "https://www.tcg-raftel.com/product-list?page=189",
         "https://www.tcg-raftel.com/product-list/223",
@@ -117042,13 +117051,14 @@
         "https://www.tcg-raftel.com/product-list/402?page=3",
         "https://www.tcg-raftel.com/product-list?keyword=PRB01-001",
         "https://www.tcg-raftel.com/product-list",
-        "https://www.tcg-raftel.com/product-list?keyword=EB02-017",
-        "https://www.tcg-raftel.com/product-list?keyword=OP09-078",
         "https://www.tcg-raftel.com/product-list?keyword=ST03-001",
-        "https://www.tcg-raftel.com/product-list?keyword=OP18-021",
-        "https://www.tcg-raftel.com/product-list?page=2"
+        "https://www.tcg-raftel.com/product-list?page=2",
+        "https://www.tcg-raftel.com/product-list?keyword=EB02-017",
+        "https://www.tcg-raftel.com/product-list?keyword=OP09-078"
       ],
       "mercard": [
+        "https://www.mercardop.jp/product-list?keyword=P-003",
+        "https://www.mercardop.jp/product-list?keyword=OP18-021",
         "https://www.mercardop.jp/product-list?page=6",
         "https://www.mercardop.jp/product-list?page=7",
         "https://www.mercardop.jp/product-list?page=8",
@@ -117084,13 +117094,14 @@
         "https://www.mercardop.jp/product-list?page=3",
         "https://www.mercardop.jp/product-list?keyword=PRB01-001",
         "https://www.mercardop.jp/product-list?page=4",
-        "https://www.mercardop.jp/product-list?keyword=EB02-017",
-        "https://www.mercardop.jp/product-list?keyword=OP09-078",
         "https://www.mercardop.jp/product-list?keyword=ST03-001",
-        "https://www.mercardop.jp/product-list?keyword=OP18-021",
-        "https://www.mercardop.jp/product-list?page=5"
+        "https://www.mercardop.jp/product-list?page=5",
+        "https://www.mercardop.jp/product-list?keyword=EB02-017",
+        "https://www.mercardop.jp/product-list?keyword=OP09-078"
       ],
       "samurai": [
+        "https://www.torezamunet.com/product-list?keyword=P-003",
+        "https://www.torezamunet.com/product-list?keyword=EB02-017",
         "https://www.torezamunet.com/product-list/691",
         "https://www.torezamunet.com/product-list/691?page=2",
         "https://www.torezamunet.com/product-list/691?page=3",
@@ -117139,13 +117150,13 @@
         "https://www.torezamunet.com/product-list/686?page=2",
         "https://www.torezamunet.com/product-list?keyword=PRB01-001",
         "https://www.torezamunet.com/product-list/686?page=3",
-        "https://www.torezamunet.com/product-list?keyword=OP09-078",
-        "https://www.torezamunet.com/product-list?keyword=OP18-021",
         "https://www.torezamunet.com/product-list?keyword=ST03-001",
-        "https://www.torezamunet.com/product-list?keyword=EB02-017",
-        "https://www.torezamunet.com/product-list/686"
+        "https://www.torezamunet.com/product-list/686",
+        "https://www.torezamunet.com/product-list?keyword=OP09-078",
+        "https://www.torezamunet.com/product-list?keyword=OP18-021"
       ],
       "onehappy": [
+        "https://www.onehappy.co.jp/view/category/ct219",
         "https://www.onehappy.co.jp/view/category/ct219?page=3",
         "https://www.onehappy.co.jp/view/category/ct219?page=4",
         "https://www.onehappy.co.jp/view/category/ct219?page=5",
@@ -117158,13 +117169,13 @@
         "https://www.onehappy.co.jp/view/category/ct689?page=3",
         "https://www.onehappy.co.jp/view/category/ct689?page=4",
         "https://www.onehappy.co.jp/view/category/ct689",
-        "https://www.onehappy.co.jp/view/category/OP18_ALL",
-        "https://www.onehappy.co.jp/view/category/ct263",
-        "https://www.onehappy.co.jp/view/category/ct219",
         "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-        "https://www.onehappy.co.jp/view/category/ct219?page=2"
+        "https://www.onehappy.co.jp/view/category/ct219?page=2",
+        "https://www.onehappy.co.jp/view/category/OP18_ALL",
+        "https://www.onehappy.co.jp/view/category/ct263"
       ],
       "tierone": [
+        "https://tier-one-onepiece.jp/view/category/op18",
         "https://tier-one-onepiece.jp/view/category/op09?page=2",
         "https://tier-one-onepiece.jp/view/category/op09?page=3",
         "https://tier-one-onepiece.jp/view/category/op09?page=4",
@@ -117172,13 +117183,14 @@
         "https://tier-one-onepiece.jp/view/category/eb02?page=2",
         "https://tier-one-onepiece.jp/view/category/eb02?page=3",
         "https://tier-one-onepiece.jp/view/category/op18?page=2",
-        "https://tier-one-onepiece.jp/view/category/eb02",
-        "https://tier-one-onepiece.jp/view/category/op09",
-        "https://tier-one-onepiece.jp/view/category/op18",
         "https://tier-one-onepiece.jp/view/category/op18?page=3",
-        "https://tier-one-onepiece.jp/view/category/op18?page=4"
+        "https://tier-one-onepiece.jp/view/category/op18?page=4",
+        "https://tier-one-onepiece.jp/view/category/eb02",
+        "https://tier-one-onepiece.jp/view/category/op09"
       ],
       "fukufuku": [
+        "https://onepiece.fukufukutoreka.com/products/list?name=EB03-001",
+        "https://onepiece.fukufukutoreka.com/products/list?name=OP18-021",
         "https://onepiece.fukufukutoreka.com/products/list?category_id=397",
         "https://onepiece.fukufukutoreka.com/products/list?name=ST02-001",
         "https://onepiece.fukufukutoreka.com/products/list?name=ST01-001",
@@ -117192,13 +117204,13 @@
         "https://onepiece.fukufukutoreka.com/products/list?name=EB01-001",
         "https://onepiece.fukufukutoreka.com/products/list?name=ST03-001",
         "https://onepiece.fukufukutoreka.com/products/list?name=PRB01-001",
-        "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017",
-        "https://onepiece.fukufukutoreka.com/products/list?name=OP09-078",
         "https://onepiece.fukufukutoreka.com/products/list?name=P-003",
-        "https://onepiece.fukufukutoreka.com/products/list?name=OP18-021",
-        "https://onepiece.fukufukutoreka.com/products/list?name=OP01-001"
+        "https://onepiece.fukufukutoreka.com/products/list?name=OP01-001",
+        "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017",
+        "https://onepiece.fukufukutoreka.com/products/list?name=OP09-078"
       ],
       "torecolo": [
+        "https://www.torecolo.jp/shop/c/c10732066/",
         "https://www.torecolo.jp/shop/c/c10732066_p2/",
         "https://www.torecolo.jp/shop/c/c10732066_p3/",
         "https://www.torecolo.jp/shop/c/c10732066_p4/",
@@ -117207,16 +117219,15 @@
         "https://www.torecolo.jp/shop/c/c10732080_p4/",
         "https://www.torecolo.jp/shop/c/c10732080_p5/",
         "https://www.torecolo.jp/shop/c/c10732078_p2/",
-        "https://www.torecolo.jp/shop/c/c10732078/",
-        "https://www.torecolo.jp/shop/c/c10732080/",
-        "https://www.torecolo.jp/shop/c/c10732066/",
         "https://www.torecolo.jp/shop/c/c10732078_p3/",
-        "https://www.torecolo.jp/shop/c/c10732078_p4/"
+        "https://www.torecolo.jp/shop/c/c10732078_p4/",
+        "https://www.torecolo.jp/shop/c/c10732078/",
+        "https://www.torecolo.jp/shop/c/c10732080/"
       ]
     },
     "public/data/prices.json": {
       "schemaVersion": 1,
-      "generatedAt": "2026-11-28T23:50:28.238Z",
+      "generatedAt": "2026-11-29T07:32:02.623Z",
       "policy": {
         "minIntervalMs": 10000,
         "cacheTtlHours": 3,
@@ -117240,7 +117251,7 @@
           "status": "found",
           "count": 12,
           "soldOutCount": 9,
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "number": "EB02-017",
@@ -117280,7 +117291,7 @@
           "status": "found",
           "count": 6,
           "soldOutCount": 2,
-          "observedAt": "2026-11-28T23:44:25.913Z"
+          "observedAt": "2026-11-29T07:30:51.093Z"
         },
         {
           "number": "EB02-017",
@@ -117290,7 +117301,7 @@
           "status": "found",
           "count": 9,
           "soldOutCount": 5,
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "number": "EB02-017",
@@ -117330,7 +117341,7 @@
           "status": "found",
           "count": 2,
           "soldOutCount": 2,
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "number": "EB02-017",
@@ -117340,7 +117351,7 @@
           "status": "found",
           "count": 6,
           "soldOutCount": 3,
-          "observedAt": "2026-11-28T23:48:51.905Z"
+          "observedAt": "2026-11-29T07:31:49.249Z"
         },
         {
           "number": "EB02-017",
@@ -117350,7 +117361,7 @@
           "status": "not_in_saved_pages",
           "count": 0,
           "soldOutCount": 0,
-          "observedAt": "2026-11-28T23:49:47.013Z"
+          "observedAt": "2026-11-29T07:32:02.524Z"
         },
         {
           "number": "OP09-078",
@@ -117430,7 +117441,7 @@
           "status": "found",
           "count": 2,
           "soldOutCount": 1,
-          "observedAt": "2026-11-28T23:46:11.316Z"
+          "observedAt": "2026-11-29T07:31:14.201Z"
         },
         {
           "number": "OP09-078",
@@ -117560,7 +117571,7 @@
           "status": "found",
           "count": 2,
           "soldOutCount": 1,
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "number": "OP18-021",
@@ -117623,11 +117634,11 @@
             "path": "/product-list",
             "parameter": "keyword"
           },
-          "status": "active",
-          "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-          "lastCheckedAt": "2026-11-28T23:43:20.291Z",
-          "pagesRead": 5,
-          "queuedPages": 107,
+          "status": "partial",
+          "message": "24時間のアクセス上限に達しました",
+          "lastCheckedAt": "2026-11-29T07:30:28.409Z",
+          "pagesRead": 1,
+          "queuedPages": 108,
           "count": 2941
         },
         {
@@ -117671,7 +117682,7 @@
             "parameter": "search_word"
           },
           "status": "partial",
-          "message": "HTTP 403: 再試行せず24時間以上停止",
+          "message": "取得休止中（2026-11-29T23:43:20.869Zまで）",
           "lastCheckedAt": "2026-11-21T23:46:54.974Z",
           "pagesRead": 0,
           "queuedPages": 23,
@@ -117707,10 +117718,10 @@
             "parameter": "search"
           },
           "status": "partial",
-          "message": "商品を検出できないため前回データを保持 / 商品を検出できないため前回データを保持 / 商品を検出できないため前回データを保持 / 商品を検出できないため前回データを保持",
+          "message": "商品を検出できないため前回データを保持 / 24時間のアクセス上限に達しました",
           "lastCheckedAt": "2026-11-28T23:44:14.438Z",
-          "pagesRead": 1,
-          "queuedPages": 103,
+          "pagesRead": 0,
+          "queuedPages": 104,
           "count": 1526
         },
         {
@@ -117754,11 +117765,11 @@
             "path": "/product-list",
             "parameter": "keyword"
           },
-          "status": "active",
-          "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-          "lastCheckedAt": "2026-11-28T23:45:07.711Z",
-          "pagesRead": 5,
-          "queuedPages": 37,
+          "status": "partial",
+          "message": "24時間のアクセス上限に達しました",
+          "lastCheckedAt": "2026-11-29T07:30:51.093Z",
+          "pagesRead": 1,
+          "queuedPages": 38,
           "count": 1040
         },
         {
@@ -117790,11 +117801,11 @@
             "path": "/product-list",
             "parameter": "keyword"
           },
-          "status": "active",
-          "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-          "lastCheckedAt": "2026-11-28T23:46:00.330Z",
-          "pagesRead": 5,
-          "queuedPages": 40,
+          "status": "partial",
+          "message": "24時間のアクセス上限に達しました",
+          "lastCheckedAt": "2026-11-29T07:31:03.237Z",
+          "pagesRead": 1,
+          "queuedPages": 41,
           "count": 1089
         },
         {
@@ -117838,11 +117849,11 @@
             "path": "/product-list",
             "parameter": "keyword"
           },
-          "status": "active",
-          "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-          "lastCheckedAt": "2026-11-28T23:46:53.718Z",
-          "pagesRead": 5,
-          "queuedPages": 53,
+          "status": "partial",
+          "message": "24時間のアクセス上限に達しました",
+          "lastCheckedAt": "2026-11-29T07:31:14.201Z",
+          "pagesRead": 1,
+          "queuedPages": 54,
           "count": 1496
         },
         {
@@ -117870,12 +117881,12 @@
               "/view/category/ct219"
             ]
           },
-          "status": "active",
-          "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-          "lastCheckedAt": "2026-11-28T23:47:46.557Z",
-          "pagesRead": 5,
+          "status": "partial",
+          "message": "24時間のアクセス上限に達しました",
+          "lastCheckedAt": "2026-11-29T07:31:25.641Z",
+          "pagesRead": 1,
           "queuedPages": 17,
-          "count": 650
+          "count": 637
         },
         {
           "id": "tierone",
@@ -117900,10 +117911,10 @@
             ]
           },
           "note": "弾別一覧を低頻度で収集。売り切れの掲載価格も保存",
-          "status": "active",
-          "message": "弾別一覧を低頻度で収集。売り切れの掲載価格も保存",
-          "lastCheckedAt": "2026-11-28T23:48:40.097Z",
-          "pagesRead": 5,
+          "status": "partial",
+          "message": "24時間のアクセス上限に達しました",
+          "lastCheckedAt": "2026-11-29T07:31:37.322Z",
+          "pagesRead": 1,
           "queuedPages": 12,
           "count": 520
         },
@@ -117934,11 +117945,11 @@
             "parameter": "name"
           },
           "note": "型番検索と弾別一覧を収集。非表示の売り切れ価格は参考値として区別",
-          "status": "active",
-          "message": "型番検索と弾別一覧を収集。非表示の売り切れ価格は参考値として区別",
-          "lastCheckedAt": "2026-11-28T23:49:33.881Z",
-          "pagesRead": 5,
-          "queuedPages": 18,
+          "status": "partial",
+          "message": "24時間のアクセス上限に達しました",
+          "lastCheckedAt": "2026-11-29T07:31:49.249Z",
+          "pagesRead": 1,
+          "queuedPages": 19,
           "count": 265
         },
         {
@@ -117964,10 +117975,10 @@
             ]
           },
           "note": "robots.txtに従い検索ページを使わず弾別一覧を収集。キズあり商品は別扱い",
-          "status": "active",
-          "message": "robots.txtに従い検索ページを使わず弾別一覧を収集。キズあり商品は別扱い",
-          "lastCheckedAt": "2026-11-28T23:50:28.091Z",
-          "pagesRead": 5,
+          "status": "partial",
+          "message": "24時間のアクセス上限に達しました",
+          "lastCheckedAt": "2026-11-29T07:32:02.524Z",
+          "pagesRead": 1,
           "queuedPages": 13,
           "count": 428
         }
@@ -154059,6 +154070,556 @@
           "observedAt": "2026-11-22T16:44:10.435Z"
         },
         {
+          "title": "Mr.5＆ミス・バレンタイン「UC」(青)[OP18-052]",
+          "model": "",
+          "price": 80,
+          "stock": "in",
+          "stockQuantity": 31,
+          "url": "https://www.onehappy.co.jp/view/item/000000007328?category_page_id=OP18_ALL",
+          "productId": "000000007328",
+          "sourceSeries": "OP18",
+          "key": "OP18-052:normal:ja:standard",
+          "number": "OP18-052",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007328",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "クエ～ッ!!!「R」(赤)[OP18-019]",
+          "model": "",
+          "price": 30,
+          "stock": "in",
+          "stockQuantity": 55,
+          "url": "https://www.onehappy.co.jp/view/item/000000007295?category_page_id=OP18_ALL",
+          "productId": "000000007295",
+          "sourceSeries": "OP18",
+          "key": "OP18-019:normal:ja:standard",
+          "number": "OP18-019",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007295",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "チャカ「R」(赤)[OP18-008]",
+          "model": "",
+          "price": 30,
+          "stock": "in",
+          "stockQuantity": 28,
+          "url": "https://www.onehappy.co.jp/view/item/000000007284?category_page_id=OP18_ALL",
+          "productId": "000000007284",
+          "sourceSeries": "OP18",
+          "key": "OP18-008:normal:ja:standard",
+          "number": "OP18-008",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007284",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "海ネコ「C」(赤)[OP18-003]",
+          "model": "",
+          "price": 30,
+          "stock": "in",
+          "stockQuantity": 44,
+          "url": "https://www.onehappy.co.jp/view/item/000000007279?category_page_id=OP18_ALL",
+          "productId": "000000007279",
+          "sourceSeries": "OP18",
+          "key": "OP18-003:normal:ja:standard",
+          "number": "OP18-003",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007279",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "Ｆ-ワニ「C」(青)[OP18-043]",
+          "model": "",
+          "price": 30,
+          "stock": "in",
+          "stockQuantity": 30,
+          "url": "https://www.onehappy.co.jp/view/item/000000007319?category_page_id=OP18_ALL",
+          "productId": "000000007319",
+          "sourceSeries": "OP18",
+          "key": "OP18-043:normal:ja:standard",
+          "number": "OP18-043",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007319",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "トニートニー・チョッパー「UC」(赤)[OP18-010]",
+          "model": "",
+          "price": 30,
+          "stock": "in",
+          "stockQuantity": 33,
+          "url": "https://www.onehappy.co.jp/view/item/000000007286?category_page_id=OP18_ALL",
+          "productId": "000000007286",
+          "sourceSeries": "OP18",
+          "key": "OP18-010:normal:ja:standard",
+          "number": "OP18-010",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007286",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "超カルガモ部隊「R」(赤)[OP18-009]",
+          "model": "",
+          "price": 30,
+          "stock": "in",
+          "stockQuantity": 51,
+          "url": "https://www.onehappy.co.jp/view/item/000000007285?category_page_id=OP18_ALL",
+          "productId": "000000007285",
+          "sourceSeries": "OP18",
+          "key": "OP18-009:normal:ja:standard",
+          "number": "OP18-009",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007285",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "カルー「R」(赤)[OP18-004]",
+          "model": "",
+          "price": 80,
+          "stock": "in",
+          "stockQuantity": 24,
+          "url": "https://www.onehappy.co.jp/view/item/000000007280?category_page_id=OP18_ALL",
+          "productId": "000000007280",
+          "sourceSeries": "OP18",
+          "key": "OP18-004:normal:ja:standard",
+          "number": "OP18-004",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007280",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "ネフェルタリ・ビビ「SR」(赤)[OP18-011]",
+          "model": "",
+          "price": 180,
+          "stock": "in",
+          "stockQuantity": 4,
+          "url": "https://www.onehappy.co.jp/view/item/000000007287?category_page_id=OP18_ALL",
+          "productId": "000000007287",
+          "sourceSeries": "OP18",
+          "key": "OP18-011:normal:ja:standard",
+          "number": "OP18-011",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007287",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "マツゲ「UC」(赤)[OP18-015]",
+          "model": "",
+          "price": 30,
+          "stock": "in",
+          "stockQuantity": 38,
+          "url": "https://www.onehappy.co.jp/view/item/000000007291?category_page_id=OP18_ALL",
+          "productId": "000000007291",
+          "sourceSeries": "OP18",
+          "key": "OP18-015:normal:ja:standard",
+          "number": "OP18-015",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007291",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "イガラム「UC」(赤)[OP18-002]",
+          "model": "",
+          "price": 80,
+          "stock": "in",
+          "stockQuantity": 20,
+          "url": "https://www.onehappy.co.jp/view/item/000000007278?category_page_id=OP18_ALL",
+          "productId": "000000007278",
+          "sourceSeries": "OP18",
+          "key": "OP18-002:normal:ja:standard",
+          "number": "OP18-002",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007278",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "カルー「L」(赤/青)[OP18-001]",
+          "model": "",
+          "price": 30,
+          "stock": "in",
+          "stockQuantity": 45,
+          "url": "https://www.onehappy.co.jp/view/item/000000007277?category_page_id=OP18_ALL",
+          "productId": "000000007277",
+          "sourceSeries": "OP18",
+          "key": "OP18-001:normal:ja:standard",
+          "number": "OP18-001",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007277",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "五芒星「UC」(黒)[OP18-097]",
+          "model": "",
+          "price": 180,
+          "stock": "in",
+          "stockQuantity": 57,
+          "url": "https://www.onehappy.co.jp/view/item/000000007375?category_page_id=OP18_ALL",
+          "productId": "000000007375",
+          "sourceSeries": "OP18",
+          "key": "OP18-097:normal:ja:standard",
+          "number": "OP18-097",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007375",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "呼ぶぞ「R」(黒)[OP18-096]",
+          "model": "",
+          "price": 180,
+          "stock": "in",
+          "stockQuantity": 14,
+          "url": "https://www.onehappy.co.jp/view/item/000000007374?category_page_id=OP18_ALL",
+          "productId": "000000007374",
+          "sourceSeries": "OP18",
+          "key": "OP18-096:normal:ja:standard",
+          "number": "OP18-096",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007374",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "遅刻だ遅刻ゥ～!!「UC」(黒)[OP18-095]",
+          "model": "",
+          "price": 180,
+          "stock": "in",
+          "stockQuantity": 27,
+          "url": "https://www.onehappy.co.jp/view/item/000000007373?category_page_id=OP18_ALL",
+          "productId": "000000007373",
+          "sourceSeries": "OP18",
+          "key": "OP18-095:normal:ja:standard",
+          "number": "OP18-095",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007373",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "【絵柄:右】MMA「R」(黒)[OP18-093]",
+          "model": "",
+          "price": 80,
+          "stock": "in",
+          "stockQuantity": 123,
+          "url": "https://www.onehappy.co.jp/view/item/000000007371?category_page_id=OP18_ALL",
+          "productId": "000000007371",
+          "sourceSeries": "OP18",
+          "key": "OP18-093:unverified:onehappy:000000007371",
+          "number": "OP18-093",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": false,
+          "label": "版・状態を要確認",
+          "id": "onehappy:000000007371",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "【絵柄:中央】MMA「R」(黒)[OP18-093]",
+          "model": "",
+          "price": 80,
+          "stock": "in",
+          "stockQuantity": 136,
+          "url": "https://www.onehappy.co.jp/view/item/000000007370?category_page_id=OP18_ALL",
+          "productId": "000000007370",
+          "sourceSeries": "OP18",
+          "key": "OP18-093:unverified:onehappy:000000007370",
+          "number": "OP18-093",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": false,
+          "label": "版・状態を要確認",
+          "id": "onehappy:000000007370",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "【絵柄:左】MMA「R」(黒)[OP18-093]",
+          "model": "",
+          "price": 80,
+          "stock": "in",
+          "stockQuantity": 144,
+          "url": "https://www.onehappy.co.jp/view/item/000000007369?category_page_id=OP18_ALL",
+          "productId": "000000007369",
+          "sourceSeries": "OP18",
+          "key": "OP18-093:unverified:onehappy:000000007369",
+          "number": "OP18-093",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": false,
+          "label": "版・状態を要確認",
+          "id": "onehappy:000000007369",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "ソマーズ聖「R」(黒)[OP18-088]",
+          "model": "",
+          "price": 120,
+          "stock": "in",
+          "stockQuantity": 27,
+          "url": "https://www.onehappy.co.jp/view/item/000000007364?category_page_id=OP18_ALL",
+          "productId": "000000007364",
+          "sourceSeries": "OP18",
+          "key": "OP18-088:normal:ja:standard",
+          "number": "OP18-088",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007364",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "キリンガム聖「R」(黒)[OP18-083]",
+          "model": "",
+          "price": 180,
+          "stock": "in",
+          "stockQuantity": 19,
+          "url": "https://www.onehappy.co.jp/view/item/000000007359?category_page_id=OP18_ALL",
+          "productId": "000000007359",
+          "sourceSeries": "OP18",
+          "key": "OP18-083:normal:ja:standard",
+          "number": "OP18-083",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007359",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "キリンガム聖「UC」(紫)[OP18-064]",
+          "model": "",
+          "price": 120,
+          "stock": "in",
+          "stockQuantity": 2,
+          "url": "https://www.onehappy.co.jp/view/item/000000007340?category_page_id=OP18_ALL",
+          "productId": "000000007340",
+          "sourceSeries": "OP18",
+          "key": "OP18-064:normal:ja:standard",
+          "number": "OP18-064",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007340",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "ケルベロス「UC」(黒)[OP18-085]",
+          "model": "",
+          "price": 180,
+          "stock": "in",
+          "stockQuantity": 23,
+          "url": "https://www.onehappy.co.jp/view/item/000000007361?category_page_id=OP18_ALL",
+          "productId": "000000007361",
+          "sourceSeries": "OP18",
+          "key": "OP18-085:normal:ja:standard",
+          "number": "OP18-085",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007361",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "軍子宮「L」(紫/黒)[OP18-060]",
+          "model": "",
+          "price": 50,
+          "stock": "in",
+          "stockQuantity": 56,
+          "url": "https://www.onehappy.co.jp/view/item/000000007336?category_page_id=OP18_ALL",
+          "productId": "000000007336",
+          "sourceSeries": "OP18",
+          "key": "OP18-060:normal:ja:standard",
+          "number": "OP18-060",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007336",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "〈OP-18収録〉【パラレル】ロキ「SEC」(黒)[OP17-119]",
+          "model": "",
+          "price": 1480,
+          "stock": "in",
+          "stockQuantity": 1,
+          "url": "https://www.onehappy.co.jp/view/item/000000007398?category_page_id=OP18_ALL",
+          "productId": "000000007398",
+          "sourceSeries": "OP18",
+          "key": "OP17-119:unverified:onehappy:000000007398",
+          "number": "OP17-119",
+          "variant": "parallel",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": false,
+          "label": "版・状態を要確認",
+          "id": "onehappy:000000007398",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
+          "title": "軍子宮「SR」(紫)[OP18-065]",
+          "model": "",
+          "price": 420,
+          "stock": "in",
+          "stockQuantity": 17,
+          "url": "https://www.onehappy.co.jp/view/item/000000007341?category_page_id=OP18_ALL",
+          "productId": "000000007341",
+          "sourceSeries": "OP18",
+          "key": "OP18-065:normal:ja:standard",
+          "number": "OP18-065",
+          "variant": "normal",
+          "edition": "OP18",
+          "condition": "standard",
+          "language": "ja",
+          "verified": true,
+          "label": "通常版",
+          "id": "onehappy:000000007341",
+          "shopId": "onehappy",
+          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
+          "observedAt": "2026-11-29T07:31:25.641Z"
+        },
+        {
           "title": "カリファ「SR」(黄)[OP18-100]",
           "model": "",
           "price": 180,
@@ -154078,29 +154639,7 @@
           "id": "onehappy:000000007378",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "ネフェルタリ・ビビ「SR」(赤)[OP18-011]",
-          "model": "",
-          "price": 180,
-          "stock": "in",
-          "stockQuantity": 10,
-          "url": "https://www.onehappy.co.jp/view/item/000000007287?category_page_id=OP18_ALL",
-          "productId": "000000007287",
-          "sourceSeries": "OP18",
-          "key": "OP18-011:normal:ja:standard",
-          "number": "OP18-011",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007287",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "〈OP-18収録〉【SP】リリス「R」(黄)[OP13-113]",
@@ -154122,29 +154661,7 @@
           "id": "onehappy:000000007431",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "軍子宮「SR」(紫)[OP18-065]",
-          "model": "",
-          "price": 420,
-          "stock": "in",
-          "stockQuantity": 16,
-          "url": "https://www.onehappy.co.jp/view/item/000000007341?category_page_id=OP18_ALL",
-          "productId": "000000007341",
-          "sourceSeries": "OP18",
-          "key": "OP18-065:normal:ja:standard",
-          "number": "OP18-065",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007341",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "ロブ・ルッチ「SR」(黄)[OP18-113]",
@@ -154166,7 +154683,7 @@
           "id": "onehappy:000000007391",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "Mr.0＆ミス・オールサンデー「SR」(青)[OP18-046]",
@@ -154188,161 +154705,7 @@
           "id": "onehappy:000000007322",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "五芒星「UC」(黒)[OP18-097]",
-          "model": "",
-          "price": 180,
-          "stock": "in",
-          "stockQuantity": 61,
-          "url": "https://www.onehappy.co.jp/view/item/000000007375?category_page_id=OP18_ALL",
-          "productId": "000000007375",
-          "sourceSeries": "OP18",
-          "key": "OP18-097:normal:ja:standard",
-          "number": "OP18-097",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007375",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "遅刻だ遅刻ゥ～!!「UC」(黒)[OP18-095]",
-          "model": "",
-          "price": 180,
-          "stock": "in",
-          "stockQuantity": 31,
-          "url": "https://www.onehappy.co.jp/view/item/000000007373?category_page_id=OP18_ALL",
-          "productId": "000000007373",
-          "sourceSeries": "OP18",
-          "key": "OP18-095:normal:ja:standard",
-          "number": "OP18-095",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007373",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "【絵柄:右】MMA「R」(黒)[OP18-093]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 125,
-          "url": "https://www.onehappy.co.jp/view/item/000000007371?category_page_id=OP18_ALL",
-          "productId": "000000007371",
-          "sourceSeries": "OP18",
-          "key": "OP18-093:unverified:onehappy:000000007371",
-          "number": "OP18-093",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": false,
-          "label": "版・状態を要確認",
-          "id": "onehappy:000000007371",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "【絵柄:中央】MMA「R」(黒)[OP18-093]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 138,
-          "url": "https://www.onehappy.co.jp/view/item/000000007370?category_page_id=OP18_ALL",
-          "productId": "000000007370",
-          "sourceSeries": "OP18",
-          "key": "OP18-093:unverified:onehappy:000000007370",
-          "number": "OP18-093",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": false,
-          "label": "版・状態を要確認",
-          "id": "onehappy:000000007370",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "【絵柄:左】MMA「R」(黒)[OP18-093]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 146,
-          "url": "https://www.onehappy.co.jp/view/item/000000007369?category_page_id=OP18_ALL",
-          "productId": "000000007369",
-          "sourceSeries": "OP18",
-          "key": "OP18-093:unverified:onehappy:000000007369",
-          "number": "OP18-093",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": false,
-          "label": "版・状態を要確認",
-          "id": "onehappy:000000007369",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "ソマーズ聖「R」(黒)[OP18-088]",
-          "model": "",
-          "price": 120,
-          "stock": "in",
-          "stockQuantity": 32,
-          "url": "https://www.onehappy.co.jp/view/item/000000007364?category_page_id=OP18_ALL",
-          "productId": "000000007364",
-          "sourceSeries": "OP18",
-          "key": "OP18-088:normal:ja:standard",
-          "number": "OP18-088",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007364",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "ケルベロス「UC」(黒)[OP18-085]",
-          "model": "",
-          "price": 180,
-          "stock": "in",
-          "stockQuantity": 27,
-          "url": "https://www.onehappy.co.jp/view/item/000000007361?category_page_id=OP18_ALL",
-          "productId": "000000007361",
-          "sourceSeries": "OP18",
-          "key": "OP18-085:normal:ja:standard",
-          "number": "OP18-085",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007361",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "軍子宮「SR」(黒)[OP18-084]",
@@ -154364,51 +154727,7 @@
           "id": "onehappy:000000007360",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "キリンガム聖「R」(黒)[OP18-083]",
-          "model": "",
-          "price": 180,
-          "stock": "in",
-          "stockQuantity": 23,
-          "url": "https://www.onehappy.co.jp/view/item/000000007359?category_page_id=OP18_ALL",
-          "productId": "000000007359",
-          "sourceSeries": "OP18",
-          "key": "OP18-083:normal:ja:standard",
-          "number": "OP18-083",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007359",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "キリンガム聖「UC」(紫)[OP18-064]",
-          "model": "",
-          "price": 120,
-          "stock": "in",
-          "stockQuantity": 8,
-          "url": "https://www.onehappy.co.jp/view/item/000000007340?category_page_id=OP18_ALL",
-          "productId": "000000007340",
-          "sourceSeries": "OP18",
-          "key": "OP18-064:normal:ja:standard",
-          "number": "OP18-064",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007340",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "サウザンド・サニー号「R」(紫)[OP18-075]",
@@ -154430,7 +154749,7 @@
           "id": "onehappy:000000007351",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "【パラレル】Mr.0＆ミス・オールサンデー「SR」(青)[OP18-046]",
@@ -154452,7 +154771,7 @@
           "id": "onehappy:000000007410",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "【パラレル】トニートニー・チョッパー「R」(緑)[OP18-029]",
@@ -154474,29 +154793,7 @@
           "id": "onehappy:000000007405",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "フランキー「SR」(緑)[OP18-034]",
-          "model": "",
-          "price": 220,
-          "stock": "in",
-          "stockQuantity": 6,
-          "url": "https://www.onehappy.co.jp/view/item/000000007310?category_page_id=OP18_ALL",
-          "productId": "000000007310",
-          "sourceSeries": "OP18",
-          "key": "OP18-034:normal:ja:standard",
-          "number": "OP18-034",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007310",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "Mr.1＆ミス・ダブルフィンガー「SR」(青)[OP18-048]",
@@ -154518,14 +154815,14 @@
           "id": "onehappy:000000007324",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "アイスバーグ「SR」(紫)[OP18-061]",
           "model": "",
           "price": 120,
           "stock": "in",
-          "stockQuantity": 18,
+          "stockQuantity": 14,
           "url": "https://www.onehappy.co.jp/view/item/000000007337?category_page_id=OP18_ALL",
           "productId": "000000007337",
           "sourceSeries": "OP18",
@@ -154540,7 +154837,7 @@
           "id": "onehappy:000000007337",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "〈OP-18収録〉【SP】エドワード・ニューゲート「R」(青)[OP17-040]",
@@ -154562,58 +154859,14 @@
           "id": "onehappy:000000007432",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "呼ぶぞ「R」(黒)[OP18-096]",
-          "model": "",
-          "price": 180,
-          "stock": "in",
-          "stockQuantity": 22,
-          "url": "https://www.onehappy.co.jp/view/item/000000007374?category_page_id=OP18_ALL",
-          "productId": "000000007374",
-          "sourceSeries": "OP18",
-          "key": "OP18-096:normal:ja:standard",
-          "number": "OP18-096",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007374",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "軍子宮「L」(紫/黒)[OP18-060]",
-          "model": "",
-          "price": 50,
-          "stock": "in",
-          "stockQuantity": 57,
-          "url": "https://www.onehappy.co.jp/view/item/000000007336?category_page_id=OP18_ALL",
-          "productId": "000000007336",
-          "sourceSeries": "OP18",
-          "key": "OP18-060:normal:ja:standard",
-          "number": "OP18-060",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007336",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "【パラレル】アイスバーグ「SR」(紫)[OP18-061]",
           "model": "",
           "price": 1000,
           "stock": "in",
-          "stockQuantity": 11,
+          "stockQuantity": 7,
           "url": "https://www.onehappy.co.jp/view/item/000000007415?category_page_id=OP18_ALL",
           "productId": "000000007415",
           "sourceSeries": "OP18",
@@ -154628,7 +154881,7 @@
           "id": "onehappy:000000007415",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "【パラレル】ニコ・ロビン「SR」(緑)[OP18-031]",
@@ -154650,7 +154903,7 @@
           "id": "onehappy:000000007406",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "Mr.4＆ミス・メリークリスマス「R」(青)[OP18-051]",
@@ -154672,7 +154925,7 @@
           "id": "onehappy:000000007327",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "バスターコール「R」(黄)[OP18-117]",
@@ -154694,7 +154947,7 @@
           "id": "onehappy:000000007395",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "ヤマカジ「C」(黄)[OP18-112]",
@@ -154716,7 +154969,7 @@
           "id": "onehappy:000000007390",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "モモンガ「C」(黄)[OP18-111]",
@@ -154738,7 +154991,7 @@
           "id": "onehappy:000000007389",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "ドーベルマン「C」(黄)[OP18-106]",
@@ -154760,7 +155013,7 @@
           "id": "onehappy:000000007384",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "ストロベリー「C」(黄)[OP18-104]",
@@ -154782,7 +155035,7 @@
           "id": "onehappy:000000007382",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "カク「R」(黄)[OP18-099]",
@@ -154804,7 +155057,7 @@
           "id": "onehappy:000000007377",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "オニグモ「C」(黄)[OP18-098]",
@@ -154826,7 +155079,7 @@
           "id": "onehappy:000000007376",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "ジャブラ「R」(黄)[OP18-103]",
@@ -154848,271 +155101,7 @@
           "id": "onehappy:000000007381",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "フクロウ「UC」(黄)[OP18-109]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 19,
-          "url": "https://www.onehappy.co.jp/view/item/000000007387?category_page_id=OP18_ALL",
-          "productId": "000000007387",
-          "sourceSeries": "OP18",
-          "key": "OP18-109:normal:ja:standard",
-          "number": "OP18-109",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007387",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "ブルーノ「R」(黄)[OP18-110]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 40,
-          "url": "https://www.onehappy.co.jp/view/item/000000007388?category_page_id=OP18_ALL",
-          "productId": "000000007388",
-          "sourceSeries": "OP18",
-          "key": "OP18-110:normal:ja:standard",
-          "number": "OP18-110",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007388",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "スパンダム「R」(黄)[OP18-105]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 50,
-          "url": "https://www.onehappy.co.jp/view/item/000000007383?category_page_id=OP18_ALL",
-          "productId": "000000007383",
-          "sourceSeries": "OP18",
-          "key": "OP18-105:normal:ja:standard",
-          "number": "OP18-105",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007383",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "スパンダム「L」(黒/黄)[OP18-079]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 33,
-          "url": "https://www.onehappy.co.jp/view/item/000000007355?category_page_id=OP18_ALL",
-          "productId": "000000007355",
-          "sourceSeries": "OP18",
-          "key": "OP18-079:normal:ja:standard",
-          "number": "OP18-079",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007355",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "ロロノア・ゾロ「UC」(黒)[OP18-092]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 59,
-          "url": "https://www.onehappy.co.jp/view/item/000000007368?category_page_id=OP18_ALL",
-          "productId": "000000007368",
-          "sourceSeries": "OP18",
-          "key": "OP18-092:normal:ja:standard",
-          "number": "OP18-092",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007368",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "フランキー一家「R」(紫)[OP18-072]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 27,
-          "url": "https://www.onehappy.co.jp/view/item/000000007348?category_page_id=OP18_ALL",
-          "productId": "000000007348",
-          "sourceSeries": "OP18",
-          "key": "OP18-072:normal:ja:standard",
-          "number": "OP18-072",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007348",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "トム「R」(紫)[OP18-070]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 47,
-          "url": "https://www.onehappy.co.jp/view/item/000000007346?category_page_id=OP18_ALL",
-          "productId": "000000007346",
-          "sourceSeries": "OP18",
-          "key": "OP18-070:normal:ja:standard",
-          "number": "OP18-070",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007346",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "おれの造ったその船に乗ってってくれねェか!!!?「R」(紫)[OP18-074]",
-          "model": "",
-          "price": 50,
-          "stock": "in",
-          "stockQuantity": 44,
-          "url": "https://www.onehappy.co.jp/view/item/000000007350?category_page_id=OP18_ALL",
-          "productId": "000000007350",
-          "sourceSeries": "OP18",
-          "key": "OP18-074:normal:ja:standard",
-          "number": "OP18-074",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007350",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "武運を祈る「R」(青)[OP18-059]",
-          "model": "",
-          "price": 120,
-          "stock": "in",
-          "stockQuantity": 28,
-          "url": "https://www.onehappy.co.jp/view/item/000000007335?category_page_id=OP18_ALL",
-          "productId": "000000007335",
-          "sourceSeries": "OP18",
-          "key": "OP18-059:normal:ja:standard",
-          "number": "OP18-059",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007335",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "Mr.2・ボン・クレー(ベンサム)「R」(青)[OP18-049]",
-          "model": "",
-          "price": 120,
-          "stock": "in",
-          "stockQuantity": 30,
-          "url": "https://www.onehappy.co.jp/view/item/000000007325?category_page_id=OP18_ALL",
-          "productId": "000000007325",
-          "sourceSeries": "OP18",
-          "key": "OP18-049:normal:ja:standard",
-          "number": "OP18-049",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007325",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "Mr.3＆ミス・ゴールデンウィーク「R」(青)[OP18-050]",
-          "model": "",
-          "price": 120,
-          "stock": "in",
-          "stockQuantity": 42,
-          "url": "https://www.onehappy.co.jp/view/item/000000007326?category_page_id=OP18_ALL",
-          "productId": "000000007326",
-          "sourceSeries": "OP18",
-          "key": "OP18-050:normal:ja:standard",
-          "number": "OP18-050",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007326",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
-        },
-        {
-          "title": "ゾロ＆そげキング「R」(緑)[OP18-027]",
-          "model": "",
-          "price": 120,
-          "stock": "in",
-          "stockQuantity": 73,
-          "url": "https://www.onehappy.co.jp/view/item/000000007303?category_page_id=OP18_ALL",
-          "productId": "000000007303",
-          "sourceSeries": "OP18",
-          "key": "OP18-027:normal:ja:standard",
-          "number": "OP18-027",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007303",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL",
-          "observedAt": "2026-11-28T23:47:05.735Z"
+          "observedAt": "2026-11-29T07:31:25.641Z"
         },
         {
           "title": "サンジ「R」(緑)[OP18-026]",
@@ -155181,72 +155170,6 @@
           "observedAt": "2026-11-28T23:47:36.651Z"
         },
         {
-          "title": "チャカ「R」(赤)[OP18-008]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 32,
-          "url": "https://www.onehappy.co.jp/view/item/000000007284?category_page_id=OP18_ALL",
-          "productId": "000000007284",
-          "sourceSeries": "OP18",
-          "key": "OP18-008:normal:ja:standard",
-          "number": "OP18-008",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007284",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "超カルガモ部隊「R」(赤)[OP18-009]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 55,
-          "url": "https://www.onehappy.co.jp/view/item/000000007285?category_page_id=OP18_ALL",
-          "productId": "000000007285",
-          "sourceSeries": "OP18",
-          "key": "OP18-009:normal:ja:standard",
-          "number": "OP18-009",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007285",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "カルー「R」(赤)[OP18-004]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 28,
-          "url": "https://www.onehappy.co.jp/view/item/000000007280?category_page_id=OP18_ALL",
-          "productId": "000000007280",
-          "sourceSeries": "OP18",
-          "key": "OP18-004:normal:ja:standard",
-          "number": "OP18-004",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007280",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
           "title": "ペル「R」(赤)[OP18-013]",
           "model": "",
           "price": 80,
@@ -155264,28 +155187,6 @@
           "verified": true,
           "label": "通常版",
           "id": "onehappy:000000007289",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "クエ～ッ!!!「R」(赤)[OP18-019]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 58,
-          "url": "https://www.onehappy.co.jp/view/item/000000007295?category_page_id=OP18_ALL",
-          "productId": "000000007295",
-          "sourceSeries": "OP18",
-          "key": "OP18-019:normal:ja:standard",
-          "number": "OP18-019",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007295",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
           "observedAt": "2026-11-28T23:47:36.651Z"
@@ -155506,138 +155407,6 @@
           "verified": true,
           "label": "通常版",
           "id": "onehappy:000000007323",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "海ネコ「C」(赤)[OP18-003]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 46,
-          "url": "https://www.onehappy.co.jp/view/item/000000007279?category_page_id=OP18_ALL",
-          "productId": "000000007279",
-          "sourceSeries": "OP18",
-          "key": "OP18-003:normal:ja:standard",
-          "number": "OP18-003",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007279",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "Ｆ-ワニ「C」(青)[OP18-043]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 34,
-          "url": "https://www.onehappy.co.jp/view/item/000000007319?category_page_id=OP18_ALL",
-          "productId": "000000007319",
-          "sourceSeries": "OP18",
-          "key": "OP18-043:normal:ja:standard",
-          "number": "OP18-043",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007319",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "トニートニー・チョッパー「UC」(赤)[OP18-010]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 37,
-          "url": "https://www.onehappy.co.jp/view/item/000000007286?category_page_id=OP18_ALL",
-          "productId": "000000007286",
-          "sourceSeries": "OP18",
-          "key": "OP18-010:normal:ja:standard",
-          "number": "OP18-010",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007286",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "マツゲ「UC」(赤)[OP18-015]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 42,
-          "url": "https://www.onehappy.co.jp/view/item/000000007291?category_page_id=OP18_ALL",
-          "productId": "000000007291",
-          "sourceSeries": "OP18",
-          "key": "OP18-015:normal:ja:standard",
-          "number": "OP18-015",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007291",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "イガラム「UC」(赤)[OP18-002]",
-          "model": "",
-          "price": 80,
-          "stock": "in",
-          "stockQuantity": 24,
-          "url": "https://www.onehappy.co.jp/view/item/000000007278?category_page_id=OP18_ALL",
-          "productId": "000000007278",
-          "sourceSeries": "OP18",
-          "key": "OP18-002:normal:ja:standard",
-          "number": "OP18-002",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007278",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "カルー「L」(赤/青)[OP18-001]",
-          "model": "",
-          "price": 30,
-          "stock": "in",
-          "stockQuantity": 46,
-          "url": "https://www.onehappy.co.jp/view/item/000000007277?category_page_id=OP18_ALL",
-          "productId": "000000007277",
-          "sourceSeries": "OP18",
-          "key": "OP18-001:normal:ja:standard",
-          "number": "OP18-001",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007277",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
           "observedAt": "2026-11-28T23:47:36.651Z"
@@ -155990,28 +155759,6 @@
           "verified": true,
           "label": "通常版",
           "id": "onehappy:000000007329",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
-          "observedAt": "2026-11-28T23:47:36.651Z"
-        },
-        {
-          "title": "Mr.5＆ミス・バレンタイン「UC」(青)[OP18-052]",
-          "model": "",
-          "price": 1200,
-          "stock": "in",
-          "stockQuantity": 31,
-          "url": "https://www.onehappy.co.jp/view/item/000000007328?category_page_id=OP18_ALL",
-          "productId": "000000007328",
-          "sourceSeries": "OP18",
-          "key": "OP18-052:normal:ja:standard",
-          "number": "OP18-052",
-          "variant": "normal",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": true,
-          "label": "通常版",
-          "id": "onehappy:000000007328",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=2",
           "observedAt": "2026-11-28T23:47:36.651Z"
@@ -156958,28 +156705,6 @@
           "verified": true,
           "label": "通常版",
           "id": "onehappy:000000007281",
-          "shopId": "onehappy",
-          "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=3",
-          "observedAt": "2026-11-27T12:31:13.545Z"
-        },
-        {
-          "title": "〈OP-18収録〉【パラレル】ロキ「SEC」(黒)[OP17-119]",
-          "model": "",
-          "price": 1480,
-          "stock": "out",
-          "stockQuantity": 0,
-          "url": "https://www.onehappy.co.jp/view/item/000000007398?category_page_id=OP18_ALL",
-          "productId": "000000007398",
-          "sourceSeries": "OP18",
-          "key": "OP17-119:unverified:onehappy:000000007398",
-          "number": "OP17-119",
-          "variant": "parallel",
-          "edition": "OP18",
-          "condition": "standard",
-          "language": "ja",
-          "verified": false,
-          "label": "版・状態を要確認",
-          "id": "onehappy:000000007398",
           "shopId": "onehappy",
           "pageUrl": "https://www.onehappy.co.jp/view/category/OP18_ALL?page=3",
           "observedAt": "2026-11-27T12:31:13.545Z"
@@ -245418,7 +245143,7 @@
           "id": "raftel:4154",
           "shopId": "raftel",
           "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:44:25.913Z"
+          "observedAt": "2026-11-29T07:30:51.093Z"
         },
         {
           "title": "ナミ 【R】【パラレル】【緑】【 EB02-017",
@@ -245439,7 +245164,7 @@
           "id": "raftel:4155",
           "shopId": "raftel",
           "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:44:25.913Z"
+          "observedAt": "2026-11-29T07:30:51.093Z"
         },
         {
           "title": "【☆SALE商品☆】《状態A-》ナミ 【R】【パラレル】【緑】【 EB02-017",
@@ -245460,7 +245185,7 @@
           "id": "raftel:8018",
           "shopId": "raftel",
           "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:44:25.913Z"
+          "observedAt": "2026-11-29T07:30:51.093Z"
         },
         {
           "title": "ナミ 【R】【パラレル】【ONE PIECE CARD GAME 3rd ANNIVERSARY COMPLETE GUIDE】【緑】【 EB02-017",
@@ -245481,7 +245206,7 @@
           "id": "raftel:10448",
           "shopId": "raftel",
           "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:44:25.913Z"
+          "observedAt": "2026-11-29T07:30:51.093Z"
         },
         {
           "title": "【☆SALE商品☆】《状態A-》ナミ 【R】【緑】【 EB02-017",
@@ -245502,7 +245227,7 @@
           "id": "raftel:13690",
           "shopId": "raftel",
           "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:44:25.913Z"
+          "observedAt": "2026-11-29T07:30:51.093Z"
         },
         {
           "title": "【☆SALE商品☆】《状態A-》ナミ 【R】【パラレル】【ONE PIECE CARD GAME 3rd ANNIVERSARY COMPLETE GUIDE】【緑】【 EB02-017",
@@ -245523,7 +245248,7 @@
           "id": "raftel:10533",
           "shopId": "raftel",
           "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:44:25.913Z"
+          "observedAt": "2026-11-29T07:30:51.093Z"
         },
         {
           "title": "ゴムゴムの巨人 【R】【紫】【 OP09-078",
@@ -257475,7 +257200,7 @@
           "id": "tierone:000000004260",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】ベロ・ベティ（スペシャル）《OP05-002》",
@@ -257497,7 +257222,7 @@
           "id": "tierone:000000004261",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】ドンキホーテ・ロシナンテ（スペシャル）《OP05-022》",
@@ -257519,7 +257244,7 @@
           "id": "tierone:000000004262",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】ヤマト（スペシャル）《OP06-022》",
@@ -257541,7 +257266,7 @@
           "id": "tierone:000000004268",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】モンキー・D・ドラゴン（スペシャル）《OP07-001》",
@@ -257563,7 +257288,7 @@
           "id": "tierone:000000004271",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】フォクシー（スペシャル）《OP07-059》",
@@ -257585,7 +257310,7 @@
           "id": "tierone:000000004274",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】ベガパンク（スペシャル）《OP07-097》",
@@ -257607,7 +257332,7 @@
           "id": "tierone:000000004276",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】シャーロット・プリン（スペシャル）《OP08-058》",
@@ -257629,7 +257354,7 @@
           "id": "tierone:000000004281",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】ハンニャバル（スペシャル）《EB01-021》",
@@ -257651,7 +257376,7 @@
           "id": "tierone:000000004284",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【SR】アーロン（パラレル）《EB02-011》",
@@ -257673,7 +257398,7 @@
           "id": "tierone:000000004290",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【SR】ジュエリー・ボニー（パラレル）《EB02-015》",
@@ -257695,7 +257420,7 @@
           "id": "tierone:000000004291",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【SR】ベガパンク（パラレル）《EB02-056》",
@@ -257717,7 +257442,7 @@
           "id": "tierone:000000004302",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【SR】アーロン《EB02-011》",
@@ -257739,7 +257464,7 @@
           "id": "tierone:000000004305",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【SR】ジュエリー・ボニー《EB02-015》",
@@ -257761,7 +257486,7 @@
           "id": "tierone:000000004306",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【SR】センゴク《EB02-044》",
@@ -257783,7 +257508,7 @@
           "id": "tierone:000000004309",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【SR】トラファルガー・ロー《EB02-045》",
@@ -257805,7 +257530,7 @@
           "id": "tierone:000000004310",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【SR】エネル《EB02-052》",
@@ -257827,7 +257552,7 @@
           "id": "tierone:000000004311",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【L】モンキー・D・ルフィ《EB02-010》",
@@ -257849,7 +257574,7 @@
           "id": "tierone:000000004313",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】サボ《EB02-002》",
@@ -257871,7 +257596,7 @@
           "id": "tierone:000000004315",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】トニートニー・チョッパー《EB02-003》",
@@ -257893,7 +257618,7 @@
           "id": "tierone:000000004316",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】ドン・アッチーノ《EB02-004》",
@@ -257915,7 +257640,7 @@
           "id": "tierone:000000004317",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】ニセ麦わらの一味《EB02-005》",
@@ -257937,7 +257662,7 @@
           "id": "tierone:000000004318",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】刻蹄・桜吹雪《EB02-007》",
@@ -257959,7 +257684,7 @@
           "id": "tierone:000000004319",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】最高到達点《EB02-008》",
@@ -257981,7 +257706,7 @@
           "id": "tierone:000000004320",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】サウザンド・サニー号《EB02-009》",
@@ -258003,7 +257728,7 @@
           "id": "tierone:000000004321",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】ガイモン《EB02-012》",
@@ -258025,7 +257750,7 @@
           "id": "tierone:000000004322",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】キャロット《EB02-013》",
@@ -258047,7 +257772,7 @@
           "id": "tierone:000000004323",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】サーファンクル《EB02-014》",
@@ -258069,7 +257794,7 @@
           "id": "tierone:000000004324",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】チョッパーマン《EB02-016》",
@@ -258091,7 +257816,7 @@
           "id": "tierone:000000004325",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】バギー《EB02-018》",
@@ -258113,7 +257838,7 @@
           "id": "tierone:000000004327",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】ロロノア・ゾロ《EB02-019》",
@@ -258135,7 +257860,7 @@
           "id": "tierone:000000004328",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】ウィーアー！《EB02-020》",
@@ -258157,7 +257882,7 @@
           "id": "tierone:000000004329",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】ゴムゴムの巨人の銃《EB02-021》",
@@ -258179,7 +257904,7 @@
           "id": "tierone:000000004330",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】ウソップ《EB02-022》",
@@ -258201,7 +257926,7 @@
           "id": "tierone:000000004331",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】クロコダイル《EB02-023》",
@@ -258223,7 +257948,7 @@
           "id": "tierone:000000004332",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】そげキング《EB02-024》",
@@ -258245,7 +257970,7 @@
           "id": "tierone:000000004333",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】ドンキホーテ・ロシナンテ《EB02-025》",
@@ -258267,7 +257992,7 @@
           "id": "tierone:000000004334",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】ビスタ《EB02-027》",
@@ -258289,7 +258014,7 @@
           "id": "tierone:000000004335",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】ポートガス・D・エース《EB02-028》",
@@ -258311,7 +258036,7 @@
           "id": "tierone:000000004336",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】リュウ爺《EB02-029》",
@@ -258333,7 +258058,7 @@
           "id": "tierone:000000004337",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】仲間の夢を笑われた時だ!!!!《EB02-030》",
@@ -258355,7 +258080,7 @@
           "id": "tierone:000000004338",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】Hope《EB02-031》",
@@ -258377,7 +258102,7 @@
           "id": "tierone:000000004339",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】アイスバーグ《EB02-032》",
@@ -258399,7 +258124,7 @@
           "id": "tierone:000000004340",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】クラバウターマン《EB02-033》",
@@ -258421,7 +258146,7 @@
           "id": "tierone:000000004341",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】コーメイ《EB02-034》",
@@ -258443,7 +258168,7 @@
           "id": "tierone:000000004342",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】ニコ・ロビン《EB02-036》",
@@ -258465,7 +258190,7 @@
           "id": "tierone:000000004343",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【R】フランキー《EB02-037》",
@@ -258487,7 +258212,7 @@
           "id": "tierone:000000004344",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "【C】マゼラン《EB02-038》",
@@ -258509,7 +258234,7 @@
           "id": "tierone:000000004345",
           "shopId": "tierone",
           "pageUrl": "https://tier-one-onepiece.jp/view/category/eb02",
-          "observedAt": "2026-11-28T23:47:58.070Z"
+          "observedAt": "2026-11-29T07:31:37.322Z"
         },
         {
           "title": "フランキー[Bashikou画]【パラレル】【OP18-021】",
@@ -260266,7 +259991,7 @@
           "id": "fukufuku:/products/detail/6373",
           "shopId": "fukufuku",
           "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017",
-          "observedAt": "2026-11-28T23:48:51.905Z"
+          "observedAt": "2026-11-29T07:31:49.249Z"
         },
         {
           "title": "サンジ＆プリン(パラレル/illust:Masaya Hasegawa)【SR】【EB02-035】",
@@ -260463,7 +260188,7 @@
           "id": "fukufuku:/products/detail/6372",
           "shopId": "fukufuku",
           "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017",
-          "observedAt": "2026-11-28T23:48:51.905Z"
+          "observedAt": "2026-11-29T07:31:49.249Z"
         },
         {
           "title": "ジュエリー・ボニー(パラレル/illust:Honehone)【SR】【EB02-015】",
@@ -266866,7 +266591,7 @@
           "price": 3980,
           "url": "https://www.cardrush-op.jp/product/9314",
           "stock": "in",
-          "stockQuantity": 13,
+          "stockQuantity": 5,
           "productId": "9314",
           "key": "EB02-017:unverified:cardrush:9314",
           "number": "EB02-017",
@@ -266879,7 +266604,7 @@
           "id": "cardrush:9314",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "ナミ【R】{ EB02-017",
@@ -266887,7 +266612,7 @@
           "price": 780,
           "url": "https://www.cardrush-op.jp/product/7081",
           "stock": "in",
-          "stockQuantity": 22,
+          "stockQuantity": 19,
           "productId": "7081",
           "key": "EB02-017:normal:ja:standard",
           "number": "EB02-017",
@@ -266900,7 +266625,7 @@
           "id": "cardrush:7081",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "ナミ(パラレル/illust:Akiko Sugizono)【R/P】{ EB02-017",
@@ -266921,7 +266646,7 @@
           "id": "cardrush:7166",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態C〕ナミ【R】{ EB02-017",
@@ -266942,7 +266667,7 @@
           "id": "cardrush:16014",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態C〕ナミ(パラレル/illust:Akiko Sugizono)【R/P】{ EB02-017",
@@ -266963,7 +266688,7 @@
           "id": "cardrush:15088",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態C〕ナミ(漫画絵)【R】{ EB02-017",
@@ -266984,7 +266709,7 @@
           "id": "cardrush:11419",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態A-〕ナミ(漫画絵)【R】{ EB02-017",
@@ -267005,7 +266730,7 @@
           "id": "cardrush:10385",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態B〕ナミ(漫画絵)【R】{ EB02-017",
@@ -267026,7 +266751,7 @@
           "id": "cardrush:10331",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態B〕ナミ【R】{ EB02-017",
@@ -267047,7 +266772,7 @@
           "id": "cardrush:9721",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態A-〕ナミ【R】{ EB02-017",
@@ -267068,7 +266793,7 @@
           "id": "cardrush:7884",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態B〕ナミ(パラレル/illust:Akiko Sugizono)【R/P】{ EB02-017",
@@ -267089,7 +266814,7 @@
           "id": "cardrush:7343",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "〔状態A-〕ナミ(パラレル/illust:Akiko Sugizono)【R/P】{ EB02-017",
@@ -267110,7 +266835,7 @@
           "id": "cardrush:7210",
           "shopId": "cardrush",
           "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:42:38.767Z"
+          "observedAt": "2026-11-29T07:30:28.409Z"
         },
         {
           "title": "ゴムゴムの巨人(パラレル/漫画絵)【R/P】{ OP09-078",
@@ -270741,7 +270466,7 @@
           "id": "mercard:7083",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "ナミ【パラレル】《緑》",
@@ -270763,7 +270488,7 @@
           "id": "mercard:5107",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "ナミ【R】《緑》",
@@ -270785,7 +270510,7 @@
           "id": "mercard:5055",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "〔特価品〕ナミ【パラレル】《緑》 パラレル版 EB02-017",
@@ -270807,7 +270532,7 @@
           "id": "mercard:5181",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "〔特価品〕ナミ【R】《緑》 EB02-017",
@@ -270829,7 +270554,7 @@
           "id": "mercard:5217",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "〔特価品〕ナミ【プロモ】《緑》 3rdガイド版 EB02-017",
@@ -270851,7 +270576,7 @@
           "id": "mercard:7207",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "〔特価品・状態難〕ナミ【プロモ】《緑》 3rdガイド版 EB02-017",
@@ -270873,7 +270598,7 @@
           "id": "mercard:9109",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "〔特価品・状態難〕ナミ【パラレル】《緑》 パラレル版 EB02-017",
@@ -270895,7 +270620,7 @@
           "id": "mercard:10710",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "〔特価品・状態難〕ナミ【R】《緑》 EB02-017",
@@ -270917,7 +270642,7 @@
           "id": "mercard:11907",
           "shopId": "mercard",
           "pageUrl": "https://www.mercardop.jp/product-list?keyword=EB02-017",
-          "observedAt": "2026-11-28T23:45:19.162Z"
+          "observedAt": "2026-11-29T07:31:03.237Z"
         },
         {
           "title": "ゴムゴムの巨人【原作コマパラレル】《紫》",
@@ -272883,7 +272608,7 @@
           "id": "samurai:25005",
           "shopId": "samurai",
           "pageUrl": "https://www.torezamunet.com/product-list?keyword=OP09-078",
-          "observedAt": "2026-11-28T23:46:11.316Z"
+          "observedAt": "2026-11-29T07:31:14.201Z"
         },
         {
           "title": "ゴムゴムの巨人(SP/R)( OP09-078",
@@ -272905,7 +272630,7 @@
           "id": "samurai:32085",
           "shopId": "samurai",
           "pageUrl": "https://www.torezamunet.com/product-list?keyword=OP09-078",
-          "observedAt": "2026-11-28T23:46:11.316Z"
+          "observedAt": "2026-11-29T07:31:14.201Z"
         },
         {
           "title": "トニートニー・チョッパー(★R/パラレル)(EB02-003)",
@@ -280588,7 +280313,7 @@
           "id": "fukufuku:/products/detail/12711",
           "shopId": "fukufuku",
           "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017",
-          "observedAt": "2026-11-28T23:48:51.905Z"
+          "observedAt": "2026-11-29T07:31:49.249Z"
         },
         {
           "title": "【状態B】ナミ(パラレル/illust:Key animation)【R】【EB02-017】",
@@ -280610,7 +280335,7 @@
           "id": "fukufuku:/products/detail/9750",
           "shopId": "fukufuku",
           "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017",
-          "observedAt": "2026-11-28T23:48:51.905Z"
+          "observedAt": "2026-11-29T07:31:49.249Z"
         },
         {
           "title": "【状態C】ナミ【R】【EB02-017】",
@@ -280632,7 +280357,7 @@
           "id": "fukufuku:/products/detail/12753",
           "shopId": "fukufuku",
           "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017",
-          "observedAt": "2026-11-28T23:48:51.905Z"
+          "observedAt": "2026-11-29T07:31:49.249Z"
         },
         {
           "title": "【状態B】ナミ【R】【EB02-017】",
@@ -280654,7 +280379,7 @@
           "id": "fukufuku:/products/detail/6563",
           "shopId": "fukufuku",
           "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?name=EB02-017",
-          "observedAt": "2026-11-28T23:48:51.905Z"
+          "observedAt": "2026-11-29T07:31:49.249Z"
         },
         {
           "title": "ゴムゴムの巨人(箔押しフルアート)【R】【OP09-078】",
@@ -372604,6 +372329,11 @@
               "2026-11-28T23:47:05.735Z",
               420,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              420,
+              "in"
             ]
           ]
         },
@@ -372724,6 +372454,11 @@
               "2026-11-28T23:47:05.735Z",
               220,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              220,
+              "in"
             ]
           ]
         },
@@ -372807,6 +372542,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              120,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               120,
               "in"
             ]
@@ -372974,6 +372714,11 @@
               "2026-11-28T23:47:05.735Z",
               220,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              220,
+              "in"
             ]
           ]
         },
@@ -373059,6 +372804,11 @@
               "2026-11-28T23:47:05.735Z",
               180,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              180,
+              "in"
             ]
           ]
         },
@@ -373127,6 +372877,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              180,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               180,
               "in"
             ]
@@ -373254,6 +373009,11 @@
               "2026-11-28T23:47:05.735Z",
               180,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              180,
+              "in"
             ]
           ]
         },
@@ -373354,6 +373114,11 @@
               "2026-11-28T23:47:05.735Z",
               2580,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              2580,
+              "in"
             ]
           ]
         },
@@ -373424,6 +373189,11 @@
               "2026-11-28T23:47:05.735Z",
               50,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              50,
+              "in"
             ]
           ]
         },
@@ -373487,6 +373257,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              1000,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               1000,
               "in"
             ]
@@ -373597,6 +373372,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              4980,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               4980,
               "in"
             ]
@@ -373734,6 +373514,11 @@
               "2026-11-28T23:47:05.735Z",
               1780,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              1780,
+              "in"
             ]
           ]
         },
@@ -373864,6 +373649,11 @@
               "2026-11-28T23:47:05.735Z",
               180,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              180,
+              "in"
             ]
           ]
         },
@@ -373954,6 +373744,11 @@
               "2026-11-28T23:47:05.735Z",
               180,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              180,
+              "in"
             ]
           ]
         },
@@ -374037,6 +373832,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              120,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               120,
               "in"
             ]
@@ -374124,6 +373924,11 @@
               "2026-11-28T23:47:05.735Z",
               180,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              180,
+              "in"
             ]
           ]
         },
@@ -374207,6 +374012,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              220,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               220,
               "in"
             ]
@@ -374539,6 +374349,11 @@
               "2026-11-28T23:47:05.735Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -374654,6 +374469,11 @@
               "2026-11-28T23:47:05.735Z",
               120,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              120,
+              "in"
             ]
           ]
         },
@@ -374744,6 +374564,11 @@
               "2026-11-28T23:47:05.735Z",
               180,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              180,
+              "in"
             ]
           ]
         },
@@ -374829,6 +374654,11 @@
               "2026-11-28T23:47:05.735Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -374912,6 +374742,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              80,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               80,
               "in"
             ]
@@ -375514,6 +375349,11 @@
               "2026-11-28T23:47:05.735Z",
               120,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              120,
+              "in"
             ]
           ]
         },
@@ -375758,6 +375598,11 @@
             [
               "2026-11-28T23:47:36.651Z",
               1200,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              80,
               "in"
             ]
           ]
@@ -376294,6 +376139,11 @@
               "2026-11-28T23:47:36.651Z",
               30,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              30,
+              "in"
             ]
           ]
         },
@@ -376342,6 +376192,11 @@
             ],
             [
               "2026-11-28T23:47:36.651Z",
+              30,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               30,
               "in"
             ]
@@ -376474,6 +376329,11 @@
               "2026-11-28T23:47:36.651Z",
               30,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              30,
+              "in"
             ]
           ]
         },
@@ -376532,6 +376392,11 @@
             ],
             [
               "2026-11-28T23:47:36.651Z",
+              30,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               30,
               "in"
             ]
@@ -376594,6 +376459,11 @@
               "2026-11-28T23:47:36.651Z",
               30,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              30,
+              "in"
             ]
           ]
         },
@@ -376654,6 +376524,11 @@
               "2026-11-28T23:47:36.651Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -376704,6 +376579,11 @@
               "2026-11-28T23:47:36.651Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -376752,6 +376632,11 @@
             ],
             [
               "2026-11-28T23:47:36.651Z",
+              30,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               30,
               "in"
             ]
@@ -376844,6 +376729,11 @@
               "2026-11-28T23:47:05.735Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -376929,6 +376819,11 @@
               "2026-11-28T23:47:05.735Z",
               180,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              180,
+              "in"
             ]
           ]
         },
@@ -377012,6 +376907,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              180,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               180,
               "in"
             ]
@@ -377274,6 +377174,11 @@
               "2026-11-28T23:47:05.735Z",
               1000,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              1000,
+              "in"
             ]
           ]
         },
@@ -377347,6 +377252,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              120,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               120,
               "in"
             ]
@@ -377504,6 +377414,11 @@
               "2026-11-28T23:47:05.735Z",
               30,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              30,
+              "in"
             ]
           ]
         },
@@ -377582,6 +377497,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              30,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               30,
               "in"
             ]
@@ -377729,6 +377649,11 @@
               "2026-11-28T23:47:05.735Z",
               30,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              30,
+              "in"
             ]
           ]
         },
@@ -377797,6 +377722,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              30,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               30,
               "in"
             ]
@@ -377897,6 +377827,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              30,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               30,
               "in"
             ]
@@ -378619,6 +378554,11 @@
               "2026-11-28T23:47:36.651Z",
               30,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              30,
+              "in"
             ]
           ]
         },
@@ -379154,6 +379094,11 @@
               "2026-11-28T23:47:36.651Z",
               30,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              30,
+              "in"
             ]
           ]
         },
@@ -379217,6 +379162,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              520,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               520,
               "in"
             ]
@@ -379629,6 +379579,11 @@
               "2026-11-27T12:31:13.545Z",
               1480,
               "out"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
+              1480,
+              "in"
             ]
           ]
         },
@@ -380187,6 +380142,11 @@
             ],
             [
               "2026-11-28T23:47:05.735Z",
+              7980,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:25.641Z",
               7980,
               "in"
             ]
@@ -448324,6 +448284,11 @@
               "2026-11-28T23:44:25.913Z",
               680,
               "in"
+            ],
+            [
+              "2026-11-29T07:30:51.093Z",
+              680,
+              "in"
             ]
           ]
         },
@@ -448397,6 +448362,11 @@
             ],
             [
               "2026-11-28T23:44:25.913Z",
+              4980,
+              "in"
+            ],
+            [
+              "2026-11-29T07:30:51.093Z",
               4980,
               "in"
             ]
@@ -448474,6 +448444,11 @@
               "2026-11-28T23:44:25.913Z",
               3980,
               "in"
+            ],
+            [
+              "2026-11-29T07:30:51.093Z",
+              3980,
+              "in"
             ]
           ]
         },
@@ -448547,6 +448522,11 @@
             ],
             [
               "2026-11-28T23:44:25.913Z",
+              4980,
+              "in"
+            ],
+            [
+              "2026-11-29T07:30:51.093Z",
               4980,
               "in"
             ]
@@ -448624,6 +448604,11 @@
               "2026-11-28T23:44:25.913Z",
               3480,
               "out"
+            ],
+            [
+              "2026-11-29T07:30:51.093Z",
+              3480,
+              "out"
             ]
           ]
         },
@@ -448697,6 +448682,11 @@
             ],
             [
               "2026-11-28T23:44:25.913Z",
+              500,
+              "out"
+            ],
+            [
+              "2026-11-29T07:30:51.093Z",
               500,
               "out"
             ]
@@ -468749,6 +468739,11 @@
               "2026-11-28T23:47:58.070Z",
               29800,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              29800,
+              "in"
             ]
           ]
         },
@@ -468822,6 +468817,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              19800,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               19800,
               "in"
             ]
@@ -468899,6 +468899,11 @@
               "2026-11-28T23:47:58.070Z",
               24800,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              24800,
+              "in"
             ]
           ]
         },
@@ -468972,6 +468977,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              44800,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               44800,
               "in"
             ]
@@ -469049,6 +469059,11 @@
               "2026-11-28T23:47:58.070Z",
               12800,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              12800,
+              "in"
             ]
           ]
         },
@@ -469122,6 +469137,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              9980,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               9980,
               "in"
             ]
@@ -469199,6 +469219,11 @@
               "2026-11-28T23:47:58.070Z",
               13800,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              13800,
+              "in"
             ]
           ]
         },
@@ -469272,6 +469297,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              32800,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               32800,
               "in"
             ]
@@ -469349,6 +469379,11 @@
               "2026-11-28T23:47:58.070Z",
               9980,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              9980,
+              "in"
             ]
           ]
         },
@@ -469422,6 +469457,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              880,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               880,
               "in"
             ]
@@ -469499,6 +469539,11 @@
               "2026-11-28T23:47:58.070Z",
               1080,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              1080,
+              "in"
             ]
           ]
         },
@@ -469572,6 +469617,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              980,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               980,
               "in"
             ]
@@ -469649,6 +469699,11 @@
               "2026-11-28T23:47:58.070Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -469722,6 +469777,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              80,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               80,
               "in"
             ]
@@ -469799,6 +469859,11 @@
               "2026-11-28T23:47:58.070Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -469872,6 +469937,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              80,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               80,
               "in"
             ]
@@ -469949,6 +470019,11 @@
               "2026-11-28T23:47:58.070Z",
               380,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              380,
+              "in"
             ]
           ]
         },
@@ -470022,6 +470097,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              80,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               80,
               "in"
             ]
@@ -470149,6 +470229,11 @@
               "2026-11-28T23:47:58.070Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -470222,6 +470307,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              80,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               80,
               "in"
             ]
@@ -470299,6 +470389,11 @@
               "2026-11-28T23:47:58.070Z",
               20,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              20,
+              "in"
             ]
           ]
         },
@@ -470372,6 +470467,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              20,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               20,
               "in"
             ]
@@ -470449,6 +470549,11 @@
               "2026-11-28T23:47:58.070Z",
               20,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              20,
+              "in"
             ]
           ]
         },
@@ -470522,6 +470627,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              280,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               280,
               "in"
             ]
@@ -470599,6 +470709,11 @@
               "2026-11-28T23:47:58.070Z",
               20,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              20,
+              "in"
             ]
           ]
         },
@@ -470672,6 +470787,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              20,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               20,
               "in"
             ]
@@ -470749,6 +470869,11 @@
               "2026-11-28T23:47:58.070Z",
               50,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              50,
+              "in"
             ]
           ]
         },
@@ -470822,6 +470947,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              20,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               20,
               "in"
             ]
@@ -470899,6 +471029,11 @@
               "2026-11-28T23:47:58.070Z",
               30,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              30,
+              "in"
             ]
           ]
         },
@@ -470972,6 +471107,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              50,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               50,
               "in"
             ]
@@ -471049,6 +471189,11 @@
               "2026-11-28T23:47:58.070Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -471122,6 +471267,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              1080,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               1080,
               "in"
             ]
@@ -471199,6 +471349,11 @@
               "2026-11-28T23:47:58.070Z",
               20,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              20,
+              "in"
             ]
           ]
         },
@@ -471272,6 +471427,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              80,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               80,
               "in"
             ]
@@ -471349,6 +471509,11 @@
               "2026-11-28T23:47:58.070Z",
               20,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              20,
+              "in"
             ]
           ]
         },
@@ -471422,6 +471587,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              20,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               20,
               "in"
             ]
@@ -471499,6 +471669,11 @@
               "2026-11-28T23:47:58.070Z",
               50,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              50,
+              "in"
             ]
           ]
         },
@@ -471572,6 +471747,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              20,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               20,
               "in"
             ]
@@ -471649,6 +471829,11 @@
               "2026-11-28T23:47:58.070Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -471722,6 +471907,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              20,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               20,
               "in"
             ]
@@ -471799,6 +471989,11 @@
               "2026-11-28T23:47:58.070Z",
               280,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              280,
+              "in"
             ]
           ]
         },
@@ -471872,6 +472067,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              180,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               180,
               "in"
             ]
@@ -471949,6 +472149,11 @@
               "2026-11-28T23:47:58.070Z",
               20,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              20,
+              "in"
             ]
           ]
         },
@@ -472022,6 +472227,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              20,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               20,
               "in"
             ]
@@ -472099,6 +472309,11 @@
               "2026-11-28T23:47:58.070Z",
               20,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              20,
+              "in"
             ]
           ]
         },
@@ -472174,6 +472389,11 @@
               "2026-11-28T23:47:58.070Z",
               80,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
+              80,
+              "in"
             ]
           ]
         },
@@ -472247,6 +472467,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              80,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               80,
               "in"
             ]
@@ -474779,6 +475004,11 @@
               "2026-11-28T23:48:51.905Z",
               4980,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:49.249Z",
+              4980,
+              "in"
             ]
           ]
         },
@@ -475277,6 +475507,11 @@
             ],
             [
               "2026-11-28T23:48:51.905Z",
+              780,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:49.249Z",
               780,
               "in"
             ]
@@ -485559,6 +485794,11 @@
               "2026-11-28T23:42:38.767Z",
               3980,
               "in"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
+              3980,
+              "in"
             ]
           ]
         },
@@ -485632,6 +485872,11 @@
             ],
             [
               "2026-11-28T23:42:38.767Z",
+              4180,
+              "in"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
               4180,
               "in"
             ]
@@ -485709,6 +485954,11 @@
               "2026-11-28T23:42:38.767Z",
               420,
               "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
+              420,
+              "out"
             ]
           ]
         },
@@ -485782,6 +486032,11 @@
             ],
             [
               "2026-11-28T23:42:38.767Z",
+              1780,
+              "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
               1780,
               "out"
             ]
@@ -485859,6 +486114,11 @@
               "2026-11-28T23:42:38.767Z",
               1780,
               "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
+              1780,
+              "out"
             ]
           ]
         },
@@ -485932,6 +486192,11 @@
             ],
             [
               "2026-11-28T23:42:38.767Z",
+              3480,
+              "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
               3480,
               "out"
             ]
@@ -486009,6 +486274,11 @@
               "2026-11-28T23:42:38.767Z",
               2780,
               "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
+              2780,
+              "out"
             ]
           ]
         },
@@ -486082,6 +486352,11 @@
             ],
             [
               "2026-11-28T23:42:38.767Z",
+              620,
+              "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
               620,
               "out"
             ]
@@ -486159,6 +486434,11 @@
               "2026-11-28T23:42:38.767Z",
               780,
               "in"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
+              780,
+              "in"
             ]
           ]
         },
@@ -486232,6 +486512,11 @@
             ],
             [
               "2026-11-28T23:42:38.767Z",
+              740,
+              "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
               740,
               "out"
             ]
@@ -486309,6 +486594,11 @@
               "2026-11-28T23:42:38.767Z",
               2780,
               "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
+              2780,
+              "out"
             ]
           ]
         },
@@ -486382,6 +486672,11 @@
             ],
             [
               "2026-11-28T23:42:38.767Z",
+              3480,
+              "out"
+            ],
+            [
+              "2026-11-29T07:30:28.409Z",
               3480,
               "out"
             ]
@@ -489559,6 +489854,11 @@
               "2026-11-28T23:45:19.162Z",
               9480,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
+              9480,
+              "in"
             ]
           ]
         },
@@ -489632,6 +489932,11 @@
             ],
             [
               "2026-11-28T23:45:19.162Z",
+              5980,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
               5980,
               "in"
             ]
@@ -489709,6 +490014,11 @@
               "2026-11-28T23:45:19.162Z",
               980,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
+              980,
+              "in"
             ]
           ]
         },
@@ -489782,6 +490092,11 @@
             ],
             [
               "2026-11-28T23:45:19.162Z",
+              3980,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
               3980,
               "in"
             ]
@@ -489859,6 +490174,11 @@
               "2026-11-28T23:45:19.162Z",
               580,
               "out"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
+              580,
+              "out"
             ]
           ]
         },
@@ -489932,6 +490252,11 @@
             ],
             [
               "2026-11-28T23:45:19.162Z",
+              2480,
+              "out"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
               2480,
               "out"
             ]
@@ -490009,6 +490334,11 @@
               "2026-11-28T23:45:19.162Z",
               2480,
               "out"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
+              2480,
+              "out"
             ]
           ]
         },
@@ -490084,6 +490414,11 @@
               "2026-11-28T23:45:19.162Z",
               1980,
               "out"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
+              1980,
+              "out"
             ]
           ]
         },
@@ -490157,6 +490492,11 @@
             ],
             [
               "2026-11-28T23:45:19.162Z",
+              280,
+              "out"
+            ],
+            [
+              "2026-11-29T07:31:03.237Z",
               280,
               "out"
             ]
@@ -492109,6 +492449,11 @@
               "2026-11-28T23:46:11.316Z",
               50,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:14.201Z",
+              50,
+              "in"
             ]
           ]
         },
@@ -492177,6 +492522,11 @@
             ],
             [
               "2026-11-28T23:46:11.316Z",
+              37800,
+              "out"
+            ],
+            [
+              "2026-11-29T07:31:14.201Z",
               37800,
               "out"
             ]
@@ -502014,6 +502364,11 @@
               "2026-11-28T23:48:51.905Z",
               5980,
               "in"
+            ],
+            [
+              "2026-11-29T07:31:49.249Z",
+              5980,
+              "in"
             ]
           ]
         },
@@ -502087,6 +502442,11 @@
             ],
             [
               "2026-11-28T23:48:51.905Z",
+              2980,
+              "out"
+            ],
+            [
+              "2026-11-29T07:31:49.249Z",
               2980,
               "out"
             ]
@@ -502164,6 +502524,11 @@
               "2026-11-28T23:48:51.905Z",
               180,
               "out"
+            ],
+            [
+              "2026-11-29T07:31:49.249Z",
+              180,
+              "out"
             ]
           ]
         },
@@ -502237,6 +502602,11 @@
             ],
             [
               "2026-11-28T23:48:51.905Z",
+              100,
+              "out"
+            ],
+            [
+              "2026-11-29T07:31:49.249Z",
               100,
               "out"
             ]
@@ -513602,6 +513972,11 @@
             ],
             [
               "2026-11-28T23:47:58.070Z",
+              20,
+              "in"
+            ],
+            [
+              "2026-11-29T07:31:37.322Z",
               20,
               "in"
             ]
@@ -551159,13 +551534,13 @@
         }
       },
       "firstObservedAt": "2026-11-21T16:23:47.606Z",
-      "lastObservedAt": "2026-11-28T23:50:17.932Z",
-      "generatedAt": "2026-11-28T23:50:29.286Z"
+      "lastObservedAt": "2026-11-29T07:31:49.249Z",
+      "generatedAt": "2026-11-29T07:32:03.296Z"
     },
     "public/data/coverage.json": {
       "schemaVersion": 1,
-      "generatedAt": "2026-11-28T23:50:30.078Z",
-      "snapshotGeneratedAt": "2026-11-28T23:50:28.238Z",
+      "generatedAt": "2026-11-29T07:32:03.857Z",
+      "snapshotGeneratedAt": "2026-11-29T07:32:02.623Z",
       "scope": "手元の弾マスターに登録されているOP01〜18、EB01〜05、PRB01〜02、ST01〜36の61シリーズ。プロモ・ドン・未登録の新商品は対象外。",
       "catalogSource": "https://www.onepiece-cardgame.com/cardlist/",
       "notes": [
@@ -551385,7 +551760,7 @@
           "label": "ブースターパック 神の支配【OP-18】",
           "registeredShops": 10,
           "knownPagesCoveredShops": 6,
-          "offers": 1563
+          "offers": 1550
         },
         {
           "id": "PRB01",
@@ -558849,9 +559224,9 @@
           "shopId": "onehappy",
           "shopName": "ワンハッピー",
           "status": "known_pages_covered",
-          "fresh": true,
-          "offerCount": 156,
-          "cardNumbers": 125,
+          "fresh": false,
+          "offerCount": 143,
+          "cardNumbers": 113,
           "registeredRoots": [
             "https://www.onehappy.co.jp/view/category/OP18_ALL"
           ],
@@ -559601,7 +559976,7 @@
           "shopId": "tierone",
           "shopName": "ティアワン",
           "status": "known_pages_covered",
-          "fresh": true,
+          "fresh": false,
           "offerCount": 213,
           "cardNumbers": 126,
           "registeredRoots": [
