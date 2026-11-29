@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T23:50:30.078Z",
-  "snapshotGeneratedAt": "2026-11-28T23:50:28.238Z",
+  "generatedAt": "2026-11-29T07:32:03.857Z",
+  "snapshotGeneratedAt": "2026-11-29T07:32:02.623Z",
   "scope": "手元の弾マスターに登録されているOP01〜18、EB01〜05、PRB01〜02、ST01〜36の61シリーズ。プロモ・ドン・未登録の新商品は対象外。",
   "catalogSource": "https://www.onepiece-cardgame.com/cardlist/",
   "notes": [
@@ -221,7 +221,7 @@
       "label": "ブースターパック 神の支配【OP-18】",
       "registeredShops": 10,
       "knownPagesCoveredShops": 6,
-      "offers": 1563
+      "offers": 1550
     },
     {
       "id": "PRB01",
@@ -7685,9 +7685,9 @@
       "shopId": "onehappy",
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
-      "fresh": true,
-      "offerCount": 156,
-      "cardNumbers": 125,
+      "fresh": false,
+      "offerCount": 143,
+      "cardNumbers": 113,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/OP18_ALL"
       ],
@@ -8437,7 +8437,7 @@
       "shopId": "tierone",
       "shopName": "ティアワン",
       "status": "known_pages_covered",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 213,
       "cardNumbers": 126,
       "registeredRoots": [
