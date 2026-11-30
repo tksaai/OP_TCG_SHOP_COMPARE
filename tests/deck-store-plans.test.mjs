@@ -13,7 +13,7 @@ test('complete one-store rankings use confirmed quantities, show ties and exclud
  assert.deepEqual(plans.complete.map(p=>[p.shop.id,p.base.total]),[['b',360],['c',360],['a',400]]);
  assert.deepEqual(plans.partial.map(p=>p.shop.id),['partial']);assert.deepEqual(plans.unavailable.map(p=>p.shop.id),['unknown']);
  const html=renderDeckStorePlans(plans,data.shops);assert.equal((html.match(/deck-store-rank">1位/g)||[]).length,2);
- assert.match(html,/送料別/);assert.match(html,/在庫枚数未確認/);assert.match(html,/参考合計 ¥4/);
+ assert.match(html,/送料込み参考合計/);assert.match(html,/在庫枚数未確認/);assert.match(html,/参考合計 ¥4/);
 });
 test('primary stock is preserved and only missing copies are bought elsewhere without reusing the primary inventory',()=>{
  const data=snapshot([offer('a',one,100,2),offer('b',one,30,4)]),plans=planDeckStores([entry(one,4)],data,{now});

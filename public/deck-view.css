@@ -42,8 +42,8 @@
 .catalog-note{margin:12px 16px}
 .deck-store-plans{margin:28px 0}.deck-store-plans>h2{font-size:21px}.deck-store-plans>h3{margin-top:28px}
 .deck-complete-ranking{list-style:none;padding:0;display:grid;gap:10px}
-.deck-complete-ranking li{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:16px;border:1px solid var(--line);border-radius:8px;background:#fff}
-.deck-store-rank{font-size:15px;color:var(--green);font-weight:700}.deck-complete-ranking li>div{flex:1;min-width:130px}.deck-complete-ranking li>div span{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+.deck-complete-ranking>li{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:16px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.deck-store-rank{font-size:15px;color:var(--green);font-weight:700}.deck-complete-ranking>li>div{flex:1;min-width:130px}.deck-complete-ranking>li>div>span{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
 .deck-store-price{font-size:23px;color:var(--green)}.deck-store-plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
 .deck-store-plan{min-width:0;background:#fff;border:1px solid var(--line);border-radius:9px;padding:20px;overflow-wrap:anywhere}
 .deck-store-plan p,.deck-store-plan li{font-size:14px;line-height:1.8}.deck-store-plan h3{font-size:18px}.deck-store-plan h4{font-size:15px;margin:18px 0 8px}
@@ -53,3 +53,8 @@
 .deck-fill-plan{border-top:1px solid var(--line);margin-top:16px}.deck-fill-details ul{list-style:none;padding:0}.deck-fill-details li{padding:12px 0;border-bottom:1px solid var(--line)}.deck-fill-details li>strong,.deck-fill-details li>span{display:block}
 .deck-fill-details .offer-date{margin-top:6px}.deck-no-stock{margin-top:20px}
 @media(max-width:760px){.deck-store-plan{padding:15px}.deck-complete-ranking li{gap:10px}.deck-complete-ranking .secondary{width:100%;white-space:normal}.deck-store-price{font-size:21px}}
+.deck-shipping{margin:12px 0;padding:12px 14px;border:1px solid var(--border,#d8e0e8);border-radius:10px;background:var(--surface,#fff);font-size:.9rem;overflow-wrap:anywhere}
+.deck-shipping p{margin:5px 0}.deck-shipping summary,.deck-shipping-rules summary{cursor:pointer;font-weight:600}
+.deck-shipping ul,.deck-shipping-rules ul{padding-left:20px}.deck-shipping li,.deck-shipping-rules li{margin:12px 0;display:list-item}
+.deck-shipping-rules{margin:18px 0;padding:14px;border:1px solid var(--border,#d8e0e8);border-radius:10px}
+.deck-shipping-rules p{font-size:.85rem}.deck-complete-ranking>li>.deck-shipping{flex:1 1 100%;width:100%;margin-bottom:0}
