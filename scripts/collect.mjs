@@ -8,7 +8,7 @@ import {identify} from './lib/identity.mjs';
 import {mergeQueue,nextPage,addDiscovered} from './lib/crawl-plan.mjs';
 import {mergeHistory} from './lib/price-history.mjs';
 import {audit} from './audit-coverage.mjs';
-import {lookupTargets,promoteLookups,parseRequestedCards,lookupReport} from './lib/card-lookup.mjs';
+import {orderedLookupTargets,promoteLookups,parseRequestedCards,lookupReport} from './lib/card-lookup.mjs';
 import {nextCatalogLookup} from './lib/catalog-lookup.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export async function collect({only=null,maxPages=null,series=null,reparseOnly=false}={}) {
@@ -46,10 +46,11 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
       if(only && shop.id!==only) continue;
       if(!shop.enabled) {statuses.set(shop.id,{...shop,status:'paused',message:shop.note});continue;}
       if(series && !shop.seriesSeeds?.[series]?.length)continue;
-      const targets=lookupTargets(shop,watchCards).sort((a,b)=>(client.state.pages[a]?.checkedAt||0)-(client.state.pages[b]?.checkedAt||0));
+      const targets=orderedLookupTargets(shop,watchCards,pages,queues[shop.id]||[],client.state.pages);
       const catalogTarget=!series&&!requested.length?nextCatalogLookup(shop,catalog,client.state.pages,targets):null;
-      // Preserve the first two priority searches and reserve one existing slot for the DB.
-      if(catalogTarget){targets.splice(Math.min(2,targets.length),0,catalogTarget.url);console.log(`${shop.name}: DB巡回対象 ${catalogTarget.number}`);}
+      // Rotate three watched pages, reserve one DB slot and leave general rotation.
+      // Explicit manual requests may use all existing slots, never a larger budget.
+      if(catalogTarget){targets.splice(Math.min(3,targets.length),0,catalogTarget.url);console.log(`${shop.name}: DB巡回対象 ${catalogTarget.number}`);}
       const seeds=[...targets,...shop.seeds.map(s=>new URL(s,shop.origin).href)];
       const queue=queues[shop.id]=promoteLookups(mergeQueue(queues[shop.id]||[],seeds),targets);
       const roots=series?shop.seriesSeeds[series].map(s=>new URL(s,shop.origin).href):null;
@@ -57,7 +58,8 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
       let read=0,errors=[],freshest=null;
       const limit=Math.min(maxPages || config.policy.maxPagesPerShopPerRun,config.policy.maxPagesPerShopPerRun);
       for(let i=0;i<limit;i++) {
-        const url=nextPage(queue,visited,roots||(i<Math.min(catalogTarget?3:2,targets.length)?[targets[i]]:null));if(!url)break;
+        const priority=!roots&&i<Math.min(requested.length?limit:catalogTarget?4:3,targets.length);
+        const url=nextPage(queue,visited,roots||(priority?[targets[i]]:null),{exact:priority});if(!url)break;
         if(new URL(url).origin!==shop.origin) {errors.push('設定外のドメインを拒否');continue;}
         try {
           const result=await client.page(url);

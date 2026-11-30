@@ -6,6 +6,15 @@ const policy={staleAfterHours:36};
 const offer=(number,shopId,price,extra={})=>({number,shopId,id:`${shopId}:${number}`,key:`${number}:normal:ja:standard`,verified:true,variant:'normal',language:'ja',condition:'standard',stock:'in',observedAt:new Date(now-3600000).toISOString(),price,...extra});
 const snapshot=offers=>({policy,offers});
 
+test('expired standard prices explain missing deck quotes without treating stale stock as purchasable',()=>{
+ const entries=parseSimDeck('4xEB02-061\n4xOP18-066');
+ const data=snapshot([offer('EB02-061','a',380,{stockQuantity:4,observedAt:new Date(now-37*3600000).toISOString()}),offer('OP18-066','a',10,{condition:'played',verified:false})]);
+ const quote=priceDeck(entries,data,{now});
+ assert.equal(quote.total,null);assert.equal(quote.pricedQuantity,0);
+ assert.match(quote.rows[0].reason,/期限切れ.*36時間/);
+ assert.doesNotMatch(quote.rows[1].reason,/期限切れ/);
+});
+
 test('Sim input preserves leader and all quantities; normalizes whitespace and combines duplicate rows',()=>{
   const entries=parseSimDeck('\uFEFF1xOP01-001\r\n\r\n ２×op01-016 \r\n2X OP01-016\n4xST01-012');
   assert.deepEqual(entries,[{number:'OP01-001',quantity:1},{number:'OP01-016',quantity:4},{number:'ST01-012',quantity:4}]);

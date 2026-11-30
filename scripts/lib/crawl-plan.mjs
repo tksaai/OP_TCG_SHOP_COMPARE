@@ -22,9 +22,9 @@ export function mergeQueue(previous,seeds) {
   const added=seeds.map(canonicalPage).filter(url=>!old.includes(url));
   return [...new Set([...added,...old])];
 }
-export function nextPage(queue,visited,roots=null) {
-  const keys=roots?.map(listKey);
-  const index=queue.findIndex(url=>!visited.has(url)&&(!keys||keys.includes(listKey(url))));
+export function nextPage(queue,visited,roots=null,{exact=false}={}) {
+  const key=exact?canonicalPage:listKey,keys=roots?.map(key);
+  const index=queue.findIndex(url=>!visited.has(url)&&(!keys||keys.includes(key(url))));
   if(index<0)return null;
   const [url]=queue.splice(index,1);queue.push(url);visited.add(url);return url;
 }
