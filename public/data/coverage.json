@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:53:21.490Z",
-  "snapshotGeneratedAt": "2026-11-30T13:53:19.509Z",
+  "generatedAt": "2026-11-30T23:37:51.170Z",
+  "snapshotGeneratedAt": "2026-11-30T23:37:49.823Z",
   "scope": "手元の弾マスターに登録されているOP01〜18、EB01〜05、PRB01〜02、ST01〜36の61シリーズ。プロモ・ドン・未登録の新商品は対象外。",
   "catalogSource": "https://www.onepiece-cardgame.com/cardlist/",
   "notes": [
@@ -74,7 +74,7 @@
       "label": "エクストラブースター Anime 25th collection【EB-02】",
       "registeredShops": 9,
       "knownPagesCoveredShops": 8,
-      "offers": 918
+      "offers": 957
     },
     {
       "id": "EB03",
@@ -221,7 +221,7 @@
       "label": "ブースターパック 神の支配【OP-18】",
       "registeredShops": 10,
       "knownPagesCoveredShops": 6,
-      "offers": 1543
+      "offers": 1569
     },
     {
       "id": "PRB01",
@@ -511,7 +511,7 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 264,
+      "offerCount": 271,
       "cardNumbers": 86,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/59"
@@ -843,7 +843,7 @@
       "shopName": "カードラッシュ",
       "status": "partial",
       "fresh": false,
-      "offerCount": 217,
+      "offerCount": 220,
       "cardNumbers": 125,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/143"
@@ -4044,7 +4044,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 105,
+      "offerCount": 114,
       "cardNumbers": 80,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/223"
@@ -4376,7 +4376,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 151,
+      "offerCount": 152,
       "cardNumbers": 124,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/402"
@@ -4877,7 +4877,7 @@
       "shopName": "メルカード",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 89,
+      "offerCount": 102,
       "cardNumbers": 61,
       "registeredRoots": [
         "https://www.mercardop.jp/product-group/49"
@@ -5207,7 +5207,7 @@
       "shopName": "メルカード",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 154,
+      "offerCount": 158,
       "cardNumbers": 120,
       "registeredRoots": [
         "https://www.mercardop.jp/product-group/88"
@@ -6456,7 +6456,7 @@
       "shopName": "トレカ侍",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 103,
+      "offerCount": 104,
       "cardNumbers": 80,
       "registeredRoots": [
         "https://www.torezamunet.com/product-list/624"
@@ -6468,7 +6468,9 @@
         "https://www.torezamunet.com/product-list?keyword=EB01-001&main_category=346&sub_category=624",
         "https://www.torezamunet.com/product-list?keyword=P-002&main_category=346&sub_category=624",
         "https://www.torezamunet.com/product-list?keyword=EB02-001&main_category=346&sub_category=624",
-        "https://www.torezamunet.com/product-list?keyword=P-003&main_category=346&sub_category=624"
+        "https://www.torezamunet.com/product-list?keyword=P-003&main_category=346&sub_category=624",
+        "https://www.torezamunet.com/product-list?keyword=EB02-061&main_category=346&sub_category=624",
+        "https://www.torezamunet.com/product-list?keyword=EB02-041&main_category=346&sub_category=624"
       ],
       "lists": [
         {
@@ -6868,7 +6870,10 @@
         "https://www.torezamunet.com/product-list?keyword=OP18-021&main_category=346&sub_category=691",
         "https://www.torezamunet.com/product-list?keyword=P-001&main_category=346&sub_category=691",
         "https://www.torezamunet.com/product-list?keyword=P-002&main_category=346&sub_category=691",
-        "https://www.torezamunet.com/product-list?keyword=P-003&main_category=346&sub_category=691"
+        "https://www.torezamunet.com/product-list?keyword=P-003&main_category=346&sub_category=691",
+        "https://www.torezamunet.com/product-list?keyword=OP18-066&main_category=346&sub_category=691",
+        "https://www.torezamunet.com/product-list?keyword=OP18-061&main_category=346&sub_category=691",
+        "https://www.torezamunet.com/product-list?keyword=OP18-072&main_category=346&sub_category=691"
       ],
       "lists": [
         {
@@ -7386,8 +7391,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": true,
-      "offerCount": 114,
-      "cardNumbers": 86,
+      "offerCount": 115,
+      "cardNumbers": 87,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct263"
       ],
@@ -7401,7 +7406,7 @@
           "savedPageCount": 3,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-11-30T00:25:21.272Z",
+          "oldestObservedAt": "2026-11-30T23:34:37.285Z",
           "knownPagesComplete": true
         }
       ]
@@ -7716,8 +7721,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 142,
-      "cardNumbers": 114,
+      "offerCount": 159,
+      "cardNumbers": 125,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/OP18_ALL"
       ],
@@ -8606,8 +8611,8 @@
       "shopName": "ティアワン",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 171,
-      "cardNumbers": 124,
+      "offerCount": 167,
+      "cardNumbers": 123,
       "registeredRoots": [
         "https://tier-one-onepiece.jp/view/category/op18"
       ],
@@ -8621,7 +8626,7 @@
           "savedPageCount": 4,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-11-28T17:41:17.697Z",
+          "oldestObservedAt": "2026-11-28T23:48:40.097Z",
           "knownPagesComplete": true
         }
       ]
@@ -9176,7 +9181,7 @@
       "shopName": "福福トレカ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 73,
+      "offerCount": 81,
       "cardNumbers": 49,
       "registeredRoots": [
         "https://onepiece.fukufukutoreka.com/products/list?category_id=405"
@@ -9456,8 +9461,8 @@
       "shopName": "福福トレカ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 71,
-      "cardNumbers": 64,
+      "offerCount": 74,
+      "cardNumbers": 66,
       "registeredRoots": [
         "https://onepiece.fukufukutoreka.com/products/list?category_id=435"
       ],
@@ -10107,7 +10112,7 @@
       "shopId": "torecolo",
       "shopName": "トレコロ",
       "status": "known_pages_covered",
-      "fresh": false,
+      "fresh": true,
       "offerCount": 240,
       "cardNumbers": 125,
       "registeredRoots": [
@@ -10123,7 +10128,7 @@
           "savedPageCount": 5,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-11-28T17:42:55.518Z",
+          "oldestObservedAt": "2026-11-30T00:28:01.408Z",
           "knownPagesComplete": true
         }
       ]
@@ -10230,8 +10235,8 @@
       "shopName": "トレコロ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 162,
-      "cardNumbers": 121,
+      "offerCount": 164,
+      "cardNumbers": 123,
       "registeredRoots": [
         "https://www.torecolo.jp/shop/c/c10732066/"
       ],
