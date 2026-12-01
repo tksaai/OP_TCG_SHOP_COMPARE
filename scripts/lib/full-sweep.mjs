@@ -17,10 +17,11 @@ export function appendSweep(queue,urls,shop){
   }
   return queue;
 }
-export function nextSweepPage(queue,visited,shop,pageState={},now=Date.now(),auxiliary=[]){
+export function nextSweepPage(queue,visited,shop,pageState={},now=Date.now(),auxiliary=[],{preferUnvisited=false}={}){
   const due=url=>!visited.has(url)&&(!pageState[url]||now-pageState[url].checkedAt>=3*3600000);
   const preferred=auxiliary.find(url=>queue.includes(url)&&due(url));
-  const index=preferred?queue.indexOf(preferred):queue.findIndex(url=>isBulkPage(shop,url)&&due(url));
+  const unseen=preferUnvisited?queue.findIndex(url=>isBulkPage(shop,url)&&due(url)&&!pageState[url]):-1;
+  const index=preferred?queue.indexOf(preferred):unseen>=0?unseen:queue.findIndex(url=>isBulkPage(shop,url)&&due(url));
   if(index<0)return null;
   const [url]=queue.splice(index,1);queue.push(url);visited.add(url);return url;
 }

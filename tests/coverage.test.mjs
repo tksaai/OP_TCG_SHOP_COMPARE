@@ -20,6 +20,11 @@ test('shop navigation identifies series by observed labels rather than guessed c
  const d=discoverSeries(shop,['<a href="/product-group/23">【EB-05】Heroines</a><a href="/product/99">OP01-001</a>']);
  assert.deepEqual(d.EB05,['https://example.com/product-group/23']);assert.equal(d.OP01,undefined);
 });
+test('image-only navigation exposes a series while mixed-series banners remain ambiguous',()=>{
+ const d=discoverSeries(shop,['<a href="/products/list?category_id=433"><img alt="EB-05 Heroines Edition vol.2"></a><a href="/products/list?category_id=431"><img alt="スタートデッキST31～ST36"></a>']);
+ assert.deepEqual(d.EB05,['https://example.com/products/list?category_id=433']);
+ assert.equal(d.ST31,undefined);assert.equal(d.ST36,undefined);
+});
 test('configured literal series URLs count as registered even when nav labels omit the code',()=>{
  const s={...shop,seeds:['/sell/opc/s/op01'],seriesSeeds:{}};
  const d=discoverSeries(s,[]);assert.deepEqual(d.OP01,['https://example.com/sell/opc/s/op01']);

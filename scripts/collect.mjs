@@ -72,7 +72,7 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
         // The last slot alternates watched cards and DB discovery every scheduled run.
         const dbTurn=Math.floor(Date.now()/(3*3600000))%2===1;
         const extra=i===limit-1?(dbTurn&&catalogTarget?[catalogTarget.url]:targets.filter(u=>u!==catalogTarget?.url)):[];
-        const url=automatic?(nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),extra)||nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),targets)):nextPage(queue,visited,roots||(priority?[targets[i]]:null),{exact:priority});if(!url)break;
+        const url=automatic?(nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),extra,{preferUnvisited:i<2})||nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),targets)):nextPage(queue,visited,roots||(priority?[targets[i]]:null),{exact:priority});if(!url)break;
         if(new URL(url).origin!==shop.origin) {errors.push('設定外のドメインを拒否');continue;}
         try {
           const result=await client.page(url);

@@ -40,6 +40,15 @@ test('budget exhaustion carries the unrequested page forward instead of silently
  const visited=new Set();assert.equal(nextSweepPage(queue,visited,shop,{},now),url(1));
  assert.equal(nextSweepPage(queue,visited,shop,{},now),url(2));
 });
+test('discovery slots avoid repeating every old page before discovering the next page, while refresh slots stay fair',()=>{
+ const queue=[url(1),url(2),url(3)],state={[url(1)]:{checkedAt:now-86400000},[url(2)]:{checkedAt:now-86400000}},visited=new Set();
+ assert.equal(nextSweepPage(queue,visited,shop,state,now,[],{preferUnvisited:true}),url(3));
+ appendSweep(queue,[url(4)],shop);
+ assert.equal(nextSweepPage(queue,visited,shop,state,now,[],{preferUnvisited:true}),url(4));
+ appendSweep(queue,[url(5)],shop);
+ assert.equal(nextSweepPage(queue,visited,shop,state,now),url(1));
+ assert.equal(nextSweepPage(queue,visited,shop,state,now),url(2));
+});
 test('discovered series survive checkpoint metadata and reprints cannot enter original normal-price groups',()=>{
  const html='<a href="/product-group/23">PRB01 再録</a><a href="https://evil.example/product-group/1">ST01</a>';
  const seriesLinks=discoverSeries(shop,[html]);

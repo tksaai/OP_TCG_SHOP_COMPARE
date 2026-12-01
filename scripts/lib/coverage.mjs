@@ -11,7 +11,11 @@ export function discoverSeries(shop,documents){
     }catch{}
   };
   for(const html of documents){
-    for(const m of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi))add(m[2],clean(m[1]));
+    for(const m of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
+      // Some stores use only image banners for series navigation.
+      const alts=[...m[2].matchAll(/<img\b[^>]*\balt=["']([^"']*)["']/gi)].map(x=>x[1]).join(' ');
+      add(`${m[2]} ${alts}`,clean(m[1]));
+    }
     for(const m of html.matchAll(/globalObj\.(productCategoryNameList|productGroupNameList)\s*=\s*(\[[^\n]*\]);/g)){
       try{const walk=items=>{for(const x of items){if(x.id)add(x.name,`/product-${m[1]==='productCategoryNameList'?'list':'group'}/${x.id}`);if(Array.isArray(x.sub))walk(x.sub);}};walk(JSON.parse(m[2]));}catch{}
     }
