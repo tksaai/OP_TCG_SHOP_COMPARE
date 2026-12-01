@@ -5,11 +5,13 @@ import {createHash} from 'node:crypto';
 import {PoliteClient,readJson,atomicJson} from './lib/http.mjs';
 import {parsePage} from './lib/adapters.mjs';
 import {identify} from './lib/identity.mjs';
-import {mergeQueue,nextPage,addDiscovered} from './lib/crawl-plan.mjs';
+import {mergeQueue,nextPage} from './lib/crawl-plan.mjs';
 import {mergeHistory} from './lib/price-history.mjs';
 import {audit} from './audit-coverage.mjs';
 import {orderedLookupTargets,promoteLookups,parseRequestedCards,lookupReport} from './lib/card-lookup.mjs';
 import {nextCatalogLookup} from './lib/catalog-lookup.mjs';
+import {discoverSeries,withDiscoveredSeries} from './lib/coverage.mjs';
+import {appendSweep,nextSweepPage,deferSweepPage,sweepReport} from './lib/full-sweep.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export async function collect({only=null,maxPages=null,series=null,reparseOnly=false}={}) {
   const automation=await readJson(path.join(ROOT,'config/automation.json'),{});
@@ -35,7 +37,9 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
         const shop=config.shops.find(s=>s.id===page.shopId);if(!shop?.enabled)continue;
         const cached=await readJson(path.join(dir,'http',`${createHash('sha256').update(url).digest('hex')}.json`),null);
         if(!cached)throw new Error(`再解析用HTMLがありません: ${url}`);
-        const parsed=parsePage(shop,cached.body,url);
+        const runtimeShop=withDiscoveredSeries(shop,pages);
+        runtimeShop.seriesSeeds=discoverSeries(runtimeShop,[cached.body]);
+        const parsed=parsePage(runtimeShop,cached.body,url);
         if(!parsed.offers.length)throw new Error(`再解析で商品が0件になりました: ${url}`);
         page.offers=parsed.offers; // Retain original observedAt, including failures/stale pages.
       }
@@ -46,39 +50,56 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
       if(only && shop.id!==only) continue;
       if(!shop.enabled) {statuses.set(shop.id,{...shop,status:'paused',message:shop.note});continue;}
       if(series && !shop.seriesSeeds?.[series]?.length)continue;
-      const targets=orderedLookupTargets(shop,watchCards,pages,queues[shop.id]||[],client.state.pages);
-      const catalogTarget=!series&&!requested.length?nextCatalogLookup(shop,catalog,client.state.pages,targets):null;
-      // Rotate three watched pages, reserve one DB slot and leave general rotation.
-      // Explicit manual requests may use all existing slots, never a larger budget.
-      if(catalogTarget){targets.splice(Math.min(3,targets.length),0,catalogTarget.url);console.log(`${shop.name}: DB巡回対象 ${catalogTarget.number}`);}
-      const seeds=[...targets,...shop.seeds.map(s=>new URL(s,shop.origin).href)];
-      const queue=queues[shop.id]=promoteLookups(mergeQueue(queues[shop.id]||[],seeds),targets);
+      const runtimeShop=withDiscoveredSeries(shop,pages);
+      // Reuse a few recent cached navigation menus to seed all series at no HTTP cost.
+      for(const [url,page]of Object.entries(pages).filter(([,p])=>p.shopId===shop.id).sort((a,b)=>b[1].observedAt.localeCompare(a[1].observedAt)).slice(0,3)){
+        const cached=await readJson(path.join(dir,'http',`${createHash('sha256').update(url).digest('hex')}.json`),null);
+        if(cached?.body){runtimeShop.seriesSeeds=discoverSeries(runtimeShop,[cached.body]);page.seriesLinks=runtimeShop.seriesSeeds;}
+      }
+      const targets=orderedLookupTargets(runtimeShop,watchCards,pages,queues[shop.id]||[],client.state.pages);
+      const catalogTarget=!series&&!requested.length?nextCatalogLookup(runtimeShop,catalog,client.state.pages,targets):null;
+      if(catalogTarget){targets.push(catalogTarget.url);console.log(`${shop.name}: DB補完候補 ${catalogTarget.number}`);}
+      const seeds=[...shop.seeds.map(s=>new URL(s,shop.origin).href),...Object.values(runtimeShop.seriesSeeds).flat().map(s=>new URL(s,shop.origin).href),...targets];
+      const automatic=!requested.length&&!series;
+      const queue=queues[shop.id]=automatic?appendSweep(queues[shop.id]||[],seeds,shop):promoteLookups(mergeQueue(queues[shop.id]||[],seeds),targets);
       const roots=series?shop.seriesSeeds[series].map(s=>new URL(s,shop.origin).href):null;
       const visited=new Set();
       let read=0,errors=[],freshest=null;
       const limit=Math.min(maxPages || config.policy.maxPagesPerShopPerRun,config.policy.maxPagesPerShopPerRun);
       for(let i=0;i<limit;i++) {
         const priority=!roots&&i<Math.min(requested.length?limit:catalogTarget?4:3,targets.length);
-        const url=nextPage(queue,visited,roots||(priority?[targets[i]]:null),{exact:priority});if(!url)break;
+        // Bulk pages get the first slots even when the host has little budget left.
+        // The last slot alternates watched cards and DB discovery every scheduled run.
+        const dbTurn=Math.floor(Date.now()/(3*3600000))%2===1;
+        const extra=i===limit-1?(dbTurn&&catalogTarget?[catalogTarget.url]:targets.filter(u=>u!==catalogTarget?.url)):[];
+        const url=automatic?(nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),extra)||nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),targets)):nextPage(queue,visited,roots||(priority?[targets[i]]:null),{exact:priority});if(!url)break;
         if(new URL(url).origin!==shop.origin) {errors.push('設定外のドメインを拒否');continue;}
         try {
           const result=await client.page(url);
           if(process.env.CAPTURE_LOOKUP==='true' && targets.includes(url))await atomicJson(path.join(dir,'lookup-debug',`${shop.id}-${createHash('sha256').update(url).digest('hex').slice(0,12)}.json`),result);
-          const parsed=parsePage(shop,result.body,url);
+          runtimeShop.seriesSeeds=discoverSeries(runtimeShop,[result.body]);
+          const parsed=parsePage(runtimeShop,result.body,url);
           const searchEmpty=targets.includes(url)&&Boolean(shop.cardSearch)&&!parsed.offers.length&&/該当する商品(?:は|が)(?:見つかりません|ありません)|検索結果[\s\S]{0,80}(?:0件|0 件)|商品が見つかりません/.test(result.body);
           if(!parsed.offers.length&&!searchEmpty) throw new Error('商品を検出できないため前回データを保持');
           if(!searchEmpty && pages[url]?.offers.length>=20 && parsed.offers.length<pages[url].offers.length*0.5) throw new Error('取得件数が半分未満になったため前回データを保持');
-          pages[url]={shopId:shop.id,observedAt:new Date(result.checkedAt).toISOString(),offers:parsed.offers,...(searchEmpty?{searchEmpty:true}:{})};read++;
+          pages[url]={shopId:shop.id,observedAt:new Date(result.checkedAt).toISOString(),offers:parsed.offers,seriesLinks:runtimeShop.seriesSeeds,...(searchEmpty?{searchEmpty:true}:{})};read++;
           freshest=Math.max(freshest||0,result.checkedAt);
-          addDiscovered(queue,parsed.nextPages);
+          // Navigation is already in this response: discover series without extra requests.
+          const seriesLinks=Object.values(runtimeShop.seriesSeeds).flat();
+          appendSweep(queue,[...parsed.nextPages,...seriesLinks],shop);
           console.log(`${shop.name}: ${parsed.offers.length}件 ${result.cacheHit?'キャッシュ':'取得'} ${url}`);
         } catch(e) {
           errors.push(e.message);console.warn(`${shop.name}: ${e.message}`);
           const host=client.state.hosts[shop.origin];
-          if(host?.cooldown>Date.now() || /アクセス上限|robots|転送先/.test(e.message))break;
+          if(host?.cooldown>Date.now() || /アクセス上限/.test(e.message)){
+            // Do not skip a sweep page just because the shared budget is exhausted.
+            if(automatic)deferSweepPage(queue,url);
+            break;
+          }
           // A malformed/empty listing must not prevent checking the other card.
         }
       }
+      shop.seriesSeeds=runtimeShop.seriesSeeds;
       statuses.set(shop.id,{...shop,status:errors.length?'partial':'active',message:errors.join(' / ') || shop.note,lastCheckedAt:freshest?new Date(freshest).toISOString():statuses.get(shop.id)?.lastCheckedAt||null,pagesRead:read,queuedPages:queue.length});
       await atomicJson(path.join(dir,'collected-pages.json'),pages);await atomicJson(path.join(dir,'queues.json'),queues);
     }
@@ -96,6 +117,7 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
     const manual=await readJson(path.join(ROOT,'config/manual-offers.json'),[]);
     for(const raw of manual){const shop=config.shops.find(s=>s.id===raw.shopId);if(!shop || !Number.isInteger(raw.price)||raw.price<=0||!['in','out','unknown'].includes(raw.stock)||!Number.isFinite(Date.parse(raw.observedAt))||Date.parse(raw.observedAt)>Date.now()+60000||new URL(raw.url).origin!==shop.origin)throw new Error('手動価格データが不正です');const idn=identify(raw,shop,raw.url,overrides);if(idn)offers.set(`manual:${shop.id}:${raw.url}`,{...raw,...idn,id:`manual:${shop.id}:${raw.url}`,manual:true});}
     const snapshot={schemaVersion:1,generatedAt:new Date().toISOString(),policy:config.policy,scope:'型番検索・収録弾別・総合一覧の取得済み価格を比較。売り切れも保存。全在庫の網羅ではありません。',watchCards,lookupStatus:lookupReport(config,watchCards,pages,[...offers.values()]),shops:config.shops.map(s=>({...statuses.get(s.id),...s,count:[...offers.values()].filter(o=>o.shopId===s.id).length})),offers:[...offers.values()]};
+    snapshot.sweep=sweepReport({config,catalog,queues,pages,offers:snapshot.offers,http:client.state});
     const historyPath=path.join(ROOT,'public/data/history.json');
     let history=await readJson(historyPath,null);
     history=mergeHistory(history,previous,config,overrides);

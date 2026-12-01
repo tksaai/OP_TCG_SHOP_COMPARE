@@ -27,6 +27,15 @@ export function discoverSeries(shop,documents){
   return Object.fromEntries(Object.entries(result).map(([k,v])=>[k,[...v]]));
 }
 const numberOf=pageNumber;
+export function withDiscoveredSeries(shop,pages){
+  const seriesSeeds=Object.fromEntries(Object.entries(shop.seriesSeeds||{}).map(([k,v])=>[k,[...v]]));
+  for(const page of Object.values(pages))if(page.shopId===shop.id)for(const [code,urls]of Object.entries(page.seriesLinks||{})){
+    for(const value of urls){try{const url=new URL(value,shop.origin);if(url.origin===shop.origin&&url.protocol==='https:'){
+      const list=seriesSeeds[code]||=[];if(!list.includes(url.href))list.push(url.href);
+    }}catch{}}
+  }
+  return {...shop,seriesSeeds};
+}
 export function auditList(shop,root,pages,htmlByUrl){
   const key=listKey(root),saved=Object.entries(pages).filter(([url,p])=>p.shopId===shop.id&&listKey(url)===key);
   const errors=[],known=new Set([1]),fetched=new Set(saved.map(([url])=>numberOf(url)));
@@ -43,12 +52,13 @@ export function auditList(shop,root,pages,htmlByUrl){
   else for(let i=1;i<=max;i++)if(!fetched.has(i))missing.push(i);
   return {root,knownPageCount:max,savedPageCount:fetched.size,missingPages:missing,errors,oldestObservedAt:oldest?new Date(oldest).toISOString():null,knownPagesComplete:saved.length>0&&!missing.length&&!errors.length};
 }
-export function auditCoverage({config,catalog,pages,htmlByUrl,snapshot,now=Date.now()}){
+export function auditCoverage({config,catalog,pages,htmlByUrl,snapshot,queues={},now=Date.now()}){
   const series=catalog.series,rows=[];
-  for(const shop of config.shops){
+  for(const configuredShop of config.shops){
+    const shop=withDiscoveredSeries(configuredShop,pages);
     const docs=Object.entries(htmlByUrl).filter(([u])=>new URL(u).origin===shop.origin).map(([,h])=>h);
     const discovered=discoverSeries(shop,docs);
-    const seeds=shop.seeds.map(s=>canonicalPage(new URL(s,shop.origin).href));
+    const seeds=[...new Set([...shop.seeds.map(s=>canonicalPage(new URL(s,shop.origin).href)),...(queues[shop.id]||[]).filter(u=>pageNumber(u)===1)])];
     for(const item of series){
       const known=discovered[item.id]||[];
       const roots=seeds.filter(seed=>known.some(u=>listKey(u)===listKey(seed)));
