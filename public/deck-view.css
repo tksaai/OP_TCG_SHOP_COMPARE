@@ -58,3 +58,11 @@
 .deck-shipping ul,.deck-shipping-rules ul{padding-left:20px}.deck-shipping li,.deck-shipping-rules li{margin:12px 0;display:list-item}
 .deck-shipping-rules{margin:18px 0;padding:14px;border:1px solid var(--border,#d8e0e8);border-radius:10px}
 .deck-shipping-rules p{font-size:.85rem}.deck-complete-ranking>li>.deck-shipping{flex:1 1 100%;width:100%;margin-bottom:0}
+.deck-optimizer{border:2px solid var(--blue);overflow-wrap:anywhere;min-width:0}
+.deck-optimizer-saving{font-weight:700;color:var(--blue)}
+.deck-shopping-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:16px}
+.deck-shopping-list details{min-width:0;padding:12px;border:1px solid var(--line);border-radius:10px}
+.deck-shopping-list summary{cursor:pointer;font-weight:700;line-height:1.7;padding:8px 0}
+.deck-shopping-list ul{padding:0;list-style:none}.deck-shopping-list li{padding:12px 0;border-top:1px solid var(--line)}
+.deck-shopping-list li>strong,.deck-shopping-list li>a,.deck-shopping-list li>span{display:block;font-size:14px;line-height:1.8}
+@media(max-width:760px){.deck-optimizer{padding:14px}.deck-shopping-list{grid-template-columns:minmax(0,1fr)}.deck-shopping-list li>a{padding:5px 0}}

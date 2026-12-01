@@ -2,7 +2,7 @@ import {normalise,isFresh,bestOffers,groupOffers,validateSnapshot} from './compa
 import {mountHistory,resetHistoryCache} from './history-view.js';
 import {mountCoverage} from './coverage-view.js';
 import {offerTable} from './offer-view.js';
-import {mountDeck} from './deck-view.js';
+import {mountDeck} from './deck-view.js?v=optimizer-1';
 import {shopLinks} from './shop-links.js';
 import {CARD_NUMBER} from './shop-search.js';
 import {matchesCatalogGroup,catalogSeries} from './catalog-search.js';
