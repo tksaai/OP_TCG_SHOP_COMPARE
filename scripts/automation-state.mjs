@@ -5,6 +5,7 @@ import {atomicJson} from './lib/http.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const FILES=['.cache/http/http.json','.cache/collected-pages.json','.cache/queues.json','public/data/prices.json','public/data/history.json','public/data/coverage.json'];
+const OPTIONAL=['.cache/collection-plan.json','public/data/collection-status.json'];
 const read=async file=>JSON.parse(await readFile(file,'utf8'));
 export function validateCheckpoint(state){
   if(state?.schemaVersion!==1 || !state.files || !Number.isFinite(Date.parse(state.savedAt)))throw new Error('収集チェックポイントが不正です。初期化せず停止します');
@@ -23,6 +24,7 @@ export function reserve(state,runId,now=Date.now()){
 }
 export async function capture(root=ROOT){
   const files={};for(const file of FILES)files[file]=await read(path.join(root,file));
+  for(const file of OPTIONAL)try{files[file]=await read(path.join(root,file));}catch(e){if(e.code!=='ENOENT')throw e;}
   return validateCheckpoint({schemaVersion:1,savedAt:new Date().toISOString(),lease:null,files});
 }
 export async function begin(root=ROOT,runId=process.env.GITHUB_RUN_ID){
@@ -30,6 +32,7 @@ export async function begin(root=ROOT,runId=process.env.GITHUB_RUN_ID){
   const file=path.join(root,'_collector-state/state.json');
   const state=reserve(await read(file),runId);
   for(const name of FILES)await atomicJson(path.join(root,name),state.files[name]);
+  for(const name of OPTIONAL)if(state.files[name])await atomicJson(path.join(root,name),state.files[name]);
   await atomicJson(file,state);
 }
 export async function finish(root=ROOT,runId=process.env.GITHUB_RUN_ID){

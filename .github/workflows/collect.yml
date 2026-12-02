@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       cards:
-        description: '優先する型番（カンマ区切り・最大20種類。空欄は設定済みカード）'
+        description: 'デッキ更新の型番（カンマ区切り・最大200種類。指定時は日次上限対象外、間隔・店舗の拒否は尊重。空欄は通常巡回）'
         type: string
         required: false
       debug:

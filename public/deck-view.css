@@ -66,3 +66,10 @@
 .deck-shopping-list ul{padding:0;list-style:none}.deck-shopping-list li{padding:12px 0;border-top:1px solid var(--line)}
 .deck-shopping-list li>strong,.deck-shopping-list li>a,.deck-shopping-list li>span{display:block;font-size:14px;line-height:1.8}
 @media(max-width:760px){.deck-optimizer{padding:14px}.deck-shopping-list{grid-template-columns:minmax(0,1fr)}.deck-shopping-list li>a{padding:5px 0}}
+.deck-stale-reference,.deck-refresh{margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}
+.deck-stale-reference summary,.deck-refresh summary{cursor:pointer;font-weight:700;padding:8px 0}
+.deck-stale-reference p,.deck-refresh p,.deck-refresh li{font-size:14px;line-height:1.8}
+.deck-stale-reference ul{list-style:none;padding:0}.deck-stale-reference li{padding:12px 0;border-top:1px solid var(--line)}
+.deck-stale-reference li>*{display:block;line-height:1.8}.deck-refresh textarea{width:100%;min-width:0;max-width:100%;font-size:16px}
+.deck-refresh .deck-actions{flex-wrap:wrap}.deck-refresh .secondary{white-space:normal;text-align:center}
+@media(max-width:760px){.deck-refresh .deck-actions{display:grid;grid-template-columns:minmax(0,1fr)}.deck-refresh .secondary{min-height:48px;padding:12px;width:100%}}

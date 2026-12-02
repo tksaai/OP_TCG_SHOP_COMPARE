@@ -38,6 +38,7 @@ export class PoliteClient {
     this.dir=directory; this.policy=policy; this.fetch=options.fetch || globalThis.fetch;
     this.now=options.now || Date.now; this.sleep=options.sleep || (ms=>new Promise(r=>setTimeout(r,ms)));
     this.state={hosts:{},pages:{}}; this.requests=0;
+    this.manualDeckRefresh=options.manualDeckRefresh===true;this.manualRequests=new Map();
   }
   async init(){this.state=await readJson(path.join(this.dir,'http.json'),this.state);return this;}
   async save(){await atomicJson(path.join(this.dir,'http.json'),this.state);}
@@ -46,7 +47,7 @@ export class PoliteClient {
     const key=createHash('sha256').update(url).digest('hex');
     const previous=this.state.pages[url];
     const cached=previous ? await readJson(path.join(this.dir,`${key}.json`),null) : null;
-    const ttl=Math.max(3,this.policy.cacheTtlHours)*3600000;
+    const ttl=robots?Math.max(3,this.policy.cacheTtlHours)*3600000:this.manualDeckRefresh?10*60000:Math.max(3,this.policy.cacheTtlHours)*3600000;
     if(cached && this.now()-previous.checkedAt<ttl) return {...cached,cacheHit:true,checkedAt:previous.checkedAt};
     if(!cached && previous && this.now()-previous.checkedAt<ttl) throw new Error(`本文キャッシュがありません。前回取得から${ttl/3600000}時間以上経過するまで再取得しません`);
     const host=this.state.hosts[u.origin] ||= {windowStart:this.now(),count:0,last:0,cooldown:0};
@@ -55,10 +56,12 @@ export class PoliteClient {
     host.requests ||= Array.from({length:host.count||0},()=>host.last||host.windowStart);
     host.requests=host.requests.filter(t=>this.now()-t<86400000);
     host.count=host.requests.length;
-    if(host.count>=Math.min(20,this.policy.maxRequestsPerShopPerDay)) throw new Error('24時間のアクセス上限に達しました');
+    if(this.manualDeckRefresh){if((this.manualRequests.get(u.origin)||0)>=24)throw new Error('手動デッキ更新の今回アクセス上限に達しました');}
+    else if(host.count>=Math.min(20,this.policy.maxRequestsPerShopPerDay)) throw new Error('24時間のアクセス上限に達しました');
     const wait=Math.max(0,host.last+Math.max(10000,this.policy.minIntervalMs,delay)-this.now());
     if(wait) await this.sleep(wait + Math.floor(Math.random()*1000));
     host.last=this.now(); host.requests.push(host.last);host.count=host.requests.length; this.requests++; await this.save(); // Reserve budget before network, including failed requests.
+    if(this.manualDeckRefresh)this.manualRequests.set(u.origin,(this.manualRequests.get(u.origin)||0)+1);
     const headers={'User-Agent':`${BOT}/1.0 (low-frequency retail-price comparison)`,Accept:robots?'text/plain':'text/html'};
     if(cached && previous?.etag) headers['If-None-Match']=previous.etag;
     if(cached && previous?.modified) headers['If-Modified-Since']=previous.modified;

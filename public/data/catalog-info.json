@@ -2,6 +2,8 @@
   "schemaVersion": 1,
   "source": "https://tksaai.github.io/OP_TCG_DB",
   "sourceCards": 3018,
+  "blockRulesUpdatedAt": "2026-11-20",
+  "standardRulesCheckedAt": "2026-12-01",
   "excludedCards": 263,
   "excludedNumbers": [
     "P"
@@ -257,6 +259,6 @@
       "label": "プロモーションカード"
     }
   ],
-  "syncedAt": "2026-12-02T02:37:00.898Z",
-  "manifestGeneratedAt": "2026-12-01T15:44:28.887Z"
+  "syncedAt": "2026-12-02T13:49:43.825Z",
+  "manifestGeneratedAt": "2026-12-02T02:40:18.720Z"
 }

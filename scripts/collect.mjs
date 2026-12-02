@@ -5,13 +5,15 @@ import {createHash} from 'node:crypto';
 import {PoliteClient,readJson,atomicJson} from './lib/http.mjs';
 import {parsePage} from './lib/adapters.mjs';
 import {identify} from './lib/identity.mjs';
-import {mergeQueue,nextPage} from './lib/crawl-plan.mjs';
+import {mergeQueue,nextPage,listKey} from './lib/crawl-plan.mjs';
 import {mergeHistory} from './lib/price-history.mjs';
 import {audit} from './audit-coverage.mjs';
 import {orderedLookupTargets,promoteLookups,parseRequestedCards,lookupReport} from './lib/card-lookup.mjs';
 import {nextCatalogLookup} from './lib/catalog-lookup.mjs';
 import {discoverSeries,withDiscoveredSeries} from './lib/coverage.mjs';
 import {appendSweep,nextSweepPage,deferSweepPage,sweepReport} from './lib/full-sweep.mjs';
+import {seedChecks,bulkPriority,searchNumber,lookupDue,settlePending} from './lib/collection-plan.mjs';
+import {writeCollectionReport} from './collection-report.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export async function collect({only=null,maxPages=null,series=null,reparseOnly=false}={}) {
   const automation=await readJson(path.join(ROOT,'config/automation.json'),{});
@@ -23,14 +25,25 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
   try {
     const config=await readJson(path.join(ROOT,'config/shops.json'),null);
     const requested=parseRequestedCards(process.env.LOOKUP_CARDS);
+    const manualDeckRefresh=requested.length>0&&process.env.GITHUB_EVENT_NAME==='workflow_dispatch';
+    const deadline=Date.now()+30*60*1000;
     const watchCards=requested.length?requested:(config.watchCards||[]);
     const catalog=await readJson(path.join(ROOT,'public/data/catalog.json'),{});
     if(series && !config.shops.some(s=>s.seriesSeeds?.[series]?.length))throw new Error(`未登録の収録シリーズ: ${series}`);
     const overrides=await readJson(path.join(ROOT,'config/identity-overrides.json'),{});
     const pages=await readJson(path.join(dir,'collected-pages.json'),{});
     const queues=await readJson(path.join(dir,'queues.json'),{});
+    const plan=seedChecks(await readJson(path.join(dir,'collection-plan.json'),{}),pages,config.shops);
+    plan.pending||={};
+    for(const shop of config.shops)if(shop.enabled&&requested.length)plan.pending[shop.id]=[...new Set([...(plan.pending[shop.id]||[]),...requested])];
+    await atomicJson(path.join(dir,'collection-plan.json'),plan);
     const previous=await readJson(path.join(ROOT,'public/data/prices.json'),{offers:[],shops:[]});
-    const client=await new PoliteClient(path.join(dir,'http'),config.policy).init();
+    if(manualDeckRefresh)for(const shop of config.shops){
+      const recent=new Set(previous.offers.filter(o=>o.shopId===shop.id&&o.verified&&Date.now()-Date.parse(o.observedAt)<10*60000).map(o=>o.number));
+      plan.pending[shop.id]=(plan.pending[shop.id]||[]).filter(n=>!recent.has(n)&&!(plan.checks[shop.id]?.[n]?.outcome==='empty'&&Date.now()-Date.parse(plan.checks[shop.id][n].attemptedAt)<10*60000));
+    }
+    await atomicJson(path.join(dir,'collection-plan.json'),plan);
+    const client=await new PoliteClient(path.join(dir,'http'),config.policy,{manualDeckRefresh}).init();
     const statuses=new Map(previous.shops.map(s=>[s.id,s]));
     if(reparseOnly){
       for(const [url,page] of Object.entries(pages)){
@@ -56,39 +69,64 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
         const cached=await readJson(path.join(dir,'http',`${createHash('sha256').update(url).digest('hex')}.json`),null);
         if(cached?.body){runtimeShop.seriesSeeds=discoverSeries(runtimeShop,[cached.body]);page.seriesLinks=runtimeShop.seriesSeeds;}
       }
-      const targets=orderedLookupTargets(runtimeShop,watchCards,pages,queues[shop.id]||[],client.state.pages);
-      const catalogTarget=!series&&!requested.length?nextCatalogLookup(runtimeShop,catalog,client.state.pages,targets):null;
+      const cursor=plan.shops[shop.id]||={slot:0,lookup:0};
+      const pending=plan.pending[shop.id]||=[];
+      const targets=orderedLookupTargets(runtimeShop,watchCards,pages,queues[shop.id]||[],client.state.pages).filter(url=>{
+        const n=searchNumber(runtimeShop,url);return requested.length||!n||lookupDue(n,runtimeShop,previous.offers,plan.checks[shop.id],config.policy,Date.now());
+      });
+      const pendingTargets=orderedLookupTargets(runtimeShop,pending,pages,queues[shop.id]||[],client.state.pages);
+      const catalogTarget=!series&&!requested.length?nextCatalogLookup(runtimeShop,catalog,client.state.pages,targets,{preferStandard:cursor.lookup%4!==3,offers:previous.offers,checks:plan.checks[shop.id],policy:config.policy,now:Date.now()}):null;
       if(catalogTarget){targets.push(catalogTarget.url);console.log(`${shop.name}: DB補完候補 ${catalogTarget.number}`);}
-      const seeds=[...shop.seeds.map(s=>new URL(s,shop.origin).href),...Object.values(runtimeShop.seriesSeeds).flat().map(s=>new URL(s,shop.origin).href),...targets];
+      const seeds=[...shop.seeds.map(s=>new URL(s,shop.origin).href),...Object.values(runtimeShop.seriesSeeds).flat().map(s=>new URL(s,shop.origin).href),...targets,...pendingTargets];
       const automatic=!requested.length&&!series;
       const queue=queues[shop.id]=automatic?appendSweep(queues[shop.id]||[],seeds,shop):promoteLookups(mergeQueue(queues[shop.id]||[],seeds),targets);
       const roots=series?shop.seriesSeeds[series].map(s=>new URL(s,shop.origin).href):null;
       const visited=new Set();
       let read=0,errors=[],freshest=null;
-      const limit=Math.min(maxPages || config.policy.maxPagesPerShopPerRun,config.policy.maxPagesPerShopPerRun);
+      const limit=manualDeckRefresh?20:Math.min(maxPages || config.policy.maxPagesPerShopPerRun,config.policy.maxPagesPerShopPerRun);
+      const prefer=bulkPriority(runtimeShop,catalog,pages);
       for(let i=0;i<limit;i++) {
+        if(Date.now()>=deadline)break;
         const priority=!roots&&i<Math.min(requested.length?limit:catalogTarget?4:3,targets.length);
-        // Bulk pages get the first slots even when the host has little budget left.
-        // The last slot alternates watched cards and DB discovery every scheduled run.
-        const dbTurn=Math.floor(Date.now()/(3*3600000))%2===1;
-        const extra=i===limit-1?(dbTurn&&catalogTarget?[catalogTarget.url]:targets.filter(u=>u!==catalogTarget?.url)):[];
-        const url=automatic?(nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),extra,{preferUnvisited:i<2})||nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),targets)):nextPage(queue,visited,roots||(priority?[targets[i]]:null),{exact:priority});if(!url)break;
+        // Persist the slot across jobs: 3 standard-priority / 1 general / 1 lookup.
+        // Manual requests use targeted pages only and never start a full sweep.
+        const slot=cursor.slot%5;
+        const pendingNumbers=(plan.pending[shop.id]||[]).filter(n=>!manualDeckRefresh||requested.includes(n));
+        const waiting=orderedLookupTargets(runtimeShop,pendingNumbers,pages,queue,client.state.pages).filter(url=>{
+          const n=searchNumber(runtimeShop,url);return manualDeckRefresh||!n||lookupDue(n,runtimeShop,previous.offers,plan.checks[shop.id],config.policy,Date.now());
+        });
+        const due=u=>!visited.has(u)&&Date.now()-(client.state.pages[u]?.checkedAt||0)>=(manualDeckRefresh?10*60000:3*3600000);
+        const pendingUrl=(manualDeckRefresh||slot<2)?waiting.find(due):null;
+        const extra=slot===4?(catalogTarget?[catalogTarget.url]:targets):[];
+        const url=pendingUrl|| (manualDeckRefresh?null:automatic?(nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),extra,{preferUnvisited:slot===0||slot===2,priority:slot<3?prefer:null})||nextSweepPage(queue,visited,shop,client.state.pages,Date.now(),targets)):nextPage(queue,visited,roots||(priority?[targets[i]]:null),{exact:priority}));if(!url)break;
+        visited.add(url);
         if(new URL(url).origin!==shop.origin) {errors.push('設定外のドメインを拒否');continue;}
+        const beforeRequests=client.requests,number=searchNumber(runtimeShop,url,{includePages:true});let fetchedAt=null;
+        const note=(outcome,attemptedAt)=>{if(number)(plan.checks[shop.id]||={})[number]={outcome,attemptedAt,url};};
         try {
           const result=await client.page(url);
+          fetchedAt=result.checkedAt;
           if(process.env.CAPTURE_LOOKUP==='true' && targets.includes(url))await atomicJson(path.join(dir,'lookup-debug',`${shop.id}-${createHash('sha256').update(url).digest('hex').slice(0,12)}.json`),result);
           runtimeShop.seriesSeeds=discoverSeries(runtimeShop,[result.body]);
           const parsed=parsePage(runtimeShop,result.body,url);
-          const searchEmpty=targets.includes(url)&&Boolean(shop.cardSearch)&&!parsed.offers.length&&/該当する商品(?:は|が)(?:見つかりません|ありません)|検索結果[\s\S]{0,80}(?:0件|0 件)|商品が見つかりません/.test(result.body);
+          const searchEmpty=Boolean(number)&&!parsed.offers.length&&/該当する商品(?:は|が)(?:見つかりません|ありません)|検索結果[\s\S]{0,80}(?:0件|0 件)|商品が見つかりません/.test(result.body);
           if(!parsed.offers.length&&!searchEmpty) throw new Error('商品を検出できないため前回データを保持');
           if(!searchEmpty && pages[url]?.offers.length>=20 && parsed.offers.length<pages[url].offers.length*0.5) throw new Error('取得件数が半分未満になったため前回データを保持');
           pages[url]={shopId:shop.id,observedAt:new Date(result.checkedAt).toISOString(),offers:parsed.offers,seriesLinks:runtimeShop.seriesSeeds,...(searchEmpty?{searchEmpty:true}:{})};read++;
+          const identified=parsed.offers.map(raw=>identify(raw,runtimeShop,url,overrides)).filter(Boolean);
+          note(searchEmpty&&searchNumber(runtimeShop,url)?'empty':identified.some(o=>o.number===number)?'found':'unmatched',new Date(result.checkedAt).toISOString());
+          plan.pending[shop.id]=settlePending(plan.pending[shop.id]||[],identified,number,{searchEmpty,morePages:parsed.nextPages.some(u=>listKey(u)===listKey(url))});
+          cursor.slot++;if(slot===4)cursor.lookup++;
           freshest=Math.max(freshest||0,result.checkedAt);
           // Navigation is already in this response: discover series without extra requests.
           const seriesLinks=Object.values(runtimeShop.seriesSeeds).flat();
           appendSweep(queue,[...parsed.nextPages,...seriesLinks],shop);
+          // Save observations before persisting completion of a requested card.
+          // An interrupted long manual run must not lose prices already collected.
+          if(pendingNumbers.length){await atomicJson(path.join(dir,'collected-pages.json'),pages);await atomicJson(path.join(dir,'queues.json'),queues);}
           console.log(`${shop.name}: ${parsed.offers.length}件 ${result.cacheHit?'キャッシュ':'取得'} ${url}`);
         } catch(e) {
+          if(client.requests>beforeRequests||fetchedAt){note('failed',new Date(fetchedAt||Date.now()).toISOString());cursor.slot++;if(slot===4)cursor.lookup++;}
           errors.push(e.message);console.warn(`${shop.name}: ${e.message}`);
           const host=client.state.hosts[shop.origin];
           if(host?.cooldown>Date.now() || /アクセス上限/.test(e.message)){
@@ -98,10 +136,12 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
           }
           // A malformed/empty listing must not prevent checking the other card.
         }
+        await atomicJson(path.join(dir,'collection-plan.json'),plan);
       }
       shop.seriesSeeds=runtimeShop.seriesSeeds;
       statuses.set(shop.id,{...shop,status:errors.length?'partial':'active',message:errors.join(' / ') || shop.note,lastCheckedAt:freshest?new Date(freshest).toISOString():statuses.get(shop.id)?.lastCheckedAt||null,pagesRead:read,queuedPages:queue.length});
       await atomicJson(path.join(dir,'collected-pages.json'),pages);await atomicJson(path.join(dir,'queues.json'),queues);
+      await atomicJson(path.join(dir,'collection-plan.json'),plan);
     }
     const offers=new Map();
     for(const [pageUrl,page] of Object.entries(pages)) {
@@ -124,6 +164,7 @@ export async function collect({only=null,maxPages=null,series=null,reparseOnly=f
     history=mergeHistory(history,snapshot,config,overrides);
     await atomicJson(historyPath,history);
     await atomicJson(path.join(ROOT,'public/data/prices.json'),snapshot);
+    await writeCollectionReport();
     await audit({quiet:true});
     console.log(`保存: ${snapshot.offers.length}商品 / 今回のHTTP要求 ${client.requests}回`);
     return snapshot;

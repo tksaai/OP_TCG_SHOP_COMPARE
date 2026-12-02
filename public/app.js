@@ -1,8 +1,9 @@
 import {normalise,isFresh,bestOffers,groupOffers,validateSnapshot} from './compare.js';
 import {mountHistory,resetHistoryCache} from './history-view.js';
 import {mountCoverage} from './coverage-view.js';
+import {mountCollection} from './collection-view.js';
 import {offerTable} from './offer-view.js';
-import {mountDeck} from './deck-view.js?v=optimizer-1';
+import {mountDeck} from './deck-view.js?v=collection-1';
 import {shopLinks} from './shop-links.js';
 import {CARD_NUMBER} from './shop-search.js';
 import {matchesCatalogGroup,catalogSeries} from './catalog-search.js';
@@ -20,7 +21,7 @@ function setData(data){
   state.selected=new Set(data.shops.map(s=>s.id));state.page=1;
   $('#updatedAt').textContent=`${state.imported?'取込データ':'保存データ'}：${date(data.generatedAt)} JST`;
   $('#edition').innerHTML='<option value="">すべてのシリーズ</option>'+catalogSeries(state.groups,state.catalogInfo).map(s=>`<option value="${escape(s.id)}">${escape(s.id)} · ${escape(s.label)}</option>`).join('');
-  renderChips();renderSummary();renderShops();render();deckView.refresh();
+  renderChips();renderSummary();renderShops();render();deckView.refresh();if(state.view==='shops')setView('shops');
 }
 async function load(){
   resetHistoryCache();
@@ -97,7 +98,7 @@ function detail(key){
   mountHistory(historyContainer,g,state.data.shops,state.data.policy,{imported:state.imported});
   $('#detailDialog').showModal();
 }
-function setView(view){state.view=view;state.page=1;document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('#compareView').hidden=!['compare','favorites'].includes(view);$('#shopsView').hidden=view!=='shops';$('#deckView').hidden=view!=='deck';$('#summary').hidden=view==='deck';if(view==='deck')deckView.refresh();$('#pageTitle').textContent=view==='deck'?'デッキを揃える価格を調べる。':view==='favorites'?'気になるカードを、まとめて。':view==='shops'?'価格データの出どころ。':'欲しいカードを、いい価格で。';render();if(view==='shops'&&state.data){let panel=$('#coveragePanel');if(!panel){panel=document.createElement('section');panel.id='coveragePanel';panel.className='coverage-panel';$('#shopCards').after(panel);}mountCoverage(panel,state.data.shops);}}
+function setView(view){state.view=view;state.page=1;document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('#compareView').hidden=!['compare','favorites'].includes(view);$('#shopsView').hidden=view!=='shops';$('#deckView').hidden=view!=='deck';$('#summary').hidden=view==='deck';if(view==='deck')deckView.refresh();$('#pageTitle').textContent=view==='deck'?'デッキを揃える価格を調べる。':view==='favorites'?'気になるカードを、まとめて。':view==='shops'?'価格データの出どころ。':'欲しいカードを、いい価格で。';render();if(view==='shops'&&state.data){let panel=$('#coveragePanel');if(!panel){panel=document.createElement('section');panel.id='coveragePanel';panel.className='coverage-panel';$('#shopCards').after(panel);}mountCoverage(panel,state.data.shops);let status=$('#collectionPanel');if(!status){status=document.createElement('section');status.id='collectionPanel';$('#shopCards').before(status);}mountCollection(status,state.data,state.catalog,{imported:state.imported});}}
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.view)setView(b.dataset.view);

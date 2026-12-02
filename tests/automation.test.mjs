@@ -26,12 +26,17 @@ test('durable counters override an older cache; finishing saves partial progress
     const current=JSON.parse(await readFile(path.join(root,'.cache/http/http.json'),'utf8'));
     assert.equal(current.hosts['https://example.com'].count,7);
     current.hosts['https://example.com'].count=8;
+    await atomicJson(path.join(root,'.cache/collection-plan.json'),{shops:{s:{slot:7,lookup:2}},checks:{s:{'OP18-021':{outcome:'empty',attemptedAt:new Date().toISOString()}}},pending:{s:['EB02-017']}});
     await atomicJson(path.join(root,'.cache/http/http.json'),current);
     await assert.rejects(finish(root,'other'),/所有者/);
     await finish(root,'42');
     const saved=JSON.parse(await readFile(path.join(root,'_collector-state/state.json'),'utf8'));
     assert.equal(saved.lease,null);assert.equal(saved.files['.cache/http/http.json'].hosts['https://example.com'].count,8);
     assert.equal(saved.files['public/data/prices.json'].offers[0].id,'preserved');
+    assert.equal(saved.files['.cache/collection-plan.json'].shops.s.slot,7);
+    await begin(root,'43');
+    const restored=JSON.parse(await readFile(path.join(root,'.cache/collection-plan.json'),'utf8'));
+    assert.deepEqual(restored.pending.s,['EB02-017']);assert.equal(restored.checks.s['OP18-021'].outcome,'empty');
   }finally{await rm(root,{recursive:true,force:true});}
 });
 const policy={cacheTtlHours:12,minIntervalMs:10000,maxRequestsPerShopPerDay:2,timeoutMs:1000};

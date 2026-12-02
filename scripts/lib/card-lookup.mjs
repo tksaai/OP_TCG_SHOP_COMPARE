@@ -2,7 +2,7 @@ import {CARD_NUMBER,cardLookup} from '../../public/shop-search.js';
 import {canonicalPage,listKey} from './crawl-plan.mjs';
 export function parseRequestedCards(value){
   const cards=[...new Set(String(value||'').toUpperCase().split(/[\s,、]+/).filter(Boolean))];
-  if(cards.length>20 || cards.some(n=>!CARD_NUMBER.test(n)))throw new Error('優先カードは正しい型番を20種類以下で指定してください');
+  if(cards.length>200 || cards.some(n=>!CARD_NUMBER.test(n)))throw new Error('優先カードは正しい型番を200種類以下で指定してください');
   return cards;
 }
 export function lookupTargets(shop,cards){return [...new Set(cards.map(n=>cardLookup(shop,n)?.url).filter(Boolean).map(canonicalPage))];}
@@ -13,7 +13,7 @@ export function orderedLookupTargets(shop,cards,pages={},queue=[],pageState={}){
   for(const number of cards){
     const lookup=cardLookup(shop,number);if(!lookup)continue;
     const root=canonicalPage(lookup.url);
-    if(lookup.kind==='search'){targets.add(root);continue;}
+    if(lookup.kind==='search'){targets.add(root);for(const url of queue)if(listKey(url)===listKey(root))targets.add(url);continue;}
     const matches=Object.entries(pages).filter(([url,page])=>page.shopId===shop.id&&listKey(url)===listKey(root)&&page.offers.some(o=>{
       const text=`${o.identityText||''} ${o.title||''} ${o.model||''}`.normalize('NFKC').toUpperCase();
       return new RegExp(`\\b${number}\\b`).test(text);

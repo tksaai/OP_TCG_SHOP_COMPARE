@@ -17,11 +17,14 @@ export function appendSweep(queue,urls,shop){
   }
   return queue;
 }
-export function nextSweepPage(queue,visited,shop,pageState={},now=Date.now(),auxiliary=[],{preferUnvisited=false}={}){
+export function nextSweepPage(queue,visited,shop,pageState={},now=Date.now(),auxiliary=[],{preferUnvisited=false,priority=null}={}){
   const due=url=>!visited.has(url)&&(!pageState[url]||now-pageState[url].checkedAt>=3*3600000);
   const preferred=auxiliary.find(url=>queue.includes(url)&&due(url));
-  const unseen=preferUnvisited?queue.findIndex(url=>isBulkPage(shop,url)&&due(url)&&!pageState[url]):-1;
-  const index=preferred?queue.indexOf(preferred):unseen>=0?unseen:queue.findIndex(url=>isBulkPage(shop,url)&&due(url));
+  const bulk=url=>isBulkPage(shop,url)&&due(url);
+  const priorityUnseen=preferUnvisited&&priority?queue.findIndex(url=>bulk(url)&&priority(url)&&!pageState[url]):-1;
+  const priorityIndex=priority?queue.findIndex(url=>bulk(url)&&priority(url)):-1;
+  const unseen=preferUnvisited?queue.findIndex(url=>bulk(url)&&!pageState[url]):-1;
+  const index=preferred?queue.indexOf(preferred):priorityUnseen>=0?priorityUnseen:priorityIndex>=0?priorityIndex:unseen>=0?unseen:queue.findIndex(bulk);
   if(index<0)return null;
   const [url]=queue.splice(index,1);queue.push(url);visited.add(url);return url;
 }

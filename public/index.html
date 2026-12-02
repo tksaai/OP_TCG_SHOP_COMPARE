@@ -5,8 +5,8 @@
   <meta name="description" content="ONE PIECEカードの通販販売価格を比較。ショップ別の在庫と確認日時をまとめてチェック。">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <title>ワンピ比較 | ONE PIECEカード通販価格比較</title>
-  <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=mobile-select-1"><link rel="stylesheet" href="offer-view.css"><link rel="stylesheet" href="deck-view.css?v=optimizer-1">
-  <script type="module" src="app.js?v=optimizer-1"></script>
+  <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=collection-1"><link rel="stylesheet" href="offer-view.css"><link rel="stylesheet" href="deck-view.css?v=collection-1">
+  <script type="module" src="app.js?v=collection-1"></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -43,6 +43,6 @@
     </main>
   </div>
   <dialog id="detailDialog"><div class="dialog-heading"><div id="detailHeading"></div><button class="close" data-close="detailDialog" aria-label="閉じる">×</button></div><div id="detailBody"></div></dialog>
-  <dialog id="policyDialog"><div class="dialog-heading"><h2>ショップへのアクセスを抑える仕組み</h2><button class="close" data-close="policyDialog" aria-label="閉じる">×</button></div><div class="policy-content"><p>検索・絞り込み・再読込は、このツールの保存データだけを使います。ショップへのアクセスは、商品リンクを開いたときと収集ツールの実行時だけです。</p><ul><li>同じURLは3時間キャッシュ。更新時はETag / Last-Modifiedを利用。</li><li>ショップごとに10秒以上の間隔。同時収集は1処理だけ。</li><li>ショップごとに24時間あたり最大20リクエスト。robots.txtも上限に含めます。</li><li>robots.txtを確認。403・429・503・認証画面を検出した場合は24時間以上停止。</li><li>個別の商品ページを巡回せず、商品一覧からまとめて取得。</li><li>カード画像は同梱。ショップ画像の直リンクは使用しません。</li></ul><p>36時間を超えた価格は最安値の対象外です。版の同一性を確認できない商品は別枠で表示します。3時間ごと（日本時間 0:17・3:17・6:17・9:17・12:17・15:17・18:17・21:17）に自動収集し、成功した取得結果と価格履歴を配信します。実行が遅れる場合や、アクセス制限により更新できない場合があります。画面は最後に配信した保存データを表示します。</p></div></dialog>
+  <dialog id="policyDialog"><div class="dialog-heading"><h2>ショップへのアクセスを抑える仕組み</h2><button class="close" data-close="policyDialog" aria-label="閉じる">×</button></div><div class="policy-content"><p>検索・絞り込み・再読込は、このツールの保存データだけを使います。ショップへのアクセスは、商品リンクを開いたときと収集ツールの実行時だけです。</p><ul><li>自動巡回は同じURLを3時間キャッシュ。手動デッキ更新は商品ページを10分キャッシュ。更新時はETag / Last-Modifiedを利用。</li><li>ショップごとに10秒以上の間隔。同時収集は1処理だけ。</li><li>自動巡回は1店・24時間あたり最大20要求（robots含む）。型番指定の手動デッキ更新は日次上限から除外し、指定対象を今回最大20ページ・24要求まで確認します。</li><li>robots.txtを確認。403・429・503・認証画面を検出した場合は24時間以上停止。</li><li>個別の商品ページを巡回せず、商品一覧からまとめて取得。</li><li>カード画像は同梱。ショップ画像の直リンクは使用しません。</li></ul><p>36時間を超えた価格は最安値の対象外です。版の同一性を確認できない商品は別枠で表示します。3時間ごと（日本時間 0:17・3:17・6:17・9:17・12:17・15:17・18:17・21:17）に自動収集し、成功した取得結果と価格履歴を配信します。実行が遅れる場合や、アクセス制限により更新できない場合があります。画面は最後に配信した保存データを表示します。</p></div></dialog>
   <div id="toast" role="status" hidden></div>
 </body></html>

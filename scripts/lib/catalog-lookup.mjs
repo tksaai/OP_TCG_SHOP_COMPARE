@@ -1,10 +1,14 @@
 import {cardLookup} from '../../public/shop-search.js';
 import {canonicalPage} from './crawl-plan.mjs';
+import {standardStatus} from '../../public/standard.js';
+import {lookupDue} from './collection-plan.mjs';
 // One DB target per run; rotate families and then series by last observation.
 // This only chooses a URL. PoliteClient still enforces every host's shared limits.
-export function nextCatalogLookup(shop,catalog,pageState={},excluded=[]){
+export function nextCatalogLookup(shop,catalog,pageState={},excluded=[],options={}){
   const skip=new Set(excluded.map(canonicalPage)),families=new Map();
-  for(const [number,card] of Object.entries(catalog)){
+  let cards=Object.entries(catalog).filter(([n,c])=>c.db&&(!options.policy||lookupDue(n,shop,options.offers||[],options.checks,options.policy,options.now??Date.now())));
+  if(options.preferStandard){const priority=cards.filter(([n,c])=>standardStatus(n,c,options.now??Date.now())==='standard');if(priority.length)cards=priority;}
+  for(const [number,card] of cards){
     if(!card.db)continue;
     const lookup=cardLookup(shop,number);if(!lookup)continue;
     const url=canonicalPage(lookup.url);if(skip.has(url))continue;

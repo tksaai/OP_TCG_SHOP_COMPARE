@@ -11,8 +11,9 @@ export async function syncDbCatalog({local=null}={}){
     return response.json();
   };
   const previous=JSON.parse(await readFile(path.join(ROOT,'public/data/catalog.json'),'utf8'));
-  const [cards,manifest,master]=await Promise.all(['cards.json','image-manifest.json','series-master.json'].map(load));
-  const {catalog,info}=buildDbCatalog(cards,manifest,master,previous);
+  const [cards,manifest,master,blockRules]=await Promise.all(['cards.json','image-manifest.json','series-master.json','block-icon-overrides.json'].map(load));
+  if(!Array.isArray(blockRules.superParallelXCardNumbers)||!blockRules.blockIconOverrides)throw new Error('DBのブロック更新リストが不正です。前回のリストを保持します');
+  const {catalog,info}=buildDbCatalog(cards,manifest,master,previous,blockRules);
   const oldCount=Object.values(previous).filter(c=>c.db).length;
   if(info.sourceCards<100||oldCount&&info.sourceCards<oldCount*.9)throw new Error('DBリストが大幅に減少したため前回の検索対象を保持します');
   info.syncedAt=new Date().toISOString();info.manifestGeneratedAt=manifest.generatedAt||null;

@@ -1,7 +1,9 @@
 import {mkdir,readFile,writeFile,cp,copyFile,access} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {writeCollectionReport} from './collection-report.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+await writeCollectionReport();
 const read=async(f,def)=>{try{return JSON.parse(await readFile(f,'utf8'));}catch(e){if(e.code==='ENOENT')return def;throw e;}};
 const data=await read(path.join(ROOT,'public/data/prices.json'),null);if(!data)throw new Error('先に価格を収集してください');
 const catalog=await read(path.join(ROOT,'public/data/catalog.json'),{});
