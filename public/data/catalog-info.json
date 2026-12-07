@@ -4,7 +4,7 @@
   "sourceCards": 3018,
   "blockRulesUpdatedAt": "2026-11-20",
   "standardRulesCheckedAt": "2026-12-01",
-  "excludedCards": 263,
+  "excludedCards": 1,
   "excludedNumbers": [
     "P"
   ],
@@ -259,6 +259,6 @@
       "label": "プロモーションカード"
     }
   ],
-  "syncedAt": "2026-12-07T00:16:12.910Z",
-  "manifestGeneratedAt": "2026-12-06T20:21:54.664Z"
+  "syncedAt": "2026-12-07T08:33:33.527Z",
+  "manifestGeneratedAt": "2026-12-07T08:28:02.979Z"
 }
