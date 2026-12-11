@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "https://tksaai.github.io/OP_TCG_DB",
-  "sourceCards": 3018,
+  "sourceCards": 3052,
   "blockRulesUpdatedAt": "2026-11-20",
   "standardRulesCheckedAt": "2026-12-01",
-  "excludedCards": 1,
+  "excludedCards": 263,
   "excludedNumbers": [
     "P"
   ],
@@ -255,10 +255,18 @@
       "label": "スタートデッキ 黄 ユースタス・キッド【ST-36】"
     },
     {
+      "id": "ST37",
+      "label": "スタートデッキ 砂漠の王女と海賊たち【ST-37】"
+    },
+    {
+      "id": "ST38",
+      "label": "スタートデッキ バロックワークス【ST-38】"
+    },
+    {
       "id": "P",
       "label": "プロモーションカード"
     }
   ],
-  "syncedAt": "2026-12-10T18:16:50.082Z",
-  "manifestGeneratedAt": "2026-12-10T09:26:12.693Z"
+  "syncedAt": "2026-12-11T09:18:12.257Z",
+  "manifestGeneratedAt": "2026-12-11T05:47:59.023Z"
 }
