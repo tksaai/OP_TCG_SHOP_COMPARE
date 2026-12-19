@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T15:05:28.580Z",
+  "generatedAt": "2026-12-19T19:08:06.839Z",
   "policy": {
     "minIntervalMs": 10000,
     "cacheTtlHours": 3,
@@ -1471,7 +1471,7 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:03:35.078Z",
-      "pagesRead": 1,
+      "pagesRead": 0,
       "queuedPages": 249,
       "count": 8795
     },
@@ -1741,7 +1741,7 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:03:51.018Z",
-      "pagesRead": 1,
+      "pagesRead": 0,
       "queuedPages": 229,
       "count": 3516
     },
@@ -1856,7 +1856,7 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:04:04.456Z",
-      "pagesRead": 1,
+      "pagesRead": 0,
       "queuedPages": 158,
       "count": 4256
     },
@@ -1986,7 +1986,7 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:04:18.375Z",
-      "pagesRead": 1,
+      "pagesRead": 0,
       "queuedPages": 166,
       "count": 3596
     },
@@ -2277,7 +2277,7 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:04:31.724Z",
-      "pagesRead": 1,
+      "pagesRead": 0,
       "queuedPages": 345,
       "count": 3756
     },
@@ -2490,7 +2490,7 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:04:45.426Z",
-      "pagesRead": 1,
+      "pagesRead": 0,
       "queuedPages": 150,
       "count": 4149
     },
@@ -2506,8 +2506,8 @@
         "/view/category/op09"
       ],
       "seriesSeeds": {
-        "OP04": [
-          "https://tier-one-onepiece.jp/view/category/op04"
+        "PRB02": [
+          "https://tier-one-onepiece.jp/view/category/prb02"
         ],
         "OP18": [
           "https://tier-one-onepiece.jp/view/category/op18red",
@@ -2557,6 +2557,9 @@
         "OP05": [
           "https://tier-one-onepiece.jp/view/category/op05"
         ],
+        "OP04": [
+          "https://tier-one-onepiece.jp/view/category/op04"
+        ],
         "OP03": [
           "https://tier-one-onepiece.jp/view/category/op03"
         ],
@@ -2580,9 +2583,6 @@
         ],
         "EB01": [
           "https://tier-one-onepiece.jp/view/category/eb01"
-        ],
-        "PRB02": [
-          "https://tier-one-onepiece.jp/view/category/prb02"
         ],
         "PRB01": [
           "https://tier-one-onepiece.jp/view/category/prb01"
@@ -2706,7 +2706,7 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:04:58.769Z",
-      "pagesRead": 1,
+      "pagesRead": 0,
       "queuedPages": 161,
       "count": 4767
     },
@@ -2752,8 +2752,8 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:05:12.880Z",
-      "pagesRead": 1,
-      "queuedPages": 65,
+      "pagesRead": 0,
+      "queuedPages": 66,
       "count": 626
     },
     {
@@ -2768,11 +2768,11 @@
         "/shop/c/c10732080/"
       ],
       "seriesSeeds": {
-        "OP09": [
-          "https://www.torecolo.jp/shop/c/c10732080/"
-        ],
         "EB02": [
           "https://www.torecolo.jp/shop/c/c10732078/"
+        ],
+        "OP09": [
+          "https://www.torecolo.jp/shop/c/c10732080/"
         ],
         "OP18": [
           "https://www.torecolo.jp/shop/c/c10732066/"
@@ -2782,7 +2782,7 @@
       "status": "partial",
       "message": "24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-19T15:05:28.031Z",
-      "pagesRead": 1,
+      "pagesRead": 0,
       "queuedPages": 13,
       "count": 424
     }
@@ -752736,7 +752736,7 @@
     }
   ],
   "sweep": {
-    "generatedAt": "2026-12-19T15:05:28.723Z",
+    "generatedAt": "2026-12-19T19:08:06.949Z",
     "catalogCards": 3052,
     "shops": [
       {
@@ -752745,14 +752745,14 @@
         "knownPages": 191,
         "savedPages": 150,
         "unvisitedPages": 41,
-        "freshPages": 18,
-        "stalePages": 132,
+        "freshPages": 14,
+        "stalePages": 136,
         "oldestObservedAt": "2026-11-22T16:42:00.798Z",
         "catalogCards": 3052,
         "foundCards": 2775,
-        "freshCards": 712,
-        "freshNormalCards": 473,
-        "staleCards": 2063,
+        "freshCards": 619,
+        "freshNormalCards": 426,
+        "staleCards": 2156,
         "unseenCards": 277,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -752785,14 +752785,14 @@
         "knownPages": 172,
         "savedPages": 87,
         "unvisitedPages": 85,
-        "freshPages": 9,
-        "stalePages": 78,
+        "freshPages": 7,
+        "stalePages": 80,
         "oldestObservedAt": "2026-11-22T16:42:13.002Z",
         "catalogCards": 3052,
         "foundCards": 2643,
-        "freshCards": 391,
-        "freshNormalCards": 304,
-        "staleCards": 2252,
+        "freshCards": 309,
+        "freshNormalCards": 230,
+        "staleCards": 2334,
         "unseenCards": 409,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -752825,14 +752825,14 @@
         "knownPages": 83,
         "savedPages": 75,
         "unvisitedPages": 8,
-        "freshPages": 18,
-        "stalePages": 57,
+        "freshPages": 14,
+        "stalePages": 61,
         "oldestObservedAt": "2026-12-07T08:36:08.398Z",
         "catalogCards": 3052,
         "foundCards": 2666,
-        "freshCards": 830,
-        "freshNormalCards": 801,
-        "staleCards": 1836,
+        "freshCards": 621,
+        "freshNormalCards": 591,
+        "staleCards": 2045,
         "unseenCards": 386,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -752845,14 +752845,14 @@
         "knownPages": 108,
         "savedPages": 85,
         "unvisitedPages": 23,
-        "freshPages": 14,
-        "stalePages": 71,
+        "freshPages": 11,
+        "stalePages": 74,
         "oldestObservedAt": "2026-12-07T08:37:01.804Z",
         "catalogCards": 3052,
         "foundCards": 2280,
-        "freshCards": 319,
-        "freshNormalCards": 264,
-        "staleCards": 1961,
+        "freshCards": 300,
+        "freshNormalCards": 227,
+        "staleCards": 1980,
         "unseenCards": 772,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -752885,14 +752885,14 @@
         "knownPages": 98,
         "savedPages": 85,
         "unvisitedPages": 13,
-        "freshPages": 18,
-        "stalePages": 67,
+        "freshPages": 14,
+        "stalePages": 71,
         "oldestObservedAt": "2026-12-08T11:01:51.057Z",
         "catalogCards": 3052,
         "foundCards": 2649,
-        "freshCards": 767,
-        "freshNormalCards": 627,
-        "staleCards": 1882,
+        "freshCards": 587,
+        "freshNormalCards": 446,
+        "staleCards": 2062,
         "unseenCards": 403,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -752905,14 +752905,14 @@
         "knownPages": 150,
         "savedPages": 131,
         "unvisitedPages": 19,
-        "freshPages": 22,
-        "stalePages": 109,
+        "freshPages": 17,
+        "stalePages": 114,
         "oldestObservedAt": "2026-12-05T07:55:06.029Z",
         "catalogCards": 3052,
         "foundCards": 2659,
-        "freshCards": 538,
-        "freshNormalCards": 323,
-        "staleCards": 2121,
+        "freshCards": 390,
+        "freshNormalCards": 190,
+        "staleCards": 2269,
         "unseenCards": 393,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -752925,14 +752925,14 @@
         "knownPages": 161,
         "savedPages": 137,
         "unvisitedPages": 24,
-        "freshPages": 22,
-        "stalePages": 115,
+        "freshPages": 17,
+        "stalePages": 120,
         "oldestObservedAt": "2026-12-04T22:38:11.074Z",
         "catalogCards": 3052,
         "foundCards": 2714,
-        "freshCards": 558,
-        "freshNormalCards": 340,
-        "staleCards": 2156,
+        "freshCards": 482,
+        "freshNormalCards": 282,
+        "staleCards": 2232,
         "unseenCards": 338,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -752950,9 +752950,9 @@
         "oldestObservedAt": "2026-12-19T00:38:55.052Z",
         "catalogCards": 3052,
         "foundCards": 344,
-        "freshCards": 301,
-        "freshNormalCards": 255,
-        "staleCards": 43,
+        "freshCards": 300,
+        "freshNormalCards": 254,
+        "staleCards": 44,
         "unseenCards": 2708,
         "requestsLast24h": 20,
         "requestLimit": 20,
