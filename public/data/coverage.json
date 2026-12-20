@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:30:28.394Z",
-  "snapshotGeneratedAt": "2026-12-20T12:30:09.426Z",
+  "generatedAt": "2026-12-20T19:23:53.495Z",
+  "snapshotGeneratedAt": "2026-12-20T19:23:36.028Z",
   "scope": "OP_TCG_DBと登録弾マスターにあるシリーズの、発見・登録した商品一覧を検証。全店舗での掲載を保証するものではありません。",
   "catalogSource": "https://www.onepiece-cardgame.com/cardlist/",
   "notes": [
@@ -27,7 +27,7 @@
       "label": "エクストラブースター メモリアルコレクション【EB-01】",
       "registeredShops": 7,
       "knownPagesCoveredShops": 5,
-      "offers": 739
+      "offers": 744
     },
     {
       "id": "EB02",
@@ -55,7 +55,7 @@
       "label": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
       "registeredShops": 9,
       "knownPagesCoveredShops": 6,
-      "offers": 819
+      "offers": 822
     },
     {
       "id": "OP01",
@@ -104,7 +104,7 @@
       "label": "ブースターパック 500年後の未来【OP-07】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1353
+      "offers": 1358
     },
     {
       "id": "OP08",
@@ -118,14 +118,14 @@
       "label": "ブースターパック 新たなる皇帝【OP-09】",
       "registeredShops": 10,
       "knownPagesCoveredShops": 7,
-      "offers": 1770
+      "offers": 1774
     },
     {
       "id": "OP10",
       "label": "ブースターパック 王族の血統【OP-10】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1255
+      "offers": 1257
     },
     {
       "id": "OP11",
@@ -146,49 +146,49 @@
       "label": "ブースターパック 受け継がれる意志【OP-13】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1528
+      "offers": 1529
     },
     {
       "id": "OP14",
       "label": "ブースターパック 蒼海の七傑【OP-14】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1267
+      "offers": 1265
     },
     {
       "id": "OP15",
       "label": "ブースターパック 神の島の冒険【OP-15】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1208
+      "offers": 1210
     },
     {
       "id": "OP16",
       "label": "ブースターパック 決戦の刻【OP-16】",
       "registeredShops": 9,
       "knownPagesCoveredShops": 6,
-      "offers": 1305
+      "offers": 1306
     },
     {
       "id": "OP17",
       "label": "ブースターパック 世界最強の戦士【OP-17】",
       "registeredShops": 9,
       "knownPagesCoveredShops": 6,
-      "offers": 1664
+      "offers": 1665
     },
     {
       "id": "OP18",
       "label": "ブースターパック 神の支配【OP-18】",
       "registeredShops": 10,
       "knownPagesCoveredShops": 7,
-      "offers": 1648
+      "offers": 1649
     },
     {
       "id": "PRB01",
       "label": "プレミアムブースター ONE PIECE CARD THE BEST【PRB-01】",
       "registeredShops": 7,
       "knownPagesCoveredShops": 0,
-      "offers": 775
+      "offers": 773
     },
     {
       "id": "PRB02",
@@ -272,7 +272,7 @@
       "label": "スタートデッキ Side ウタ【ST-11】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 110
+      "offers": 114
     },
     {
       "id": "ST12",
@@ -307,7 +307,7 @@
       "label": "スタートデッキ 緑 ウタ【ST-16】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 52
+      "offers": 48
     },
     {
       "id": "ST17",
@@ -468,7 +468,7 @@
       "label": "プロモーションカード",
       "registeredShops": 0,
       "knownPagesCoveredShops": 0,
-      "offers": 887
+      "offers": 893
     }
   ],
   "rows": [
@@ -5435,7 +5435,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 96,
+      "offerCount": 101,
       "cardNumbers": 61,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/16"
@@ -5539,7 +5539,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 97,
+      "offerCount": 99,
       "cardNumbers": 70,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/390"
@@ -5642,7 +5642,7 @@
       "shopId": "raftel",
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 160,
       "cardNumbers": 124,
       "registeredRoots": [
@@ -5721,7 +5721,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 160,
+      "offerCount": 164,
       "cardNumbers": 125,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/115"
@@ -5773,7 +5773,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 185,
+      "offerCount": 187,
       "cardNumbers": 126,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/187"
@@ -5799,7 +5799,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 166,
+      "offerCount": 168,
       "cardNumbers": 125,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/202"
@@ -5877,7 +5877,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 198,
+      "offerCount": 199,
       "cardNumbers": 127,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/283"
@@ -5903,8 +5903,8 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 160,
-      "cardNumbers": 124,
+      "offerCount": 159,
+      "cardNumbers": 123,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/311"
       ],
@@ -5929,7 +5929,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 157,
+      "offerCount": 158,
       "cardNumbers": 124,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/338"
@@ -5981,7 +5981,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 171,
+      "offerCount": 172,
       "cardNumbers": 129,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/372"
@@ -6007,7 +6007,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 154,
+      "offerCount": 155,
       "cardNumbers": 117,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/402"
@@ -6033,8 +6033,8 @@
       "shopName": "トレカラフテル",
       "status": "partial",
       "fresh": false,
-      "offerCount": 115,
-      "cardNumbers": 94,
+      "offerCount": 113,
+      "cardNumbers": 93,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/171"
       ],
@@ -6559,8 +6559,8 @@
       "shopName": "トレカラフテル",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 58,
-      "cardNumbers": 10,
+      "offerCount": 60,
+      "cardNumbers": 11,
       "registeredRoots": [],
       "discoveredRoots": [],
       "lists": []
@@ -6674,7 +6674,7 @@
       "shopId": "mercard",
       "shopName": "メルカード",
       "status": "known_pages_covered",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 87,
       "cardNumbers": 67,
       "registeredRoots": [
@@ -7738,7 +7738,7 @@
       "shopId": "mercard",
       "shopName": "メルカード",
       "status": "known_pages_covered",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 12,
       "cardNumbers": 12,
       "registeredRoots": [
@@ -7805,8 +7805,8 @@
       "shopName": "メルカード",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 85,
-      "cardNumbers": 20,
+      "offerCount": 88,
+      "cardNumbers": 21,
       "registeredRoots": [],
       "discoveredRoots": [],
       "lists": []
@@ -8594,7 +8594,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=507",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=507",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=507",
-        "https://www.torezamunet.com/product-list/507"
+        "https://www.torezamunet.com/product-list/507",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=507"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/507",
@@ -8607,7 +8608,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=507",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=507",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=507",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=507"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=507",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=507"
       ],
       "lists": [
         {
@@ -8684,6 +8686,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-12T05:59:21.218Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=507",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -8703,7 +8716,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=624",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=624",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=624",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=624"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=624",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=624"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/624",
@@ -8720,7 +8734,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=624",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=624",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=624",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=624"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=624",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=624"
       ],
       "lists": [
         {
@@ -8808,6 +8823,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=624",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -8826,7 +8852,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=672",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=672",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=672",
-        "https://www.torezamunet.com/product-list/672"
+        "https://www.torezamunet.com/product-list/672",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=672"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/672",
@@ -8839,7 +8866,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=672",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=672",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=672",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=672"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=672",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=672"
       ],
       "lists": [
         {
@@ -8916,6 +8944,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-15T01:54:17.974Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=672",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -8938,7 +8977,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=679",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=679",
         "https://www.torezamunet.com/product-list/679",
-        "https://www.torezamunet.com/product-list?keyword=EB04-024&main_category=346&sub_category=679"
+        "https://www.torezamunet.com/product-list?keyword=EB04-024&main_category=346&sub_category=679",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=679"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/679",
@@ -8954,7 +8994,8 @@
         "https://www.torezamunet.com/product-list?keyword=EB04-003&main_category=346&sub_category=679",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=679",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=679",
-        "https://www.torezamunet.com/product-list?keyword=EB04-024&main_category=346&sub_category=679"
+        "https://www.torezamunet.com/product-list?keyword=EB04-024&main_category=346&sub_category=679",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=679"
       ],
       "lists": [
         {
@@ -9075,6 +9116,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=679",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -9084,7 +9136,7 @@
       "shopName": "トレカ侍",
       "status": "partial",
       "fresh": false,
-      "offerCount": 90,
+      "offerCount": 91,
       "cardNumbers": 65,
       "registeredRoots": [
         "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=689",
@@ -9098,7 +9150,8 @@
         "https://www.torezamunet.com/product-list?keyword=EB05-001&main_category=346&sub_category=689",
         "https://www.torezamunet.com/product-list?keyword=EB05-002&main_category=346&sub_category=689",
         "https://www.torezamunet.com/product-list?keyword=EB05-003&main_category=346&sub_category=689",
-        "https://www.torezamunet.com/product-list?keyword=EB05-004&main_category=346&sub_category=689"
+        "https://www.torezamunet.com/product-list?keyword=EB05-004&main_category=346&sub_category=689",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=689"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/689",
@@ -9116,7 +9169,8 @@
         "https://www.torezamunet.com/product-list?keyword=EB05-001&main_category=346&sub_category=689",
         "https://www.torezamunet.com/product-list?keyword=EB05-002&main_category=346&sub_category=689",
         "https://www.torezamunet.com/product-list?keyword=EB05-003&main_category=346&sub_category=689",
-        "https://www.torezamunet.com/product-list?keyword=EB05-004&main_category=346&sub_category=689"
+        "https://www.torezamunet.com/product-list?keyword=EB05-004&main_category=346&sub_category=689",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=689"
       ],
       "lists": [
         {
@@ -9248,6 +9302,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=689",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -9269,7 +9334,8 @@
         "https://www.torezamunet.com/product-list?keyword=OP01-055&main_category=346&sub_category=347",
         "https://www.torezamunet.com/product-list/347",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=347",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=347"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=347",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=347"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/347",
@@ -9285,7 +9351,8 @@
         "https://www.torezamunet.com/product-list?keyword=OP01-039&main_category=346&sub_category=347",
         "https://www.torezamunet.com/product-list?keyword=OP01-055&main_category=346&sub_category=347",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=347",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=347"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=347",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=347"
       ],
       "lists": [
         {
@@ -9398,6 +9465,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=347",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -9419,7 +9497,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=348",
         "https://www.torezamunet.com/product-list?keyword=OP02-005&main_category=346&sub_category=348",
         "https://www.torezamunet.com/product-list?keyword=OP02-013&main_category=346&sub_category=348",
-        "https://www.torezamunet.com/product-list?keyword=OP02-068&main_category=346&sub_category=348"
+        "https://www.torezamunet.com/product-list?keyword=OP02-068&main_category=346&sub_category=348",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=348"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/348",
@@ -9435,7 +9514,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=348",
         "https://www.torezamunet.com/product-list?keyword=OP02-005&main_category=346&sub_category=348",
         "https://www.torezamunet.com/product-list?keyword=OP02-013&main_category=346&sub_category=348",
-        "https://www.torezamunet.com/product-list?keyword=OP02-068&main_category=346&sub_category=348"
+        "https://www.torezamunet.com/product-list?keyword=OP02-068&main_category=346&sub_category=348",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=348"
       ],
       "lists": [
         {
@@ -9548,6 +9628,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=348",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -9568,7 +9659,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=349",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=349",
         "https://www.torezamunet.com/product-list?keyword=OP03-008&main_category=346&sub_category=349",
-        "https://www.torezamunet.com/product-list?keyword=OP03-044&main_category=346&sub_category=349"
+        "https://www.torezamunet.com/product-list?keyword=OP03-044&main_category=346&sub_category=349",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=349"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/349",
@@ -9583,7 +9675,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=349",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=349",
         "https://www.torezamunet.com/product-list?keyword=OP03-008&main_category=346&sub_category=349",
-        "https://www.torezamunet.com/product-list?keyword=OP03-044&main_category=346&sub_category=349"
+        "https://www.torezamunet.com/product-list?keyword=OP03-044&main_category=346&sub_category=349",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=349"
       ],
       "lists": [
         {
@@ -9685,6 +9778,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=349",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -9704,7 +9808,8 @@
         "https://www.torezamunet.com/product-list/350",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=350",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=350",
-        "https://www.torezamunet.com/product-list?keyword=OP04-001&main_category=346&sub_category=350"
+        "https://www.torezamunet.com/product-list?keyword=OP04-001&main_category=346&sub_category=350",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=350"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/350",
@@ -9717,7 +9822,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=350",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=350",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=350",
-        "https://www.torezamunet.com/product-list?keyword=OP04-001&main_category=346&sub_category=350"
+        "https://www.torezamunet.com/product-list?keyword=OP04-001&main_category=346&sub_category=350",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=350"
       ],
       "lists": [
         {
@@ -9808,6 +9914,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=350",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -9827,7 +9944,8 @@
         "https://www.torezamunet.com/product-list?keyword=OP01-016&main_category=346&sub_category=351",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=351",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=351",
-        "https://www.torezamunet.com/product-list/351"
+        "https://www.torezamunet.com/product-list/351",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=351"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/351",
@@ -9840,7 +9958,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=351",
         "https://www.torezamunet.com/product-list?keyword=OP01-016&main_category=346&sub_category=351",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=351",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=351"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=351",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=351"
       ],
       "lists": [
         {
@@ -9928,6 +10047,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-13T13:34:29.626Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=351",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -9947,7 +10077,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=434",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=434",
         "https://www.torezamunet.com/product-list/434",
-        "https://www.torezamunet.com/product-list?keyword=OP03-008&main_category=346&sub_category=434"
+        "https://www.torezamunet.com/product-list?keyword=OP03-008&main_category=346&sub_category=434",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=434"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/434",
@@ -9960,7 +10091,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=434",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=434",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=434",
-        "https://www.torezamunet.com/product-list?keyword=OP03-008&main_category=346&sub_category=434"
+        "https://www.torezamunet.com/product-list?keyword=OP03-008&main_category=346&sub_category=434",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=434"
       ],
       "lists": [
         {
@@ -10048,6 +10180,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=434",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10057,7 +10200,7 @@
       "shopName": "トレカ侍",
       "status": "partial",
       "fresh": false,
-      "offerCount": 164,
+      "offerCount": 165,
       "cardNumbers": 125,
       "registeredRoots": [
         "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=515",
@@ -10066,7 +10209,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=515",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=515",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=515",
-        "https://www.torezamunet.com/product-list/515"
+        "https://www.torezamunet.com/product-list/515",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=515"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/515",
@@ -10078,7 +10222,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=515",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=515",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=515",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=515"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=515",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=515"
       ],
       "lists": [
         {
@@ -10155,6 +10300,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-11T09:23:01.305Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=515",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10175,7 +10331,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=545",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=545",
         "https://www.torezamunet.com/product-list/545",
-        "https://www.torezamunet.com/product-list?keyword=OP02-013&main_category=346&sub_category=545"
+        "https://www.torezamunet.com/product-list?keyword=OP02-013&main_category=346&sub_category=545",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=545"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/545",
@@ -10189,7 +10346,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=545",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=545",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=545",
-        "https://www.torezamunet.com/product-list?keyword=OP02-013&main_category=346&sub_category=545"
+        "https://www.torezamunet.com/product-list?keyword=OP02-013&main_category=346&sub_category=545",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=545"
       ],
       "lists": [
         {
@@ -10288,6 +10446,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=545",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10306,7 +10475,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=590",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=590",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=590",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=590"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=590",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=590"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/590",
@@ -10319,7 +10489,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=590",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=590",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=590",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=590"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=590",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=590"
       ],
       "lists": [
         {
@@ -10396,6 +10567,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=590",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10414,7 +10596,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=612",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=612",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=612",
-        "https://www.torezamunet.com/product-list/612"
+        "https://www.torezamunet.com/product-list/612",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=612"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/612",
@@ -10426,7 +10609,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=612",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=612",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=612",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=612"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=612",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=612"
       ],
       "lists": [
         {
@@ -10503,6 +10687,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-10T03:10:28.645Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=612",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10521,7 +10716,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=634",
-        "https://www.torezamunet.com/product-list/634"
+        "https://www.torezamunet.com/product-list/634",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=634"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/634",
@@ -10533,7 +10729,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=634",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=634"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=634",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=634"
       ],
       "lists": [
         {
@@ -10610,6 +10807,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-15T23:15:55.719Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=634",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10628,7 +10836,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=656",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=656",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=656",
-        "https://www.torezamunet.com/product-list/656"
+        "https://www.torezamunet.com/product-list/656",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=656"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/656",
@@ -10640,7 +10849,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=656",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=656",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=656",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=656"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=656",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=656"
       ],
       "lists": [
         {
@@ -10717,6 +10927,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-15T23:15:24.515Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=656",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10735,7 +10956,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=669",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=669",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=669",
-        "https://www.torezamunet.com/product-list/669"
+        "https://www.torezamunet.com/product-list/669",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=669"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/669",
@@ -10747,7 +10969,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=669",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=669",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=669",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=669"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=669",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=669"
       ],
       "lists": [
         {
@@ -10824,6 +11047,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-15T01:54:49.519Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=669",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10833,8 +11067,8 @@
       "shopName": "トレカ侍",
       "status": "partial",
       "fresh": false,
-      "offerCount": 167,
-      "cardNumbers": 126,
+      "offerCount": 166,
+      "cardNumbers": 125,
       "registeredRoots": [
         "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=675",
         "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=675",
@@ -10842,7 +11076,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=675",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=675",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=675",
-        "https://www.torezamunet.com/product-list/675"
+        "https://www.torezamunet.com/product-list/675",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=675"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/675",
@@ -10854,7 +11089,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=675",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=675",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=675",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=675"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=675",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=675"
       ],
       "lists": [
         {
@@ -10931,6 +11167,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-14T05:46:35.059Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=675",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -10940,7 +11187,7 @@
       "shopName": "トレカ侍",
       "status": "partial",
       "fresh": false,
-      "offerCount": 158,
+      "offerCount": 159,
       "cardNumbers": 123,
       "registeredRoots": [
         "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=680",
@@ -10949,7 +11196,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=680",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=680",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=680",
-        "https://www.torezamunet.com/product-list/680"
+        "https://www.torezamunet.com/product-list/680",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=680"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/680",
@@ -10961,7 +11209,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=680",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=680",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=680",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=680"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=680",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=680"
       ],
       "lists": [
         {
@@ -11038,6 +11287,17 @@
           "errors": [],
           "oldestObservedAt": "2026-12-13T13:34:40.452Z",
           "knownPagesComplete": true
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=680",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -11056,7 +11316,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=684",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=684",
         "https://www.torezamunet.com/product-list/684",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=684"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=684",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=684"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/684",
@@ -11068,7 +11329,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=684",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=684",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=684",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=684"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=684",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=684"
       ],
       "lists": [
         {
@@ -11145,6 +11407,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=684",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -11163,7 +11436,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=686",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=686",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=686",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=686"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=686",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=686"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/686",
@@ -11175,7 +11449,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=686",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=686",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=686",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=686"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=686",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=686"
       ],
       "lists": [
         {
@@ -11252,6 +11527,17 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=686",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
         }
       ]
     },
@@ -11274,7 +11560,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=691",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=691",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=691",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=691"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=691",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=691"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/691",
@@ -11292,7 +11579,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=691",
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=691",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=691",
-        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=691"
+        "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=691",
+        "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=691"
       ],
       "lists": [
         {
@@ -11405,6 +11693,17 @@
         },
         {
           "root": "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=691",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=691",
           "knownPageCount": 1,
           "savedPageCount": 0,
           "missingPages": [
@@ -12067,7 +12366,7 @@
       "shopName": "トレカ侍",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 66,
+      "offerCount": 67,
       "cardNumbers": 42,
       "registeredRoots": [],
       "discoveredRoots": [],
@@ -12300,7 +12599,7 @@
       "shopId": "onehappy",
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 164,
       "cardNumbers": 124,
       "registeredRoots": [
@@ -13005,8 +13304,8 @@
       "shopId": "onehappy",
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
-      "fresh": false,
-      "offerCount": 23,
+      "fresh": true,
+      "offerCount": 27,
       "cardNumbers": 15,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct28"
@@ -13021,7 +13320,7 @@
           "savedPageCount": 1,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-06T17:59:56.411Z",
+          "oldestObservedAt": "2026-12-20T19:22:55.228Z",
           "knownPagesComplete": true
         }
       ]
@@ -13136,8 +13435,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 14,
-      "cardNumbers": 12,
+      "offerCount": 10,
+      "cardNumbers": 8,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct184"
       ],
@@ -13709,7 +14008,7 @@
       "shopId": "onehappy",
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 34,
       "cardNumbers": 17,
       "registeredRoots": [
@@ -13980,7 +14279,7 @@
       "shopId": "tierone",
       "shopName": "ティアワン",
       "status": "known_pages_covered",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 193,
       "cardNumbers": 125,
       "registeredRoots": [
@@ -14470,7 +14769,7 @@
       "shopId": "tierone",
       "shopName": "ティアワン",
       "status": "partial",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 356,
       "cardNumbers": 173,
       "registeredRoots": [
@@ -15200,7 +15499,7 @@
       "shopId": "tierone",
       "shopName": "ティアワン",
       "status": "known_pages_covered",
-      "fresh": false,
+      "fresh": true,
       "offerCount": 15,
       "cardNumbers": 15,
       "registeredRoots": [
@@ -15216,7 +15515,7 @@
           "savedPageCount": 1,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-06T00:14:01.273Z",
+          "oldestObservedAt": "2026-12-20T19:23:08.442Z",
           "knownPagesComplete": true
         }
       ]
@@ -15781,8 +16080,8 @@
       "shopName": "福福トレカ",
       "status": "known_pages_covered",
       "fresh": true,
-      "offerCount": 65,
-      "cardNumbers": 49,
+      "offerCount": 66,
+      "cardNumbers": 50,
       "registeredRoots": [
         "https://onepiece.fukufukutoreka.com/products/list?category_id=430"
       ],
@@ -15796,7 +16095,7 @@
           "savedPageCount": 1,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-20T05:11:51.510Z",
+          "oldestObservedAt": "2026-12-20T19:23:21.607Z",
           "knownPagesComplete": true
         }
       ]
@@ -16535,8 +16834,8 @@
       "shopName": "トレコロ",
       "status": "known_pages_covered",
       "fresh": true,
-      "offerCount": 239,
-      "cardNumbers": 124,
+      "offerCount": 241,
+      "cardNumbers": 126,
       "registeredRoots": [
         "https://www.torecolo.jp/shop/c/c10732080/"
       ],
@@ -16550,7 +16849,7 @@
           "savedPageCount": 5,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-20T00:01:36.712Z",
+          "oldestObservedAt": "2026-12-20T05:13:09.280Z",
           "knownPagesComplete": true
         }
       ]
@@ -17171,7 +17470,7 @@
     }
   ],
   "sweep": {
-    "generatedAt": "2026-12-20T12:30:09.550Z",
+    "generatedAt": "2026-12-20T19:23:36.143Z",
     "catalogCards": 3052,
     "shops": [
       {
@@ -17180,14 +17479,14 @@
         "knownPages": 191,
         "savedPages": 155,
         "unvisitedPages": 36,
-        "freshPages": 21,
-        "stalePages": 134,
+        "freshPages": 17,
+        "stalePages": 138,
         "oldestObservedAt": "2026-11-22T16:42:00.798Z",
         "catalogCards": 3052,
         "foundCards": 2839,
-        "freshCards": 864,
-        "freshNormalCards": 478,
-        "staleCards": 1975,
+        "freshCards": 700,
+        "freshNormalCards": 330,
+        "staleCards": 2139,
         "unseenCards": 213,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -17220,14 +17519,14 @@
         "knownPages": 172,
         "savedPages": 90,
         "unvisitedPages": 82,
-        "freshPages": 11,
-        "stalePages": 79,
+        "freshPages": 9,
+        "stalePages": 81,
         "oldestObservedAt": "2026-11-22T16:42:13.002Z",
         "catalogCards": 3052,
         "foundCards": 2717,
-        "freshCards": 470,
-        "freshNormalCards": 356,
-        "staleCards": 2247,
+        "freshCards": 400,
+        "freshNormalCards": 300,
+        "staleCards": 2317,
         "unseenCards": 335,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -17260,15 +17559,15 @@
         "knownPages": 83,
         "savedPages": 75,
         "unvisitedPages": 8,
-        "freshPages": 20,
-        "stalePages": 55,
+        "freshPages": 16,
+        "stalePages": 59,
         "oldestObservedAt": "2026-12-08T11:00:00.722Z",
         "catalogCards": 3052,
-        "foundCards": 2671,
-        "freshCards": 882,
-        "freshNormalCards": 764,
-        "staleCards": 1789,
-        "unseenCards": 381,
+        "foundCards": 2672,
+        "freshCards": 747,
+        "freshNormalCards": 617,
+        "staleCards": 1925,
+        "unseenCards": 380,
         "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
@@ -17280,15 +17579,15 @@
         "knownPages": 112,
         "savedPages": 88,
         "unvisitedPages": 24,
-        "freshPages": 20,
-        "stalePages": 68,
+        "freshPages": 17,
+        "stalePages": 71,
         "oldestObservedAt": "2026-12-07T22:57:56.680Z",
         "catalogCards": 3052,
-        "foundCards": 2293,
-        "freshCards": 586,
-        "freshNormalCards": 344,
-        "staleCards": 1707,
-        "unseenCards": 759,
+        "foundCards": 2294,
+        "freshCards": 521,
+        "freshNormalCards": 274,
+        "staleCards": 1773,
+        "unseenCards": 758,
         "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
@@ -17320,14 +17619,14 @@
         "knownPages": 100,
         "savedPages": 87,
         "unvisitedPages": 13,
-        "freshPages": 21,
-        "stalePages": 66,
+        "freshPages": 17,
+        "stalePages": 70,
         "oldestObservedAt": "2026-12-08T23:39:50.743Z",
         "catalogCards": 3052,
         "foundCards": 2670,
-        "freshCards": 769,
-        "freshNormalCards": 529,
-        "staleCards": 1901,
+        "freshCards": 632,
+        "freshNormalCards": 454,
+        "staleCards": 2038,
         "unseenCards": 382,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -17340,14 +17639,14 @@
         "knownPages": 150,
         "savedPages": 136,
         "unvisitedPages": 14,
-        "freshPages": 26,
-        "stalePages": 110,
+        "freshPages": 22,
+        "stalePages": 114,
         "oldestObservedAt": "2026-12-05T18:07:20.676Z",
         "catalogCards": 3052,
         "foundCards": 2692,
-        "freshCards": 454,
-        "freshNormalCards": 306,
-        "staleCards": 2238,
+        "freshCards": 413,
+        "freshNormalCards": 286,
+        "staleCards": 2279,
         "unseenCards": 360,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -17360,14 +17659,14 @@
         "knownPages": 161,
         "savedPages": 143,
         "unvisitedPages": 18,
-        "freshPages": 25,
-        "stalePages": 118,
+        "freshPages": 21,
+        "stalePages": 122,
         "oldestObservedAt": "2026-12-04T22:38:21.253Z",
         "catalogCards": 3052,
         "foundCards": 2760,
-        "freshCards": 545,
-        "freshNormalCards": 325,
-        "staleCards": 2215,
+        "freshCards": 482,
+        "freshNormalCards": 260,
+        "staleCards": 2278,
         "unseenCards": 292,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -17382,13 +17681,13 @@
         "unvisitedPages": 0,
         "freshPages": 7,
         "stalePages": 0,
-        "oldestObservedAt": "2026-12-20T05:11:51.510Z",
+        "oldestObservedAt": "2026-12-20T05:12:02.177Z",
         "catalogCards": 3052,
-        "foundCards": 349,
+        "foundCards": 350,
         "freshCards": 304,
         "freshNormalCards": 256,
-        "staleCards": 45,
-        "unseenCards": 2703,
+        "staleCards": 46,
+        "unseenCards": 2702,
         "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
@@ -17402,13 +17701,13 @@
         "unvisitedPages": 0,
         "freshPages": 13,
         "stalePages": 0,
-        "oldestObservedAt": "2026-12-20T00:01:36.712Z",
+        "oldestObservedAt": "2026-12-20T00:01:47.717Z",
         "catalogCards": 3052,
-        "foundCards": 268,
-        "freshCards": 268,
+        "foundCards": 270,
+        "freshCards": 270,
         "freshNormalCards": 87,
         "staleCards": 0,
-        "unseenCards": 2784,
+        "unseenCards": 2782,
         "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,

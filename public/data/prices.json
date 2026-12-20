@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:30:09.426Z",
+  "generatedAt": "2026-12-20T19:23:36.028Z",
   "policy": {
     "minIntervalMs": 10000,
     "cacheTtlHours": 3,
@@ -262,7 +262,7 @@
       "status": "found",
       "count": 2,
       "soldOutCount": 1,
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "number": "OP18-021",
@@ -1468,11 +1468,11 @@
         "path": "/product-list",
         "parameter": "keyword"
       },
-      "status": "active",
-      "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-      "lastCheckedAt": "2026-12-20T12:22:38.745Z",
-      "pagesRead": 5,
-      "queuedPages": 251,
+      "status": "partial",
+      "message": "24時間のアクセス上限に達しました",
+      "lastCheckedAt": "2026-12-20T19:21:48.990Z",
+      "pagesRead": 1,
+      "queuedPages": 252,
       "count": 8920
     },
     {
@@ -1516,7 +1516,7 @@
         "parameter": "search_word"
       },
       "status": "partial",
-      "message": "HTTP 403: 再試行せず24時間以上停止",
+      "message": "取得休止中（2026-12-21T12:22:41.525Zまで）",
       "lastCheckedAt": "2026-11-21T23:46:54.974Z",
       "pagesRead": 0,
       "queuedPages": 31,
@@ -1739,10 +1739,10 @@
         "parameter": "search"
       },
       "status": "partial",
-      "message": "商品を検出できないため前回データを保持 / 転送先の事前確認が必要: https://fullahead-onepiece-cardgame.com/shopbrand/opc-st31 / 転送先の事前確認が必要: https://fullahead-onepiece-cardgame.com/shopbrand/opc-st30",
+      "message": "商品を検出できないため前回データを保持 / 24時間のアクセス上限に達しました",
       "lastCheckedAt": "2026-12-20T12:23:36.853Z",
-      "pagesRead": 2,
-      "queuedPages": 231,
+      "pagesRead": 0,
+      "queuedPages": 232,
       "count": 3633
     },
     {
@@ -1853,12 +1853,12 @@
         "path": "/product-list",
         "parameter": "keyword"
       },
-      "status": "active",
-      "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-      "lastCheckedAt": "2026-12-20T12:24:31.175Z",
-      "pagesRead": 5,
-      "queuedPages": 163,
-      "count": 4272
+      "status": "partial",
+      "message": "24時間のアクセス上限に達しました",
+      "lastCheckedAt": "2026-12-20T19:22:15.797Z",
+      "pagesRead": 1,
+      "queuedPages": 165,
+      "count": 4290
     },
     {
       "id": "mercard",
@@ -1983,12 +1983,12 @@
         "path": "/product-list",
         "parameter": "keyword"
       },
-      "status": "active",
-      "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-      "lastCheckedAt": "2026-12-20T12:25:27.069Z",
-      "pagesRead": 5,
-      "queuedPages": 172,
-      "count": 3655
+      "status": "partial",
+      "message": "24時間のアクセス上限に達しました",
+      "lastCheckedAt": "2026-12-20T19:22:28.980Z",
+      "pagesRead": 1,
+      "queuedPages": 173,
+      "count": 3658
     },
     {
       "id": "hobby",
@@ -2017,21 +2017,8 @@
       ],
       "note": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
       "seriesSeeds": {
-        "EB05": [
-          "https://www.torezamunet.com/product-list?keyword=EB05-004&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=EB05-003&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list/689",
-          "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=OP01-016&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=EB05-001&main_category=346&sub_category=689",
-          "https://www.torezamunet.com/product-list?keyword=EB05-002&main_category=346&sub_category=689"
-        ],
         "OP18": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=691",
           "https://www.torezamunet.com/product-list/691",
           "https://www.torezamunet.com/product-list?keyword=OP18-075&main_category=346&sub_category=691",
           "https://www.torezamunet.com/product-list?keyword=OP18-061&main_category=346&sub_category=691",
@@ -2044,26 +2031,23 @@
           "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=691",
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=691"
         ],
-        "EB02": [
-          "https://www.torezamunet.com/product-list/624",
-          "https://www.torezamunet.com/product-list?keyword=EB02-041&main_category=346&sub_category=624",
-          "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=624",
-          "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=624",
-          "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=624",
-          "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=624",
-          "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=624",
-          "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=624"
-        ],
-        "OP09": [
-          "https://www.torezamunet.com/product-list/590",
-          "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=590",
-          "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=590",
-          "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=590",
-          "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=590",
-          "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=590",
-          "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=590"
+        "EB05": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=EB05-003&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list/689",
+          "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=OP01-016&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=EB05-001&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=EB05-002&main_category=346&sub_category=689",
+          "https://www.torezamunet.com/product-list?keyword=EB05-004&main_category=346&sub_category=689"
         ],
         "OP17": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=686",
           "https://www.torezamunet.com/product-list/686",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=686",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=686",
@@ -2073,6 +2057,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=686"
         ],
         "OP16": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=684",
           "https://www.torezamunet.com/product-list/684",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=684",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=684",
@@ -2082,6 +2067,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=684"
         ],
         "OP15": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=680",
           "https://www.torezamunet.com/product-list/680",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=680",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=680",
@@ -2091,6 +2077,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=680"
         ],
         "EB04": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=679",
           "https://www.torezamunet.com/product-list/679",
           "https://www.torezamunet.com/product-list?keyword=EB04-003&main_category=346&sub_category=679",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=679",
@@ -2104,6 +2091,7 @@
           "https://www.torezamunet.com/product-list?keyword=EB04-024&main_category=346&sub_category=679"
         ],
         "OP14": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=675",
           "https://www.torezamunet.com/product-list/675",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=675",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=675",
@@ -2113,6 +2101,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=675"
         ],
         "EB03": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=672",
           "https://www.torezamunet.com/product-list/672",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=672",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=672",
@@ -2122,6 +2111,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=672"
         ],
         "OP13": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=669",
           "https://www.torezamunet.com/product-list/669",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=669",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=669",
@@ -2131,6 +2121,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=669"
         ],
         "OP12": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=656",
           "https://www.torezamunet.com/product-list/656",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=656",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=656",
@@ -2140,6 +2131,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=656"
         ],
         "OP11": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=634",
           "https://www.torezamunet.com/product-list/634",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=634",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=634",
@@ -2148,7 +2140,19 @@
           "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=634",
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=634"
         ],
+        "EB02": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=624",
+          "https://www.torezamunet.com/product-list/624",
+          "https://www.torezamunet.com/product-list?keyword=EB02-041&main_category=346&sub_category=624",
+          "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=624",
+          "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=624",
+          "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=624",
+          "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=624",
+          "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=624",
+          "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=624"
+        ],
         "OP10": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=612",
           "https://www.torezamunet.com/product-list/612",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=612",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=612",
@@ -2157,15 +2161,18 @@
           "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=612",
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=612"
         ],
-        "PRB01": [
-          "https://www.torezamunet.com/product-list/582",
-          "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=582",
-          "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=582",
-          "https://www.torezamunet.com/product-list?keyword=OP01-016&main_category=346&sub_category=582",
-          "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=582",
-          "https://www.torezamunet.com/product-list?keyword=PRB01-001&main_category=346&sub_category=582"
+        "OP09": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=590",
+          "https://www.torezamunet.com/product-list/590",
+          "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=590",
+          "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=590",
+          "https://www.torezamunet.com/product-list?keyword=P-042&main_category=346&sub_category=590",
+          "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=590",
+          "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=590",
+          "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=590"
         ],
         "OP08": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=545",
           "https://www.torezamunet.com/product-list/545",
           "https://www.torezamunet.com/product-list?keyword=ST02-007&main_category=346&sub_category=545",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=545",
@@ -2177,6 +2184,7 @@
           "https://www.torezamunet.com/product-list?keyword=OP02-013&main_category=346&sub_category=545"
         ],
         "OP07": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=515",
           "https://www.torezamunet.com/product-list/515",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=515",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=515",
@@ -2186,6 +2194,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=515"
         ],
         "EB01": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=507",
           "https://www.torezamunet.com/product-list/507",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=507",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=507",
@@ -2195,6 +2204,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=507"
         ],
         "OP06": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=434",
           "https://www.torezamunet.com/product-list/434",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=434",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=434",
@@ -2205,6 +2215,7 @@
           "https://www.torezamunet.com/product-list?keyword=OP03-008&main_category=346&sub_category=434"
         ],
         "OP05": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=351",
           "https://www.torezamunet.com/product-list/351",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=351",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=351",
@@ -2215,6 +2226,7 @@
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=351"
         ],
         "OP04": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=350",
           "https://www.torezamunet.com/product-list/350",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=350",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=350",
@@ -2225,6 +2237,7 @@
           "https://www.torezamunet.com/product-list?keyword=OP04-001&main_category=346&sub_category=350"
         ],
         "OP03": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=349",
           "https://www.torezamunet.com/product-list/349",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=349",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=349",
@@ -2236,6 +2249,7 @@
           "https://www.torezamunet.com/product-list?keyword=OP03-044&main_category=346&sub_category=349"
         ],
         "OP02": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=348",
           "https://www.torezamunet.com/product-list/348",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=348",
           "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=348",
@@ -2248,6 +2262,7 @@
           "https://www.torezamunet.com/product-list?keyword=OP02-068&main_category=346&sub_category=348"
         ],
         "OP01": [
+          "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=347",
           "https://www.torezamunet.com/product-list/347",
           "https://www.torezamunet.com/product-list?keyword=OP01-055&main_category=346&sub_category=347",
           "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=347",
@@ -2258,6 +2273,14 @@
           "https://www.torezamunet.com/product-list?keyword=OP01-039&main_category=346&sub_category=347",
           "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=347",
           "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=347"
+        ],
+        "PRB01": [
+          "https://www.torezamunet.com/product-list/582",
+          "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=582",
+          "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=582",
+          "https://www.torezamunet.com/product-list?keyword=OP01-016&main_category=346&sub_category=582",
+          "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=582",
+          "https://www.torezamunet.com/product-list?keyword=PRB01-001&main_category=346&sub_category=582"
         ],
         "ST13": [
           "https://www.torezamunet.com/product-list/486"
@@ -2277,12 +2300,12 @@
         "path": "/product-list",
         "parameter": "keyword"
       },
-      "status": "active",
-      "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-      "lastCheckedAt": "2026-12-20T12:26:23.483Z",
-      "pagesRead": 5,
-      "queuedPages": 352,
-      "count": 3838
+      "status": "partial",
+      "message": "24時間のアクセス上限に達しました",
+      "lastCheckedAt": "2026-12-20T19:22:42.011Z",
+      "pagesRead": 1,
+      "queuedPages": 377,
+      "count": 3841
     },
     {
       "id": "onehappy",
@@ -2490,10 +2513,10 @@
           "https://www.onehappy.co.jp/view/category/ct39"
         ]
       },
-      "status": "active",
-      "message": "型番・収録弾別の一覧を優先。売り切れ価格も保存",
-      "lastCheckedAt": "2026-12-20T12:27:20.862Z",
-      "pagesRead": 5,
+      "status": "partial",
+      "message": "24時間のアクセス上限に達しました",
+      "lastCheckedAt": "2026-12-20T19:22:55.228Z",
+      "pagesRead": 1,
       "queuedPages": 150,
       "count": 4268
     },
@@ -2509,8 +2532,8 @@
         "/view/category/op09"
       ],
       "seriesSeeds": {
-        "OP03": [
-          "https://tier-one-onepiece.jp/view/category/op03"
+        "ST28": [
+          "https://tier-one-onepiece.jp/view/category/st28"
         ],
         "OP18": [
           "https://tier-one-onepiece.jp/view/category/op18red",
@@ -2562,6 +2585,9 @@
         ],
         "OP04": [
           "https://tier-one-onepiece.jp/view/category/op04"
+        ],
+        "OP03": [
+          "https://tier-one-onepiece.jp/view/category/op03"
         ],
         "OP02": [
           "https://tier-one-onepiece.jp/view/category/op02"
@@ -2619,9 +2645,6 @@
         ],
         "ST29": [
           "https://tier-one-onepiece.jp/view/category/st29"
-        ],
-        "ST28": [
-          "https://tier-one-onepiece.jp/view/category/st28"
         ],
         "ST27": [
           "https://tier-one-onepiece.jp/view/category/st27"
@@ -2706,10 +2729,10 @@
         ]
       },
       "note": "弾別一覧を低頻度で収集。売り切れの掲載価格も保存",
-      "status": "active",
-      "message": "弾別一覧を低頻度で収集。売り切れの掲載価格も保存",
-      "lastCheckedAt": "2026-12-20T12:28:16.440Z",
-      "pagesRead": 5,
+      "status": "partial",
+      "message": "24時間のアクセス上限に達しました",
+      "lastCheckedAt": "2026-12-20T19:23:08.442Z",
+      "pagesRead": 1,
       "queuedPages": 161,
       "count": 4944
     },
@@ -2752,12 +2775,12 @@
         "parameter": "name"
       },
       "note": "型番検索と弾別一覧を収集。非表示の売り切れ価格は参考値として区別",
-      "status": "active",
-      "message": "型番検索と弾別一覧を収集。非表示の売り切れ価格は参考値として区別",
-      "lastCheckedAt": "2026-12-20T12:29:12.222Z",
-      "pagesRead": 5,
-      "queuedPages": 68,
-      "count": 635
+      "status": "partial",
+      "message": "24時間のアクセス上限に達しました",
+      "lastCheckedAt": "2026-12-20T19:23:21.607Z",
+      "pagesRead": 1,
+      "queuedPages": 69,
+      "count": 636
     },
     {
       "id": "torecolo",
@@ -2774,20 +2797,20 @@
         "OP09": [
           "https://www.torecolo.jp/shop/c/c10732080/"
         ],
-        "EB02": [
-          "https://www.torecolo.jp/shop/c/c10732078/"
-        ],
         "OP18": [
           "https://www.torecolo.jp/shop/c/c10732066/"
+        ],
+        "EB02": [
+          "https://www.torecolo.jp/shop/c/c10732078/"
         ]
       },
       "note": "robots.txtに従い検索ページを使わず弾別一覧を収集。キズあり商品は別扱い",
-      "status": "active",
-      "message": "robots.txtに従い検索ページを使わず弾別一覧を収集。キズあり商品は別扱い",
-      "lastCheckedAt": "2026-12-20T12:30:08.830Z",
-      "pagesRead": 5,
+      "status": "partial",
+      "message": "24時間のアクセス上限に達しました",
+      "lastCheckedAt": "2026-12-20T19:23:35.589Z",
+      "pagesRead": 1,
       "queuedPages": 13,
-      "count": 429
+      "count": 431
     }
   ],
   "offers": [
@@ -13917,7 +13940,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "13416",
-      "sourceSeries": "OP17",
       "key": "OP17-046:unverified:raftel:13416",
       "number": "OP17-046",
       "variant": "parallel",
@@ -13928,8 +13950,8 @@
       "label": "版・状態を要確認",
       "id": "raftel:13416",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/372",
-      "observedAt": "2026-12-19T23:55:57.625Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "シキ 【SR】【パラレル】【青】【OP17-048】",
@@ -14335,7 +14357,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "13415",
-      "sourceSeries": "OP17",
       "key": "OP17-046:normal:ja:standard",
       "number": "OP17-046",
       "variant": "normal",
@@ -14346,8 +14367,8 @@
       "label": "通常版",
       "id": "raftel:13415",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/372",
-      "observedAt": "2026-12-19T23:55:57.625Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "シキ 【SR】【青】【OP17-048】",
@@ -16313,8 +16334,8 @@
       "label": "通常版",
       "id": "samurai:36591",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/346",
-      "observedAt": "2026-12-20T05:09:15.135Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "Mr.1&ミス・ダブルフィンガー(SR)(OP18-048)",
@@ -18016,7 +18037,6 @@
       "stockQuantity": null,
       "identityText": "グロリオーサ(SR)(OP17-046)",
       "productId": "35817",
-      "sourceSeries": "OP17",
       "key": "OP17-046:normal:ja:standard",
       "number": "OP17-046",
       "variant": "normal",
@@ -18027,8 +18047,8 @@
       "label": "通常版",
       "id": "samurai:35817",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/686",
-      "observedAt": "2026-12-19T00:36:32.641Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "グロリオーサ(★SR/パラレル)(OP17-046)",
@@ -18039,7 +18059,6 @@
       "stockQuantity": null,
       "identityText": "グロリオーサ(★SR/パラレル)(OP17-046)",
       "productId": "35818",
-      "sourceSeries": "OP17",
       "key": "OP17-046:unverified:samurai:35818",
       "number": "OP17-046",
       "variant": "parallel",
@@ -18050,8 +18069,8 @@
       "label": "版・状態を要確認",
       "id": "samurai:35818",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/686",
-      "observedAt": "2026-12-19T00:36:32.641Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ゲルズ(R)(OP17-081)",
@@ -59063,22 +59082,21 @@
       "model": "14753600",
       "price": 19800,
       "url": "https://www.tcg-raftel.com/product/4118",
-      "stock": "in",
-      "stockQuantity": null,
+      "stock": "out",
+      "stockQuantity": 0,
       "productId": "4118",
-      "sourceSeries": "PRB01",
       "key": "EB01-046:unverified:raftel:4118",
       "number": "EB01-046",
       "variant": "parallel",
-      "edition": "PRB01",
+      "edition": "EB01",
       "condition": "standard",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
       "id": "raftel:4118",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/171",
-      "observedAt": "2026-12-17T17:58:27.704Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ブルック 【SR】【プロモ】【始めようキャンペーン】【黒】【EB01-046】",
@@ -59088,19 +59106,18 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "4117",
-      "sourceSeries": "PRB01",
       "key": "EB01-046:unverified:raftel:4117",
       "number": "EB01-046",
       "variant": "special",
-      "edition": "PRB01",
+      "edition": "EB01",
       "condition": "standard",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
       "id": "raftel:4117",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/171",
-      "observedAt": "2026-12-17T17:58:27.704Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "トニートニー・チョッパー 【SR】【パラレル】【プロモ】【始めようキャンペーン】【赤】【EB01-006】",
@@ -59891,8 +59908,8 @@
       "label": "版・状態を要確認",
       "id": "samurai:36443",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/346?page=3",
-      "observedAt": "2026-12-12T22:18:32.856Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ヤマト(SR)(EB05-046)",
@@ -59913,8 +59930,8 @@
       "label": "通常版",
       "id": "samurai:36444",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/346?page=3",
-      "observedAt": "2026-12-12T22:18:32.856Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ミス・ファーザーズデー(R)(EB05-044)",
@@ -87143,7 +87160,6 @@
       "stockQuantity": null,
       "identityText": "ジンベエ(C)(OP16-046)",
       "productId": "35414",
-      "sourceSeries": "OP16",
       "key": "OP16-046:normal:ja:standard",
       "number": "OP16-046",
       "variant": "normal",
@@ -87154,8 +87170,8 @@
       "label": "通常版",
       "id": "samurai:35414",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/684?page=2",
-      "observedAt": "2026-12-18T05:31:54.341Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ドンキホーテ・ドフラミンゴ(C)(OP16-047)",
@@ -88649,8 +88665,8 @@
       "label": "通常版",
       "id": "samurai:34747",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/346?page=10",
-      "observedAt": "2026-12-15T23:15:35.049Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "サボ(★SR/パラレル)(OP15-046)",
@@ -88671,8 +88687,8 @@
       "label": "版・状態を要確認",
       "id": "samurai:34748",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/346?page=10",
-      "observedAt": "2026-12-15T23:15:35.049Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "サンジ(R)(OP15-047)",
@@ -92746,7 +92762,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "14471",
-      "sourceSeries": "OP18",
       "key": "OP18-046:unverified:raftel:14471",
       "number": "OP18-046",
       "variant": "parallel",
@@ -92757,8 +92772,8 @@
       "label": "版・状態を要確認",
       "id": "raftel:14471",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/402",
-      "observedAt": "2026-12-20T05:07:26.287Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "Mr.1＆ミス・ダブルフィンガー 【SR】【パラレル】【青】【OP18-048】",
@@ -93186,7 +93201,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "14470",
-      "sourceSeries": "OP18",
       "key": "OP18-046:normal:ja:standard",
       "number": "OP18-046",
       "variant": "normal",
@@ -93197,8 +93211,8 @@
       "label": "通常版",
       "id": "raftel:14470",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/402",
-      "observedAt": "2026-12-20T05:07:26.287Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "Mr.1＆ミス・ダブルフィンガー 【SR】【青】【OP18-048】",
@@ -135482,7 +135496,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "4190",
-      "sourceSeries": "EB02",
       "key": "EB02-046:normal:ja:standard",
       "number": "EB02-046",
       "variant": "normal",
@@ -135493,8 +135506,8 @@
       "label": "通常版",
       "id": "raftel:4190",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/223?page=2",
-      "observedAt": "2026-12-16T11:48:30.555Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ブルーノ 【C】【黒】【EB02-047】",
@@ -136162,7 +136175,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "3421",
-      "sourceSeries": "OP09",
       "key": "OP09-046:unverified:raftel:3421",
       "number": "OP09-046",
       "variant": "parallel",
@@ -136173,8 +136185,8 @@
       "label": "版・状態を要確認",
       "id": "raftel:3421",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/187",
-      "observedAt": "2026-12-16T21:08:51.479Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ジュラキュール・ミホーク 【SR】【パラレル】【青】【OP09-048】",
@@ -136557,7 +136569,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "3420",
-      "sourceSeries": "OP09",
       "key": "OP09-046:normal:ja:standard",
       "number": "OP09-046",
       "variant": "normal",
@@ -136568,8 +136579,8 @@
       "label": "通常版",
       "id": "raftel:3420",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/187",
-      "observedAt": "2026-12-16T21:08:51.479Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ジュラキュール・ミホーク 【SR】【青】【OP09-048】",
@@ -161647,7 +161658,6 @@
       "stockQuantity": null,
       "identityText": "ヒルドン(C)(EB02-046)",
       "productId": "28215",
-      "sourceSeries": "EB02",
       "key": "EB02-046:normal:ja:standard",
       "number": "EB02-046",
       "variant": "normal",
@@ -161658,8 +161668,8 @@
       "label": "通常版",
       "id": "samurai:28215",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/624",
-      "observedAt": "2026-12-17T18:00:59.059Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ブルーノ(C)(EB02-047)",
@@ -168288,7 +168298,7 @@
       "id": "torecolo:/shop/g/gOP05-119SEC8-K/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "バギー[スペシャルカード][手配書]【OP09-051】（商品状態・中古良品）",
@@ -168311,7 +168321,7 @@
       "id": "torecolo:/shop/g/gOP09-051R3/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ドンキホーテ・ロシナンテ[スペシャルカード]【OP04-119】（商品状態・中古良品）",
@@ -168334,7 +168344,7 @@
       "id": "torecolo:/shop/g/gOP04-119SEC2/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "シャンクス[パラレル][原作]【OP09-001】（商品状態・中古良品）",
@@ -168357,7 +168367,7 @@
       "id": "torecolo:/shop/g/gOP09-001L1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "バギー[パラレル][原作]【OP09-042】（商品状態・中古良品）",
@@ -168380,7 +168390,7 @@
       "id": "torecolo:/shop/g/gOP09-042L1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "リム【OP09-022】（商品状態・中古良品）",
@@ -168402,7 +168412,7 @@
       "id": "torecolo:/shop/g/gOP09-022L/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "バギー【OP09-042】（商品状態・中古良品）",
@@ -168424,7 +168434,7 @@
       "id": "torecolo:/shop/g/gOP09-042L/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ニコ・ロビン【OP09-062】（商品状態・中古良品）",
@@ -168446,7 +168456,7 @@
       "id": "torecolo:/shop/g/gOP09-062L/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "マーシャル・Ｄ・ティーチ【OP09-081】（商品状態・中古良品）",
@@ -168468,7 +168478,7 @@
       "id": "torecolo:/shop/g/gOP09-081L/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ゴール・Ｄ・ロジャー[スーパーパラレル][原作]【OP09-118】（商品状態・中古良品）",
@@ -168491,7 +168501,7 @@
       "id": "torecolo:/shop/g/gOP09-118SEC1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "モンキー・Ｄ・ルフィ[パラレル][左手開]【OP09-119】（商品状態・中古良品）",
@@ -168514,7 +168524,7 @@
       "id": "torecolo:/shop/g/gOP09-119SEC1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "モンキー・Ｄ・ルフィ[金枠]【OP09-119】（商品状態・中古良品）",
@@ -168536,7 +168546,7 @@
       "id": "torecolo:/shop/g/gOP09-119SEC/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "クロコダイル[パラレル][右手あり]【OP09-046】（商品状態・中古キズあり）",
@@ -168560,7 +168570,7 @@
       "id": "torecolo:/shop/g/gOP09-046SR1-K/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "リム[パラレル][口開いてる]【OP09-037】（商品状態・中古良品）",
@@ -168583,7 +168593,7 @@
       "id": "torecolo:/shop/g/gOP09-037SR1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "フランキー[パラレル][ビーム]【OP09-072】（商品状態・中古良品）",
@@ -168606,7 +168616,7 @@
       "id": "torecolo:/shop/g/gOP09-072SR1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ベン・ベックマン[パラレル][銃右手]【OP09-009】（商品状態・中古良品）",
@@ -168629,7 +168639,7 @@
       "id": "torecolo:/shop/g/gOP09-009SR1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "クロコダイル【OP09-046】（商品状態・中古良品）",
@@ -168651,7 +168661,7 @@
       "id": "torecolo:/shop/g/gOP09-046SR/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ジュラキュール・ミホーク【OP09-048】（商品状態・中古良品）",
@@ -168673,7 +168683,7 @@
       "id": "torecolo:/shop/g/gOP09-048SR/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ベン・ベックマン【OP09-009】（商品状態・中古良品）",
@@ -168695,7 +168705,7 @@
       "id": "torecolo:/shop/g/gOP09-009SR/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "フランキー【OP09-072】（商品状態・中古良品）",
@@ -168717,7 +168727,7 @@
       "id": "torecolo:/shop/g/gOP09-072SR/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "マーシャル・Ｄ・ティーチ【OP09-093】（商品状態・中古良品）",
@@ -168739,7 +168749,7 @@
       "id": "torecolo:/shop/g/gOP09-093SR/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "シャンクス【OP09-004】（商品状態・中古良品）",
@@ -168761,7 +168771,7 @@
       "id": "torecolo:/shop/g/gOP09-004SR/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "トラファルガー・ロー[パラレル][フルアート]【OP09-069】（商品状態・中古良品）",
@@ -168784,7 +168794,7 @@
       "id": "torecolo:/shop/g/gOP09-069R1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ペローナ[パラレル][フルアート]【OP09-034】（商品状態・中古良品）",
@@ -168807,7 +168817,7 @@
       "id": "torecolo:/shop/g/gOP09-034R1/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ゴムゴムの巨人[ホロ]【OP09-078】（商品状態・中古良品）",
@@ -168829,7 +168839,7 @@
       "id": "torecolo:/shop/g/gOP09-078R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "バギー【OP09-051】（商品状態・中古良品）",
@@ -168837,7 +168847,7 @@
       "price": 100,
       "url": "https://www.torecolo.jp/shop/g/gOP09-051R/",
       "stock": "in",
-      "stockQuantity": 11,
+      "stockQuantity": 9,
       "productId": "/shop/g/gOP09-051R/",
       "sourceSeries": "OP09",
       "key": "OP09-051:normal:ja:standard",
@@ -168851,7 +168861,7 @@
       "id": "torecolo:/shop/g/gOP09-051R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ヤソップ【OP09-013】（商品状態・中古良品）",
@@ -168873,7 +168883,7 @@
       "id": "torecolo:/shop/g/gOP09-013R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "Ｍｒ．３（ギャルディーノ）【OP09-056】（商品状態・中古良品）",
@@ -168895,7 +168905,7 @@
       "id": "torecolo:/shop/g/gOP09-056R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "おれの時代だァ！！！！【OP09-096】（商品状態・中古良品）",
@@ -168917,7 +168927,7 @@
       "id": "torecolo:/shop/g/gOP09-096R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "クローバー博士【OP09-102】（商品状態・中古良品）",
@@ -168939,7 +168949,7 @@
       "id": "torecolo:/shop/g/gOP09-102R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ウタ【OP09-002】（商品状態・中古良品）",
@@ -168961,7 +168971,7 @@
       "id": "torecolo:/shop/g/gOP09-002R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "シルバーズ・レイリー【OP09-005】（商品状態・中古良品）",
@@ -168983,7 +168993,7 @@
       "id": "torecolo:/shop/g/gOP09-005R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ラッキー・ルウ【OP09-015】（商品状態・中古良品）",
@@ -169005,7 +169015,7 @@
       "id": "torecolo:/shop/g/gOP09-015R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "来い…！！！おれ達が相手をしてやる！！！【OP09-020】（商品状態・中古良品）",
@@ -169027,7 +169037,7 @@
       "id": "torecolo:/shop/g/gOP09-020R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "サカズキ【OP09-026】（商品状態・中古良品）",
@@ -169049,29 +169059,7 @@
       "id": "torecolo:/shop/g/gOP09-026R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
-    },
-    {
-      "title": "ゴムゴムの「四本樹」ＪＥＴ十字架ショックバズーカ【OP09-039】（商品状態・中古良品）",
-      "model": "OP09-039R",
-      "price": 10,
-      "url": "https://www.torecolo.jp/shop/g/gOP09-039R/",
-      "stock": "out",
-      "stockQuantity": 0,
-      "productId": "/shop/g/gOP09-039R/",
-      "sourceSeries": "OP09",
-      "key": "OP09-039:normal:ja:standard",
-      "number": "OP09-039",
-      "variant": "normal",
-      "edition": "OP09",
-      "condition": "standard",
-      "language": "ja",
-      "verified": true,
-      "label": "通常版",
-      "id": "torecolo:/shop/g/gOP09-039R/",
-      "shopId": "torecolo",
-      "pageUrl": "https://www.torecolo.jp/shop/c/c10732080_p4/",
-      "observedAt": "2026-12-20T12:30:08.830Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "クロスギルド【OP09-057】（商品状態・中古良品）",
@@ -169093,7 +169081,7 @@
       "id": "torecolo:/shop/g/gOP09-057R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ロロノア・ゾロ【OP09-076】（商品状態・中古良品）",
@@ -169115,7 +169103,7 @@
       "id": "torecolo:/shop/g/gOP09-076R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ジーザス・バージェス[ホロ]【OP09-086】（商品状態・中古良品）",
@@ -169137,7 +169125,7 @@
       "id": "torecolo:/shop/g/gOP09-086R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ドクＱ【OP09-090】（商品状態・中古良品）",
@@ -169159,7 +169147,7 @@
       "id": "torecolo:/shop/g/gOP09-090R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ラフィット【OP09-095】（商品状態・中古良品）",
@@ -169181,7 +169169,7 @@
       "id": "torecolo:/shop/g/gOP09-095R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "クザン【OP09-101】（商品状態・中古良品）",
@@ -169203,7 +169191,7 @@
       "id": "torecolo:/shop/g/gOP09-101R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "デレシ！！【OP09-117】（商品状態・中古良品）",
@@ -169225,7 +169213,7 @@
       "id": "torecolo:/shop/g/gOP09-117R/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ビルディング・スネイク【OP09-008】（商品状態・プレイ用）",
@@ -169248,7 +169236,7 @@
       "id": "torecolo:/shop/g/gOP09-008UC/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ホンゴウ【OP09-011】（商品状態・プレイ用）",
@@ -169271,7 +169259,7 @@
       "id": "torecolo:/shop/g/gOP09-011UC/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ライムジュース【OP09-014】（商品状態・プレイ用）",
@@ -169294,7 +169282,7 @@
       "id": "torecolo:/shop/g/gOP09-014UC/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "ワイヤー【OP09-017】（商品状態・プレイ用）",
@@ -169317,7 +169305,7 @@
       "id": "torecolo:/shop/g/gOP09-017UC/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "失せろ【OP09-018】（商品状態・プレイ用）",
@@ -169340,7 +169328,7 @@
       "id": "torecolo:/shop/g/gOP09-018UC/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "クロコダイル【OP09-025】（商品状態・プレイ用）",
@@ -169363,30 +169351,53 @@
       "id": "torecolo:/shop/g/gOP09-025UC/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
-      "observedAt": "2026-12-20T00:01:36.712Z"
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
-      "title": "サボ【OP09-027】（商品状態・プレイ用）",
-      "model": "OP09-027UC",
+      "title": "トラファルガー・ロー【OP09-030】（商品状態・プレイ用）",
+      "model": "OP09-030UC",
       "price": 10,
-      "url": "https://www.torecolo.jp/shop/g/gOP09-027UC/",
-      "stock": "out",
-      "stockQuantity": 0,
+      "url": "https://www.torecolo.jp/shop/g/gOP09-030UC/",
+      "stock": "in",
+      "stockQuantity": 8,
       "conditionHint": "played",
-      "productId": "/shop/g/gOP09-027UC/",
+      "productId": "/shop/g/gOP09-030UC/",
       "sourceSeries": "OP09",
-      "key": "OP09-027:unverified:torecolo:/shop/g/gOP09-027UC/",
-      "number": "OP09-027",
+      "key": "OP09-030:unverified:torecolo:/shop/g/gOP09-030UC/",
+      "number": "OP09-030",
       "variant": "normal",
       "edition": "OP09",
       "condition": "played",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
-      "id": "torecolo:/shop/g/gOP09-027UC/",
+      "id": "torecolo:/shop/g/gOP09-030UC/",
       "shopId": "torecolo",
-      "pageUrl": "https://www.torecolo.jp/shop/c/c10732080_p4/",
-      "observedAt": "2026-12-20T12:30:08.830Z"
+      "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
+      "observedAt": "2026-12-20T19:23:35.589Z"
+    },
+    {
+      "title": "ドンキホーテ・ロシナンテ【OP09-032】（商品状態・プレイ用）",
+      "model": "OP09-032UC",
+      "price": 10,
+      "url": "https://www.torecolo.jp/shop/g/gOP09-032UC/",
+      "stock": "in",
+      "stockQuantity": 33,
+      "conditionHint": "played",
+      "productId": "/shop/g/gOP09-032UC/",
+      "sourceSeries": "OP09",
+      "key": "OP09-032:unverified:torecolo:/shop/g/gOP09-032UC/",
+      "number": "OP09-032",
+      "variant": "normal",
+      "edition": "OP09",
+      "condition": "played",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "torecolo:/shop/g/gOP09-032UC/",
+      "shopId": "torecolo",
+      "pageUrl": "https://www.torecolo.jp/shop/c/c10732080/",
+      "observedAt": "2026-12-20T19:23:35.589Z"
     },
     {
       "title": "雷光槍フリップ煩悩鳳ショット【OP09-040】（商品状態・プレイ用）",
@@ -171832,6 +171843,28 @@
       "observedAt": "2026-12-20T12:30:08.830Z"
     },
     {
+      "title": "ゴムゴムの「四本樹」ＪＥＴ十字架ショックバズーカ【OP09-039】（商品状態・中古良品）",
+      "model": "OP09-039R",
+      "price": 10,
+      "url": "https://www.torecolo.jp/shop/g/gOP09-039R/",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "/shop/g/gOP09-039R/",
+      "sourceSeries": "OP09",
+      "key": "OP09-039:normal:ja:standard",
+      "number": "OP09-039",
+      "variant": "normal",
+      "edition": "OP09",
+      "condition": "standard",
+      "language": "ja",
+      "verified": true,
+      "label": "通常版",
+      "id": "torecolo:/shop/g/gOP09-039R/",
+      "shopId": "torecolo",
+      "pageUrl": "https://www.torecolo.jp/shop/c/c10732080_p4/",
+      "observedAt": "2026-12-20T12:30:08.830Z"
+    },
+    {
       "title": "カラス【OP09-100】（商品状態・プレイ用）",
       "model": "OP09-100UC",
       "price": 100,
@@ -171896,6 +171929,29 @@
       "verified": false,
       "label": "版・状態を要確認",
       "id": "torecolo:/shop/g/gOP09-068UC/",
+      "shopId": "torecolo",
+      "pageUrl": "https://www.torecolo.jp/shop/c/c10732080_p4/",
+      "observedAt": "2026-12-20T12:30:08.830Z"
+    },
+    {
+      "title": "サボ【OP09-027】（商品状態・プレイ用）",
+      "model": "OP09-027UC",
+      "price": 10,
+      "url": "https://www.torecolo.jp/shop/g/gOP09-027UC/",
+      "stock": "out",
+      "stockQuantity": 0,
+      "conditionHint": "played",
+      "productId": "/shop/g/gOP09-027UC/",
+      "sourceSeries": "OP09",
+      "key": "OP09-027:unverified:torecolo:/shop/g/gOP09-027UC/",
+      "number": "OP09-027",
+      "variant": "normal",
+      "edition": "OP09",
+      "condition": "played",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "torecolo:/shop/g/gOP09-027UC/",
       "shopId": "torecolo",
       "pageUrl": "https://www.torecolo.jp/shop/c/c10732080_p4/",
       "observedAt": "2026-12-20T12:30:08.830Z"
@@ -175372,7 +175428,6 @@
       "stockQuantity": null,
       "identityText": "クロコダイル(★SR/パラレル)(OP09-046)",
       "productId": "25335",
-      "sourceSeries": "OP09",
       "key": "OP09-046:unverified:samurai:25335",
       "number": "OP09-046",
       "variant": "parallel",
@@ -175383,8 +175438,8 @@
       "label": "版・状態を要確認",
       "id": "samurai:25335",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/590",
-      "observedAt": "2026-12-18T05:31:12.545Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ジュラキュール・ミホーク(★SR/パラレル)(OP09-048)",
@@ -175763,7 +175818,6 @@
       "stockQuantity": null,
       "identityText": "クロコダイル(SR)(OP09-046)",
       "productId": "24973",
-      "sourceSeries": "OP09",
       "key": "OP09-046:normal:ja:standard",
       "number": "OP09-046",
       "variant": "normal",
@@ -175774,8 +175828,8 @@
       "label": "通常版",
       "id": "samurai:24973",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/590",
-      "observedAt": "2026-12-18T05:31:12.545Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ジュラキュール・ミホーク(SR)(OP09-048)",
@@ -211010,13 +211064,13 @@
       "observedAt": "2026-12-19T00:35:50.767Z"
     },
     {
-      "title": "ヤマト(P)(P-046)",
+      "title": "ヤマト(P)( P-046",
       "model": "240811168",
       "price": 2380,
       "url": "https://www.torezamunet.com/product/15364",
       "stock": "out",
       "stockQuantity": 0,
-      "identityText": "ヤマト(P)(P-046)",
+      "identityText": "ヤマト(P)( P-046",
       "productId": "15364",
       "key": "P-046:normal:ja:standard",
       "number": "P-046",
@@ -211028,8 +211082,8 @@
       "label": "通常版",
       "id": "samurai:15364",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/346?page=83",
-      "observedAt": "2026-12-19T00:35:50.767Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ウタカタララバイ(P)(P-057)",
@@ -263667,7 +263721,6 @@
       "stockQuantity": null,
       "identityText": "ドール(C)(EB04-046)",
       "productId": "34670",
-      "sourceSeries": "EB04",
       "key": "EB04-046:normal:ja:standard",
       "number": "EB04-046",
       "variant": "normal",
@@ -263678,8 +263731,8 @@
       "label": "通常版",
       "id": "samurai:34670",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/679?page=2",
-      "observedAt": "2026-12-19T00:36:21.634Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "指銃 黄レン(C)(EB04-049)",
@@ -263891,25 +263944,24 @@
     {
       "title": "センゴク(SP/R)(OP07-046)",
       "model": "240814121",
-      "price": 3780,
+      "price": 3480,
       "url": "https://www.torezamunet.com/product/33734",
       "stock": "in",
       "stockQuantity": null,
       "identityText": "センゴク(SP/R)(OP07-046)",
       "productId": "33734",
-      "sourceSeries": "OP14",
       "key": "OP07-046:unverified:samurai:33734",
       "number": "OP07-046",
       "variant": "special",
-      "edition": "OP14",
+      "edition": "OP07",
       "condition": "standard",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
       "id": "samurai:33734",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/675",
-      "observedAt": "2026-12-14T05:46:35.059Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "クロコダイル(★SEC/パラレル)(OP14-120)",
@@ -288900,7 +288952,7 @@
       "id": "fukufuku:/products/detail/11378",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "シャーロット・カタクリ[Katsuo Tadano画]【SP】【OP11-067】",
@@ -288922,7 +288974,7 @@
       "id": "fukufuku:/products/detail/11379",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "【状態B】たしぎ(Hashimoto Q画)【SP】【OP14-029】",
@@ -288944,7 +288996,7 @@
       "id": "fukufuku:/products/detail/13795",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "たしぎ(illust:Hashimoto Q)【SP】【OP14-029】",
@@ -288966,7 +289018,7 @@
       "id": "fukufuku:/products/detail/13003",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ミス・オールサンデー[Sunohara画]【SP】【OP14-084】",
@@ -288988,7 +289040,7 @@
       "id": "fukufuku:/products/detail/11380",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ポートガス・Ｄ・エース【L】【OP16-001】",
@@ -289010,7 +289062,7 @@
       "id": "fukufuku:/products/detail/11227",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ポートガス・Ｄ・エース[otton画]【パラレル】【OP16-001】",
@@ -289032,7 +289084,7 @@
       "id": "fukufuku:/products/detail/11228",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "イゾウ【UC】【OP16-002】",
@@ -289054,7 +289106,7 @@
       "id": "fukufuku:/products/detail/11229",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "エドワード・ニューゲート【SR】【OP16-003】",
@@ -289076,7 +289128,7 @@
       "id": "fukufuku:/products/detail/11230",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "エドワード・ニューゲート[Bashikou画]【パラレル】【OP16-003】",
@@ -289098,7 +289150,7 @@
       "id": "fukufuku:/products/detail/11231",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "クリエル【C】【OP16-004】",
@@ -289120,7 +289172,7 @@
       "id": "fukufuku:/products/detail/11232",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "【状態B】サッチ【UC】【OP16-005】",
@@ -289142,7 +289194,7 @@
       "id": "fukufuku:/products/detail/12464",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "サッチ【UC】【OP16-005】",
@@ -289164,7 +289216,7 @@
       "id": "fukufuku:/products/detail/11233",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "シャンクス【C】【OP16-006】",
@@ -289186,7 +289238,7 @@
       "id": "fukufuku:/products/detail/11234",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ジョズ【UC】【OP16-007】",
@@ -289208,7 +289260,7 @@
       "id": "fukufuku:/products/detail/11235",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "スクアード【C】【OP16-008】",
@@ -289230,7 +289282,7 @@
       "id": "fukufuku:/products/detail/11236",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "スピード・ジル【C】【OP16-009】",
@@ -289252,7 +289304,7 @@
       "id": "fukufuku:/products/detail/11237",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ナミュール【UC】【OP16-010】",
@@ -289274,7 +289326,7 @@
       "id": "fukufuku:/products/detail/11238",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ビスタ【R】【OP16-011】",
@@ -289296,7 +289348,7 @@
       "id": "fukufuku:/products/detail/11239",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ビスタ（illustteo）【R】【OP16-011】",
@@ -289318,7 +289370,7 @@
       "id": "fukufuku:/products/detail/13105",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ベン・ベックマン【R】【OP16-012】",
@@ -289340,7 +289392,7 @@
       "id": "fukufuku:/products/detail/11240",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "マクガイ【C】【OP16-013】",
@@ -289362,7 +289414,7 @@
       "id": "fukufuku:/products/detail/11241",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "マルコ【R】【OP16-014】",
@@ -289384,7 +289436,7 @@
       "id": "fukufuku:/products/detail/11242",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "マルコ[Ryuda画]【パラレル】【OP16-014】",
@@ -289406,7 +289458,7 @@
       "id": "fukufuku:/products/detail/11243",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モンキー・Ｄ・ルフィ【SR】【OP16-015】",
@@ -289428,7 +289480,7 @@
       "id": "fukufuku:/products/detail/11244",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モンキー・Ｄ・ルフィ[Bashikou画]【パラレル】【OP16-015】",
@@ -289450,7 +289502,7 @@
       "id": "fukufuku:/products/detail/11245",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ランバ【C】【OP16-016】",
@@ -289472,7 +289524,7 @@
       "id": "fukufuku:/products/detail/11246",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "【状態B】リトルオーズJr.【R】【OP16-017】",
@@ -289494,7 +289546,7 @@
       "id": "fukufuku:/products/detail/13086",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "リトルオーズJr.【R】【OP16-017】",
@@ -289516,7 +289568,7 @@
       "id": "fukufuku:/products/detail/11247",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ロックスター【C】【OP16-018】",
@@ -289538,7 +289590,7 @@
       "id": "fukufuku:/products/detail/11248",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "おれ達の力を見せてやれ!!!【C】【OP16-019】",
@@ -289560,7 +289612,7 @@
       "id": "fukufuku:/products/detail/11249",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "おれと共に来る者は命を捨ててついて来い!!!【UC】【OP16-020】",
@@ -289582,7 +289634,7 @@
       "id": "fukufuku:/products/detail/11250",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モビー・ディック号【R】【OP16-021】",
@@ -289604,7 +289656,7 @@
       "id": "fukufuku:/products/detail/11251",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モビー・ディック号[KISUKE画]【パラレル】【OP16-021】",
@@ -289626,7 +289678,7 @@
       "id": "fukufuku:/products/detail/11252",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モンキー・Ｄ・ルフィ【L】【OP16-022】",
@@ -289648,7 +289700,7 @@
       "id": "fukufuku:/products/detail/11253",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "【状態B】モンキー・Ｄ・ルフィ[otton画]【パラレル】【OP16-022】",
@@ -289670,7 +289722,7 @@
       "id": "fukufuku:/products/detail/12507",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モンキー・Ｄ・ルフィ[otton画]【パラレル】【OP16-022】",
@@ -289692,7 +289744,7 @@
       "id": "fukufuku:/products/detail/11254",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "アーロン【C】【OP16-023】",
@@ -289714,7 +289766,7 @@
       "id": "fukufuku:/products/detail/11255",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "イナズマ【UC】【OP16-024】",
@@ -289736,7 +289788,7 @@
       "id": "fukufuku:/products/detail/11256",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ウサッコフ【UC】【OP16-025】",
@@ -289758,7 +289810,7 @@
       "id": "fukufuku:/products/detail/11257",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "エンポリオ・イワンコフ【SR】【OP16-026】",
@@ -289780,7 +289832,7 @@
       "id": "fukufuku:/products/detail/11258",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "エンポリオ・イワンコフ[Sunohara画]【パラレル】【OP16-026】",
@@ -289802,7 +289854,7 @@
       "id": "fukufuku:/products/detail/11259",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ジンベエ【R】【OP16-027】",
@@ -289824,7 +289876,7 @@
       "id": "fukufuku:/products/detail/11260",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "スモーカー【C】【OP16-028】",
@@ -289846,7 +289898,7 @@
       "id": "fukufuku:/products/detail/11261",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ツノッコフ【UC】【OP16-029】",
@@ -289868,7 +289920,7 @@
       "id": "fukufuku:/products/detail/11262",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "トラファルガー・ロー【R】【OP16-030】",
@@ -289890,7 +289942,7 @@
       "id": "fukufuku:/products/detail/11263",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "バギー【UC】【OP16-031】",
@@ -289912,7 +289964,7 @@
       "id": "fukufuku:/products/detail/11264",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ボア・ハンコック【SR】【OP16-032】",
@@ -289934,7 +289986,7 @@
       "id": "fukufuku:/products/detail/11265",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ボア・ハンコック[lack画]【パラレル】【OP16-032】",
@@ -289956,7 +290008,7 @@
       "id": "fukufuku:/products/detail/11266",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モーリー【C】【OP16-033】",
@@ -289978,7 +290030,7 @@
       "id": "fukufuku:/products/detail/11267",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モンキー・Ｄ・ルフィ【R】【OP16-034】",
@@ -290000,7 +290052,7 @@
       "id": "fukufuku:/products/detail/11268",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "モンキー・Ｄ・ルフィ[Hachi Takashi画]【パラレル】【OP16-034】",
@@ -290022,7 +290074,7 @@
       "id": "fukufuku:/products/detail/11269",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ロロノア・ゾロ【C】【OP16-035】",
@@ -290044,7 +290096,7 @@
       "id": "fukufuku:/products/detail/11270",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "Mr.2・ボン・クレー(ベンサム【C】【OP16-036】",
@@ -290066,7 +290118,7 @@
       "id": "fukufuku:/products/detail/11271",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "Mr.3(ギャルディーノ【C】【OP16-037】",
@@ -290088,7 +290140,7 @@
       "id": "fukufuku:/products/detail/11272",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "行くぞ～～～!!!海軍本部～～～!!!【R】【OP16-038】",
@@ -290110,7 +290162,7 @@
       "id": "fukufuku:/products/detail/11273",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ゴムゴムのツインJET銃【C】【OP16-039】",
@@ -290132,7 +290184,7 @@
       "id": "fukufuku:/products/detail/11274",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ゴムゴムのトンカチ回転銃【UC】【OP16-040】",
@@ -290154,7 +290206,7 @@
       "id": "fukufuku:/products/detail/11275",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "バギー【L】【OP16-041】",
@@ -290176,7 +290228,7 @@
       "id": "fukufuku:/products/detail/11276",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "バギー[Matsumoto Akira画]【パラレル】【OP16-041】",
@@ -290198,7 +290250,7 @@
       "id": "fukufuku:/products/detail/11277",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "インペルダウンの囚人【R】【OP16-042】",
@@ -290220,7 +290272,7 @@
       "id": "fukufuku:/products/detail/11278",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "インペルダウンの囚人[BISAI画]【TR/☆R】【OP16-042】",
@@ -290228,7 +290280,7 @@
       "price": 2780,
       "url": "https://onepiece.fukufukutoreka.com/products/detail/11279",
       "stock": "in",
-      "stockQuantity": 8,
+      "stockQuantity": 10,
       "productId": "/products/detail/11279",
       "sourceSeries": "OP16",
       "key": "OP16-042:unverified:fukufuku:/products/detail/11279",
@@ -290242,7 +290294,7 @@
       "id": "fukufuku:/products/detail/11279",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ウソップ【UC】【OP16-043】",
@@ -290264,7 +290316,7 @@
       "id": "fukufuku:/products/detail/11280",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "エンポリオ・イワンコフ【C】【OP16-044】",
@@ -290286,7 +290338,7 @@
       "id": "fukufuku:/products/detail/11281",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ジンベエ【C】【OP16-046】",
@@ -290308,7 +290360,29 @@
       "id": "fukufuku:/products/detail/11283",
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
-      "observedAt": "2026-12-20T05:11:51.510Z"
+      "observedAt": "2026-12-20T19:23:21.607Z"
+    },
+    {
+      "title": "ドンキホーテ・ドフラミンゴ【C】【OP16-047】",
+      "model": "",
+      "price": 30,
+      "url": "https://onepiece.fukufukutoreka.com/products/detail/11284",
+      "stock": "in",
+      "stockQuantity": 41,
+      "productId": "/products/detail/11284",
+      "sourceSeries": "OP16",
+      "key": "OP16-047:normal:ja:standard",
+      "number": "OP16-047",
+      "variant": "normal",
+      "edition": "OP16",
+      "condition": "standard",
+      "language": "ja",
+      "verified": true,
+      "label": "通常版",
+      "id": "fukufuku:/products/detail/11284",
+      "shopId": "fukufuku",
+      "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?category_id=430",
+      "observedAt": "2026-12-20T19:23:21.607Z"
     },
     {
       "title": "ルフィ＆エース【L】【ST30-001】",
@@ -315778,7 +315852,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "2039",
-      "sourceSeries": "OP07",
       "key": "OP07-046:unverified:raftel:2039",
       "number": "OP07-046",
       "variant": "parallel",
@@ -315789,8 +315862,8 @@
       "label": "版・状態を要確認",
       "id": "raftel:2039",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/115",
-      "observedAt": "2026-12-19T23:56:18.853Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "トラファルガー・ロー 【R】【パラレル】【青】【OP07-047】",
@@ -316481,7 +316554,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "2038",
-      "sourceSeries": "OP07",
       "key": "OP07-046:normal:ja:standard",
       "number": "OP07-046",
       "variant": "normal",
@@ -316492,8 +316564,8 @@
       "label": "通常版",
       "id": "raftel:2038",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/115",
-      "observedAt": "2026-12-19T23:56:18.853Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "トラファルガー・ロー 【R】【青】【OP07-047】",
@@ -317713,7 +317785,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "2430",
-      "sourceSeries": "OP08",
       "key": "OP08-046:normal:ja:standard",
       "number": "OP08-046",
       "variant": "normal",
@@ -317724,8 +317795,8 @@
       "label": "通常版",
       "id": "raftel:2430",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/149",
-      "observedAt": "2026-12-20T12:24:00.873Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ジョズ 【R】【青】【OP08-047】",
@@ -321479,7 +321550,6 @@
       "stockQuantity": null,
       "identityText": "ミス・ダブルフィンガー(ザラ)(C)(EB03-046)",
       "productId": "33526",
-      "sourceSeries": "EB03",
       "key": "EB03-046:normal:ja:standard",
       "number": "EB03-046",
       "variant": "normal",
@@ -321490,8 +321560,8 @@
       "label": "通常版",
       "id": "samurai:33526",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/672",
-      "observedAt": "2026-12-15T01:54:17.974Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ブラックマリア(C)(EB03-044)",
@@ -332170,7 +332240,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "3878",
-      "sourceSeries": "OP10",
       "key": "OP10-046:unverified:raftel:3878",
       "number": "OP10-046",
       "variant": "parallel",
@@ -332181,8 +332250,8 @@
       "label": "版・状態を要確認",
       "id": "raftel:3878",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/202",
-      "observedAt": "2026-12-11T09:20:49.927Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "キャベンディッシュ 【R】【パラレル】【青】【OP10-045】",
@@ -332499,7 +332568,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "3877",
-      "sourceSeries": "OP10",
       "key": "OP10-046:normal:ja:standard",
       "number": "OP10-046",
       "variant": "normal",
@@ -332510,8 +332578,8 @@
       "label": "通常版",
       "id": "raftel:3877",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/202",
-      "observedAt": "2026-12-11T09:20:49.927Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "たしぎ 【SR】【緑】【OP10-032】",
@@ -356836,7 +356904,6 @@
       "stockQuantity": null,
       "identityText": "キュロス(★SR/パラレル)(OP10-046)",
       "productId": "27126",
-      "sourceSeries": "OP10",
       "key": "OP10-046:unverified:samurai:27126",
       "number": "OP10-046",
       "variant": "parallel",
@@ -356847,8 +356914,8 @@
       "label": "版・状態を要確認",
       "id": "samurai:27126",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/612",
-      "observedAt": "2026-12-16T11:49:49.360Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "レベッカ(★SR/パラレル)(OP10-058)",
@@ -372524,19 +372591,18 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "11279",
-      "sourceSeries": "OP14",
       "key": "OP07-046:unverified:raftel:11279",
       "number": "OP07-046",
       "variant": "parallel",
-      "edition": "OP14",
+      "edition": "OP07",
       "condition": "standard",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
       "id": "raftel:11279",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/311",
-      "observedAt": "2026-12-14T05:44:11.507Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "シュガー 【R】【SP】【パラレル】【紫】【OP10-065】",
@@ -374017,10 +374083,9 @@
       "model": "70914667",
       "price": 1080,
       "url": "https://www.tcg-raftel.com/product/12073",
-      "stock": "in",
-      "stockQuantity": null,
+      "stock": "out",
+      "stockQuantity": 0,
       "productId": "12073",
-      "sourceSeries": "OP15",
       "key": "OP15-046:unverified:raftel:12073",
       "number": "OP15-046",
       "variant": "parallel",
@@ -374031,8 +374096,8 @@
       "label": "版・状態を要確認",
       "id": "raftel:12073",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/338",
-      "observedAt": "2026-12-14T05:44:42.812Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "サンジ 【R】【パラレル】【青】【OP15-047】",
@@ -374460,7 +374525,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "12072",
-      "sourceSeries": "OP15",
       "key": "OP15-046:normal:ja:standard",
       "number": "OP15-046",
       "variant": "normal",
@@ -374471,8 +374535,8 @@
       "label": "通常版",
       "id": "raftel:12072",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/338",
-      "observedAt": "2026-12-14T05:44:42.812Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "レベッカ 【SR】【青】【OP15-053】",
@@ -377099,7 +377163,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "86",
-      "sourceSeries": "OP01",
       "key": "OP01-046:normal:ja:standard",
       "number": "OP01-046",
       "variant": "normal",
@@ -377110,8 +377173,8 @@
       "label": "通常版",
       "id": "raftel:86",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/1",
-      "observedAt": "2026-12-15T01:52:37.167Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ベポ 【R】【緑】【OP01-049】",
@@ -383137,7 +383200,6 @@
       "stockQuantity": null,
       "identityText": "センゴク(R)(OP07-046)",
       "productId": "19874",
-      "sourceSeries": "OP07",
       "key": "OP07-046:normal:ja:standard",
       "number": "OP07-046",
       "variant": "normal",
@@ -383148,8 +383210,8 @@
       "label": "通常版",
       "id": "samurai:19874",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/515",
-      "observedAt": "2026-12-16T21:10:22.026Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "センゴク(R/パラレル)(OP07-046)",
@@ -383160,7 +383222,6 @@
       "stockQuantity": null,
       "identityText": "センゴク(R/パラレル)(OP07-046)",
       "productId": "19875",
-      "sourceSeries": "OP07",
       "key": "OP07-046:unverified:samurai:19875",
       "number": "OP07-046",
       "variant": "parallel",
@@ -383171,8 +383232,8 @@
       "label": "版・状態を要確認",
       "id": "samurai:19875",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/515",
-      "observedAt": "2026-12-16T21:10:22.026Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "トラファルガー・ロー(R)(OP07-047)",
@@ -393204,14 +393265,13 @@
       "observedAt": "2026-12-05T07:50:24.165Z"
     },
     {
-      "title": "〔状態B〕ジンベエ(パラレル/illust:Studio Vigor Co.Ltd)【R/P】{PRB02-007}",
+      "title": "〔状態B〕ジンベエ(パラレル/illust:Studio Vigor Co.Ltd)【R/P】{ PRB02-007",
       "model": "ジンベエ",
       "price": 380,
       "url": "https://www.cardrush-op.jp/product/10938",
       "stock": "in",
-      "stockQuantity": 4,
+      "stockQuantity": 1,
       "productId": "10938",
-      "sourceSeries": "PRB02",
       "key": "PRB02-007:unverified:cardrush:10938",
       "number": "PRB02-007",
       "variant": "parallel",
@@ -393222,8 +393282,8 @@
       "label": "版・状態を要確認",
       "id": "cardrush:10938",
       "shopId": "cardrush",
-      "pageUrl": "https://www.cardrush-op.jp/product-group/102",
-      "observedAt": "2026-12-05T07:50:24.165Z"
+      "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=PRB02-007",
+      "observedAt": "2026-12-20T19:21:48.990Z"
     },
     {
       "title": "〔状態A-〕ノロノロビームソード【C】{OP07-076}",
@@ -396426,7 +396486,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "1039",
-      "sourceSeries": "EB01",
       "key": "EB01-046:unverified:raftel:1039",
       "number": "EB01-046",
       "variant": "parallel",
@@ -396437,8 +396496,8 @@
       "label": "版・状態を要確認",
       "id": "raftel:1039",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/16",
-      "observedAt": "2026-12-15T01:52:26.787Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ラブーン 【SR】【パラレル】【黒】【EB01-048】",
@@ -396690,7 +396749,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "1040",
-      "sourceSeries": "EB01",
       "key": "EB01-046:normal:ja:standard",
       "number": "EB01-046",
       "variant": "normal",
@@ -396701,8 +396759,8 @@
       "label": "通常版",
       "id": "raftel:1040",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/16",
-      "observedAt": "2026-12-15T01:52:26.787Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ラブーン 【SR】【黒】【EB01-048】",
@@ -403811,7 +403869,6 @@
       "stockQuantity": null,
       "identityText": "ブルック(★SR/パラレル)(EB01-046)",
       "productId": "19236",
-      "sourceSeries": "EB01",
       "key": "EB01-046:unverified:samurai:19236",
       "number": "EB01-046",
       "variant": "parallel",
@@ -403822,8 +403879,8 @@
       "label": "版・状態を要確認",
       "id": "samurai:19236",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/507",
-      "observedAt": "2026-12-17T01:51:43.139Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ラブーン(★SR/パラレル)(EB01-048)",
@@ -415932,7 +415989,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "14207",
-      "sourceSeries": "EB05",
       "key": "EB05-046:unverified:raftel:14207",
       "number": "EB05-046",
       "variant": "parallel",
@@ -415943,8 +415999,8 @@
       "label": "版・状態を要確認",
       "id": "raftel:14207",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/390",
-      "observedAt": "2026-12-15T23:13:34.128Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "グロリオーサ 【SR】【パラレル】【黄】【EB05-052】",
@@ -416218,7 +416274,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "14206",
-      "sourceSeries": "EB05",
       "key": "EB05-046:normal:ja:standard",
       "number": "EB05-046",
       "variant": "normal",
@@ -416229,8 +416284,8 @@
       "label": "通常版",
       "id": "raftel:14206",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/390",
-      "observedAt": "2026-12-15T23:13:34.128Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "グロリオーサ 【SR】【黄】【EB05-052】",
@@ -422834,7 +422889,7 @@
       "id": "onehappy:000000000214",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "【パラレル】バギー「R」(青)[OP02-058]",
@@ -423147,9 +423202,9 @@
     {
       "title": "【パラレル】モンキー・D・ルフィ「R」(緑)[OP02-041]",
       "model": "",
-      "price": 1000,
+      "price": 1380,
       "stock": "in",
-      "stockQuantity": 3,
+      "stockQuantity": 1,
       "url": "https://www.onehappy.co.jp/view/item/000000000209?category_page_id=ct28",
       "productId": "000000000209",
       "sourceSeries": "ST11",
@@ -423164,7 +423219,7 @@
       "id": "onehappy:000000000209",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "【パラレル】クザン「SR」(黒)[OP02-096]",
@@ -438629,7 +438684,7 @@
       "id": "tierone:000000005107",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【SR】光月モモの助《ST28-004》",
@@ -438651,7 +438706,7 @@
       "id": "tierone:000000005108",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【SR】ヤマト《ST28-005》",
@@ -438673,7 +438728,7 @@
       "id": "tierone:000000005109",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【C】アシュラ童子《ST28-001》",
@@ -438695,7 +438750,7 @@
       "id": "tierone:000000005110",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【C】イゾウ《ST28-002》",
@@ -438717,7 +438772,7 @@
       "id": "tierone:000000005111",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【C】錦えもん《ST28-003》",
@@ -438739,7 +438794,7 @@
       "id": "tierone:000000005112",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【UC】ポートガス・D・エース《OP09-035》",
@@ -438761,7 +438816,7 @@
       "id": "tierone:000000005113",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【UC】イヌアラシ《OP06-100》",
@@ -438783,7 +438838,7 @@
       "id": "tierone:000000005114",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【C】河松《OP06-103》",
@@ -438805,7 +438860,7 @@
       "id": "tierone:000000005115",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【R】菊之丞（ノーマル仕様）《OP06-104》",
@@ -438827,7 +438882,7 @@
       "id": "tierone:000000005116",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【UC】傳ジロー《OP06-109》",
@@ -438849,7 +438904,7 @@
       "id": "tierone:000000005117",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【UC】ネコマムシ《OP06-110》",
@@ -438871,7 +438926,7 @@
       "id": "tierone:000000005118",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【C】雷ぞう《OP06-112》",
@@ -438893,7 +438948,7 @@
       "id": "tierone:000000005119",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【C】ヤマト《ST13-016》",
@@ -438915,7 +438970,7 @@
       "id": "tierone:000000005120",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【R】焔裂き（ノーマル仕様）《OP07-116》",
@@ -438937,7 +438992,7 @@
       "id": "tierone:000000005121",
       "shopId": "tierone",
       "pageUrl": "https://tier-one-onepiece.jp/view/category/st28",
-      "observedAt": "2026-12-06T00:14:01.273Z"
+      "observedAt": "2026-12-20T19:23:08.442Z"
     },
     {
       "title": "【L】マーシャル・Ｄ・ティーチ《OP09-081》",
@@ -442068,7 +442123,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "742",
-      "sourceSeries": "OP05",
       "key": "OP05-046:normal:ja:standard",
       "number": "OP05-046",
       "variant": "normal",
@@ -442079,8 +442133,8 @@
       "label": "通常版",
       "id": "raftel:742",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/14?page=2",
-      "observedAt": "2026-12-16T21:08:19.652Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "バジル・ホーキンス 【C】【青】【OP05-047】",
@@ -451303,7 +451357,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "893",
-      "sourceSeries": "OP06",
       "key": "OP06-046:normal:ja:standard",
       "number": "OP06-046",
       "variant": "normal",
@@ -451314,8 +451367,8 @@
       "label": "通常版",
       "id": "raftel:893",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/15?page=2",
-      "observedAt": "2026-12-17T01:50:02.569Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ボルサリーノ 【UC】【青】【OP06-054】",
@@ -453481,26 +453534,48 @@
       "observedAt": "2026-12-20T12:26:59.625Z"
     },
     {
+      "title": "ウタ「L」(緑)[ST11-001]",
+      "model": "",
+      "price": 380,
+      "stock": "in",
+      "stockQuantity": 2,
+      "url": "https://www.onehappy.co.jp/view/item/000000001203?category_page_id=ct28",
+      "productId": "000000001203",
+      "sourceSeries": "ST11",
+      "key": "ST11-001:normal:ja:standard",
+      "number": "ST11-001",
+      "variant": "normal",
+      "edition": "ST11",
+      "condition": "standard",
+      "language": "ja",
+      "verified": true,
+      "label": "通常版",
+      "id": "onehappy:000000001203",
+      "shopId": "onehappy",
+      "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
+      "observedAt": "2026-12-20T19:22:55.228Z"
+    },
+    {
       "title": "〈ST-16収録〉私は最強「C」(緑)[ST11-005]",
       "model": "",
       "price": 30,
       "stock": "in",
       "stockQuantity": 25,
-      "url": "https://www.onehappy.co.jp/view/item/000000002240?category_page_id=ct184",
+      "url": "https://www.onehappy.co.jp/view/item/000000002240?category_page_id=ct28",
       "productId": "000000002240",
-      "sourceSeries": "ST16",
+      "sourceSeries": "ST11",
       "key": "ST11-005:unverified:onehappy:000000002240",
       "number": "ST11-005",
       "variant": "normal",
-      "edition": "ST16",
+      "edition": "ST11",
       "condition": "standard",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
       "id": "onehappy:000000002240",
       "shopId": "onehappy",
-      "pageUrl": "https://www.onehappy.co.jp/view/category/ct184",
-      "observedAt": "2026-12-07T08:38:28.932Z"
+      "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "〈ST-16収録〉新時代「SR」(緑)[ST11-004]",
@@ -453508,21 +453583,21 @@
       "price": 120,
       "stock": "in",
       "stockQuantity": 8,
-      "url": "https://www.onehappy.co.jp/view/item/000000002239?category_page_id=ct184",
+      "url": "https://www.onehappy.co.jp/view/item/000000002239?category_page_id=ct28",
       "productId": "000000002239",
-      "sourceSeries": "ST16",
+      "sourceSeries": "ST11",
       "key": "ST11-004:unverified:onehappy:000000002239",
       "number": "ST11-004",
       "variant": "normal",
-      "edition": "ST16",
+      "edition": "ST11",
       "condition": "standard",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
       "id": "onehappy:000000002239",
       "shopId": "onehappy",
-      "pageUrl": "https://www.onehappy.co.jp/view/category/ct184",
-      "observedAt": "2026-12-07T08:38:28.932Z"
+      "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "〈ST-16収録〉逆光「C」(緑)[ST11-003]",
@@ -453530,21 +453605,21 @@
       "price": 30,
       "stock": "in",
       "stockQuantity": 38,
-      "url": "https://www.onehappy.co.jp/view/item/000000002238?category_page_id=ct184",
+      "url": "https://www.onehappy.co.jp/view/item/000000002238?category_page_id=ct28",
       "productId": "000000002238",
-      "sourceSeries": "ST16",
+      "sourceSeries": "ST11",
       "key": "ST11-003:unverified:onehappy:000000002238",
       "number": "ST11-003",
       "variant": "normal",
-      "edition": "ST16",
+      "edition": "ST11",
       "condition": "standard",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
       "id": "onehappy:000000002238",
       "shopId": "onehappy",
-      "pageUrl": "https://www.onehappy.co.jp/view/category/ct184",
-      "observedAt": "2026-12-07T08:38:28.932Z"
+      "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "逆光「C」(緑)[ST11-003]",
@@ -453566,29 +453641,7 @@
       "id": "onehappy:000000001205",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
-    },
-    {
-      "title": "ウタ「L」(緑)[ST11-001]",
-      "model": "",
-      "price": 480,
-      "stock": "in",
-      "stockQuantity": 1,
-      "url": "https://www.onehappy.co.jp/view/item/000000001203?category_page_id=ct28",
-      "productId": "000000001203",
-      "sourceSeries": "ST11",
-      "key": "ST11-001:normal:ja:standard",
-      "number": "ST11-001",
-      "variant": "normal",
-      "edition": "ST11",
-      "condition": "standard",
-      "language": "ja",
-      "verified": true,
-      "label": "通常版",
-      "id": "onehappy:000000001203",
-      "shopId": "onehappy",
-      "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "新時代「SR」(緑)[ST11-004]",
@@ -453610,7 +453663,7 @@
       "id": "onehappy:000000001206",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "モンキー・D・ルフィ「R」(緑)[OP02-041]",
@@ -453632,7 +453685,7 @@
       "id": "onehappy:000000000210",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "〈ST-11収録〉モンキー・Ｄ・ルフィ「Ｒ」(緑)[OP02-041]",
@@ -453654,7 +453707,7 @@
       "id": "onehappy:000000001525",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "〈ST-11収録〉ブルック「R」(緑)[OP02-040]",
@@ -453676,7 +453729,7 @@
       "id": "onehappy:000000001524",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "ブルック「R」(緑)[OP02-040]",
@@ -453698,7 +453751,7 @@
       "id": "onehappy:000000000208",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "ニコ・ロビン「UC」(緑)[OP02-037]",
@@ -453720,7 +453773,7 @@
       "id": "onehappy:000000000205",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "トラファルガー・ロー「C」(緑)[OP02-035]",
@@ -453742,7 +453795,7 @@
       "id": "onehappy:000000000202",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "ウタ「SR」(緑)[ST11-002]",
@@ -453764,7 +453817,7 @@
       "id": "onehappy:000000001204",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "トニートニー・チョッパー「UC」(緑)[OP02-034]",
@@ -453786,7 +453839,7 @@
       "id": "onehappy:000000000201",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "ロロノア・ゾロ「C」(緑)[OP02-043]",
@@ -453808,7 +453861,7 @@
       "id": "onehappy:000000000212",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "私は最強「C」(緑)[ST11-005]",
@@ -453830,7 +453883,7 @@
       "id": "onehappy:000000001207",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "トラファルガー・ロー「C」(緑)[OP02-035]《プロモーションパックVol.3》",
@@ -453852,7 +453905,7 @@
       "id": "onehappy:000000001375",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "フランキー「C」(緑)[OP02-039]",
@@ -453874,7 +453927,7 @@
       "id": "onehappy:000000000207",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "ジンベエ「C」(緑)[OP02-033]",
@@ -453896,7 +453949,7 @@
       "id": "onehappy:000000000200",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "ウソップ「C」(緑)[OP02-028]",
@@ -453918,12 +453971,12 @@
       "id": "onehappy:000000000193",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "逆光「C」(緑)[ST11-003]《『ONE PIECE FILM RED』入場者プレゼント アンコールパック》",
       "model": "",
-      "price": 120,
+      "price": 280,
       "stock": "out",
       "stockQuantity": 0,
       "url": "https://www.onehappy.co.jp/view/item/000000001580?category_page_id=ct28",
@@ -453940,34 +453993,34 @@
       "id": "onehappy:000000001580",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "〈ST-16収録〉ウタ「L」(緑)[ST11-001]",
       "model": "",
-      "price": 120,
+      "price": 220,
       "stock": "out",
       "stockQuantity": 0,
-      "url": "https://www.onehappy.co.jp/view/item/000000002237?category_page_id=ct184",
+      "url": "https://www.onehappy.co.jp/view/item/000000002237?category_page_id=ct28",
       "productId": "000000002237",
-      "sourceSeries": "ST16",
+      "sourceSeries": "ST11",
       "key": "ST11-001:unverified:onehappy:000000002237",
       "number": "ST11-001",
       "variant": "normal",
-      "edition": "ST16",
+      "edition": "ST11",
       "condition": "standard",
       "language": "ja",
       "verified": false,
       "label": "版・状態を要確認",
       "id": "onehappy:000000002237",
       "shopId": "onehappy",
-      "pageUrl": "https://www.onehappy.co.jp/view/category/ct184",
-      "observedAt": "2026-12-07T08:38:28.932Z"
+      "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "新時代「SR」(緑)[ST11-004]《『ONE PIECE FILM RED』入場者プレゼント アンコールパック》",
       "model": "",
-      "price": 120,
+      "price": 380,
       "stock": "out",
       "stockQuantity": 0,
       "url": "https://www.onehappy.co.jp/view/item/000000001581?category_page_id=ct28",
@@ -453984,7 +454037,7 @@
       "id": "onehappy:000000001581",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "トニートニー・チョッパー「UC」(緑)[OP02-034]《プロモーションパックVol.5》",
@@ -454006,7 +454059,7 @@
       "id": "onehappy:000000001753",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "私は最強「C」(緑)[ST11-005]《『ONE PIECE FILM RED』入場者プレゼント アンコールパック》",
@@ -454028,7 +454081,7 @@
       "id": "onehappy:000000001582",
       "shopId": "onehappy",
       "pageUrl": "https://www.onehappy.co.jp/view/category/ct28",
-      "observedAt": "2026-12-06T17:59:56.411Z"
+      "observedAt": "2026-12-20T19:22:55.228Z"
     },
     {
       "title": "ウタ「SR」(赤)[ST23-001]《プロモーションパックEX Vol.4》",
@@ -495845,7 +495898,6 @@
       "stockQuantity": null,
       "identityText": "コアラ(UC)(OP14-046)",
       "productId": "33866",
-      "sourceSeries": "OP14",
       "key": "OP14-046:normal:ja:standard",
       "number": "OP14-046",
       "variant": "normal",
@@ -495856,8 +495908,8 @@
       "label": "通常版",
       "id": "samurai:33866",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/675?page=2",
-      "observedAt": "2026-12-19T09:19:48.758Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "シリュウ(C)(OP14-048)",
@@ -509719,7 +509771,6 @@
       "stockQuantity": null,
       "identityText": "ビスタ(R)(OP13-046)",
       "productId": "33157",
-      "sourceSeries": "OP13",
       "key": "OP13-046:normal:ja:standard",
       "number": "OP13-046",
       "variant": "normal",
@@ -509730,8 +509781,8 @@
       "label": "通常版",
       "id": "samurai:33157",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/669?page=2",
-      "observedAt": "2026-12-19T23:57:47.311Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ブレンハイム(UC)(OP13-049)",
@@ -520092,7 +520143,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "4322",
-      "sourceSeries": "OP11",
       "key": "OP11-046:normal:ja:standard",
       "number": "OP11-046",
       "variant": "normal",
@@ -520103,8 +520153,8 @@
       "label": "通常版",
       "id": "raftel:4322",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/236?page=3",
-      "observedAt": "2026-12-18T19:49:22.397Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ゴッティ 【C】【青】【OP11-050】",
@@ -522044,7 +522094,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "5832",
-      "sourceSeries": "OP12",
       "key": "OP12-046:normal:ja:standard",
       "number": "OP12-046",
       "variant": "normal",
@@ -522055,8 +522104,8 @@
       "label": "通常版",
       "id": "raftel:5832",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/250?page=2",
-      "observedAt": "2026-12-19T00:34:34.820Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ドンキホーテ・ロシナンテ 【C】【青】【OP12-048】",
@@ -527231,7 +527280,6 @@
       "stockQuantity": null,
       "identityText": "クイーン(UC)(OP04-046)",
       "productId": "12044",
-      "sourceSeries": "OP04",
       "key": "OP04-046:normal:ja:standard",
       "number": "OP04-046",
       "variant": "normal",
@@ -527242,8 +527290,8 @@
       "label": "通常版",
       "id": "samurai:12044",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/350",
-      "observedAt": "2026-12-08T23:39:50.743Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "クロ(C)(OP04-023)",
@@ -536688,7 +536736,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "10187",
-      "sourceSeries": "OP13",
       "key": "OP13-046:normal:ja:standard",
       "number": "OP13-046",
       "variant": "normal",
@@ -536699,8 +536746,8 @@
       "label": "通常版",
       "id": "raftel:10187",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/283?page=2",
-      "observedAt": "2026-12-19T09:18:40.428Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ボア・ハンコック 【R】【青】【OP13-051】",
@@ -543237,7 +543284,6 @@
       "stockQuantity": null,
       "identityText": "ヴィンスモーク・ヨンジ(C)(OP11-046)",
       "productId": "28858",
-      "sourceSeries": "OP11",
       "key": "OP11-046:normal:ja:standard",
       "number": "OP11-046",
       "variant": "normal",
@@ -543248,8 +543294,8 @@
       "label": "通常版",
       "id": "samurai:28858",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/634?page=2",
-      "observedAt": "2026-12-20T12:25:51.612Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "ヴィンスモーク・レイジュ(R)(OP11-047)",
@@ -553917,7 +553963,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "11183",
-      "sourceSeries": "OP14",
       "key": "OP14-046:normal:ja:standard",
       "number": "OP14-046",
       "variant": "normal",
@@ -553928,8 +553973,8 @@
       "label": "通常版",
       "id": "raftel:11183",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/311?page=2",
-      "observedAt": "2026-12-20T05:07:15.974Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "チュウ 【UC】【青】【OP14-050】",
@@ -559211,7 +559256,6 @@
       "stockQuantity": null,
       "identityText": "キュロス(SR)(OP10-046)",
       "productId": "27036",
-      "sourceSeries": "OP10",
       "key": "OP10-046:normal:ja:standard",
       "number": "OP10-046",
       "variant": "normal",
@@ -559222,8 +559266,8 @@
       "label": "通常版",
       "id": "samurai:27036",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/612?page=2",
-      "observedAt": "2026-12-10T03:10:28.645Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "コアラ(UC)(OP10-047)",
@@ -576948,7 +576992,6 @@
       "stockQuantity": null,
       "identityText": "シャクヤク(R)(OP08-046)",
       "productId": "22581",
-      "sourceSeries": "OP08",
       "key": "OP08-046:normal:ja:standard",
       "number": "OP08-046",
       "variant": "normal",
@@ -576959,8 +577002,8 @@
       "label": "通常版",
       "id": "samurai:22581",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/545?page=2",
-      "observedAt": "2026-12-10T18:21:29.212Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "スイトピー(C)(OP08-048)",
@@ -600783,7 +600826,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "12726",
-      "sourceSeries": "OP16",
       "key": "OP16-046:normal:ja:standard",
       "number": "OP16-046",
       "variant": "normal",
@@ -600794,8 +600836,8 @@
       "label": "通常版",
       "id": "raftel:12726",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/352?page=3",
-      "observedAt": "2026-12-12T05:56:59.896Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ドンキホーテ・ドフラミンゴ 【C】【青】【OP16-047】",
@@ -613580,7 +613622,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "10881",
-      "sourceSeries": "EB03",
       "key": "EB03-046:normal:ja:standard",
       "number": "EB03-046",
       "variant": "normal",
@@ -613591,8 +613632,8 @@
       "label": "通常版",
       "id": "raftel:10881",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/299?page=2",
-      "observedAt": "2026-12-12T22:16:55.545Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ミス・バレンタイン(ミキータ) 【C】【黒】【EB03-047】",
@@ -614042,7 +614083,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "11770",
-      "sourceSeries": "EB04",
       "key": "EB04-046:normal:ja:standard",
       "number": "EB04-046",
       "variant": "normal",
@@ -614053,8 +614093,8 @@
       "label": "通常版",
       "id": "raftel:11770",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/327?page=2",
-      "observedAt": "2026-12-12T22:17:25.857Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "指銃 黄? 【C】【黒】【EB04-049】",
@@ -616288,7 +616328,6 @@
       "stockQuantity": null,
       "identityText": "サカズキ(UC)(OP06-046)",
       "productId": "16778",
-      "sourceSeries": "OP06",
       "key": "OP06-046:normal:ja:standard",
       "number": "OP06-046",
       "variant": "normal",
@@ -616299,8 +616338,8 @@
       "label": "通常版",
       "id": "samurai:16778",
       "shopId": "samurai",
-      "pageUrl": "https://www.torezamunet.com/product-list/434?page=2",
-      "observedAt": "2026-12-12T22:18:43.459Z"
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     },
     {
       "title": "シャーロット・プリン(R)(OP06-047)",
@@ -623397,14 +623436,13 @@
       "observedAt": "2026-12-13T13:30:44.745Z"
     },
     {
-      "title": "〔状態A-〕ジンベエ(パラレル/illust:Studio Vigor Co.Ltd)【R/P】{PRB02-007}",
+      "title": "〔状態A-〕ジンベエ(パラレル/illust:Studio Vigor Co.Ltd)【R/P】{ PRB02-007",
       "model": "ジンベエ",
       "price": 450,
       "url": "https://www.cardrush-op.jp/product/9112",
       "stock": "in",
-      "stockQuantity": 1,
+      "stockQuantity": 2,
       "productId": "9112",
-      "sourceSeries": "PRB02",
       "key": "PRB02-007:unverified:cardrush:9112",
       "number": "PRB02-007",
       "variant": "parallel",
@@ -623415,8 +623453,8 @@
       "label": "版・状態を要確認",
       "id": "cardrush:9112",
       "shopId": "cardrush",
-      "pageUrl": "https://www.cardrush-op.jp/product-group/102?page=2",
-      "observedAt": "2026-12-13T13:30:44.745Z"
+      "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=PRB02-007",
+      "observedAt": "2026-12-20T19:21:48.990Z"
     },
     {
       "title": "〔状態A-〕ロロノア・ゾロ【R】{ PRB02-006",
@@ -636742,14 +636780,13 @@
       "observedAt": "2026-12-20T12:21:56.795Z"
     },
     {
-      "title": "ジンベエ(パラレル/illust:Studio Vigor Co.Ltd)【R/P】{PRB02-007}",
+      "title": "ジンベエ(パラレル/illust:Studio Vigor Co.Ltd)【R/P】{ PRB02-007",
       "model": "ジンベエ",
       "price": 480,
       "url": "https://www.cardrush-op.jp/product/8972",
       "stock": "in",
-      "stockQuantity": 3,
+      "stockQuantity": 4,
       "productId": "8972",
-      "sourceSeries": "PRB02",
       "key": "PRB02-007:unverified:cardrush:8972",
       "number": "PRB02-007",
       "variant": "parallel",
@@ -636760,8 +636797,8 @@
       "label": "版・状態を要確認",
       "id": "cardrush:8972",
       "shopId": "cardrush",
-      "pageUrl": "https://www.cardrush-op.jp/product-group/102?page=5",
-      "observedAt": "2026-12-14T05:42:50.334Z"
+      "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=PRB02-007",
+      "observedAt": "2026-12-20T19:21:48.990Z"
     },
     {
       "title": "Mr.3 ギャルディーノ(パラレル/illust:Katsuo Tadano)【R/P】{PRB02-009}",
@@ -647153,14 +647190,13 @@
       "observedAt": "2026-12-20T12:21:56.795Z"
     },
     {
-      "title": "ジンベエ【R】{PRB02-007}",
+      "title": "ジンベエ【R】{ PRB02-007",
       "model": "ジンベエ",
       "price": 120,
       "url": "https://www.cardrush-op.jp/product/8737",
       "stock": "in",
       "stockQuantity": 187,
       "productId": "8737",
-      "sourceSeries": "PRB02",
       "key": "PRB02-007:normal:ja:standard",
       "number": "PRB02-007",
       "variant": "normal",
@@ -647171,8 +647207,8 @@
       "label": "通常版",
       "id": "cardrush:8737",
       "shopId": "cardrush",
-      "pageUrl": "https://www.cardrush-op.jp/product-group/102?page=6",
-      "observedAt": "2026-12-15T01:50:33.117Z"
+      "pageUrl": "https://www.cardrush-op.jp/product-list?keyword=PRB02-007",
+      "observedAt": "2026-12-20T19:21:48.990Z"
     },
     {
       "title": "Mr.3 ギャルディーノ【R】{PRB02-009}",
@@ -691347,7 +691383,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "265",
-      "sourceSeries": "OP02",
       "key": "OP02-046:normal:ja:standard",
       "number": "OP02-046",
       "variant": "normal",
@@ -691358,8 +691393,8 @@
       "label": "通常版",
       "id": "raftel:265",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/11?page=2",
-      "observedAt": "2026-12-17T01:50:13.257Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ドンキホーテ・ドフラミンゴ 【UC】【青】【OP02-056】",
@@ -716094,7 +716129,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "433",
-      "sourceSeries": "OP03",
       "key": "OP03-046:normal:ja:standard",
       "number": "OP03-046",
       "variant": "normal",
@@ -716105,8 +716139,8 @@
       "label": "通常版",
       "id": "raftel:433",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/12?page=2",
-      "observedAt": "2026-12-18T05:29:27.642Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "メリー 【C】【青】【OP03-052】",
@@ -740085,7 +740119,6 @@
       "stock": "in",
       "stockQuantity": null,
       "productId": "594",
-      "sourceSeries": "OP04",
       "key": "OP04-046:normal:ja:standard",
       "number": "OP04-046",
       "variant": "normal",
@@ -740096,8 +740129,8 @@
       "label": "通常版",
       "id": "raftel:594",
       "shopId": "raftel",
-      "pageUrl": "https://www.tcg-raftel.com/product-list/13?page=2",
-      "observedAt": "2026-12-19T09:17:57.692Z"
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
     },
     {
       "title": "ササキ 【UC】【青】【OP04-048】",
@@ -767690,10 +767723,520 @@
       "shopId": "fukufuku",
       "pageUrl": "https://onepiece.fukufukutoreka.com/products/list?name=PRB02-008",
       "observedAt": "2026-12-20T12:29:12.222Z"
+    },
+    {
+      "title": "ヤマト 【プロモ】【ONE PIECE magazine】【紫】【 P-046",
+      "model": "14763877",
+      "price": 1980,
+      "url": "https://www.tcg-raftel.com/product/1126",
+      "stock": "in",
+      "stockQuantity": null,
+      "productId": "1126",
+      "key": "P-046:unverified:raftel:1126",
+      "number": "P-046",
+      "variant": "special",
+      "edition": "P",
+      "condition": "standard",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:1126",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》ヤマト 【SR】【黒】【EB05-046】",
+      "model": "",
+      "price": 280,
+      "url": "https://www.tcg-raftel.com/product/14366",
+      "stock": "in",
+      "stockQuantity": null,
+      "productId": "14366",
+      "key": "EB05-046:unverified:raftel:14366",
+      "number": "EB05-046",
+      "variant": "normal",
+      "edition": "EB05",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:14366",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》センゴク 【R】【パラレル】【青】【OP07-046】",
+      "model": "14758462",
+      "price": 380,
+      "url": "https://www.tcg-raftel.com/product/8064",
+      "stock": "in",
+      "stockQuantity": null,
+      "productId": "8064",
+      "key": "OP07-046:unverified:raftel:8064",
+      "number": "OP07-046",
+      "variant": "parallel",
+      "edition": "OP07",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:8064",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》キュロス 【SR】【パラレル】【青】【OP10-046】",
+      "model": "14754107",
+      "price": 380,
+      "url": "https://www.tcg-raftel.com/product/8084",
+      "stock": "in",
+      "stockQuantity": null,
+      "productId": "8084",
+      "key": "OP10-046:unverified:raftel:8084",
+      "number": "OP10-046",
+      "variant": "parallel",
+      "edition": "OP10",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:8084",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "ビスタ 【R】【プロモ】【プロモーションパックVol.9】【青】【OP13-046】",
+      "model": "76805673",
+      "price": 120,
+      "url": "https://www.tcg-raftel.com/product/12314",
+      "stock": "in",
+      "stockQuantity": null,
+      "productId": "12314",
+      "key": "OP13-046:unverified:raftel:12314",
+      "number": "OP13-046",
+      "variant": "special",
+      "edition": "OP13",
+      "condition": "standard",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:12314",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》グロリオーサ 【SR】【パラレル】【青】【OP17-046】",
+      "model": "149383720",
+      "price": 1580,
+      "url": "https://www.tcg-raftel.com/product/13591",
+      "stock": "in",
+      "stockQuantity": null,
+      "productId": "13591",
+      "key": "OP17-046:unverified:raftel:13591",
+      "number": "OP17-046",
+      "variant": "parallel",
+      "edition": "OP17",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:13591",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》クロコダイル 【SR】【パラレル】【青】【OP09-046】",
+      "model": "14754881",
+      "price": 580,
+      "url": "https://www.tcg-raftel.com/product/8074",
+      "stock": "in",
+      "stockQuantity": null,
+      "productId": "8074",
+      "key": "OP09-046:unverified:raftel:8074",
+      "number": "OP09-046",
+      "variant": "parallel",
+      "edition": "OP09",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:8074",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》ブルック 【SR】【プロモ】【始めようキャンペーン】【黒】【EB01-046】",
+      "model": "14753601",
+      "price": 480,
+      "url": "https://www.tcg-raftel.com/product/9988",
+      "stock": "in",
+      "stockQuantity": null,
+      "productId": "9988",
+      "key": "EB01-046:unverified:raftel:9988",
+      "number": "EB01-046",
+      "variant": "special",
+      "edition": "EB01",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:9988",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》ヤマト 【プロモ】【ONE PIECE magazine】【紫】【 P-046",
+      "model": "14763876",
+      "price": 980,
+      "url": "https://www.tcg-raftel.com/product/9160",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "9160",
+      "key": "P-046:unverified:raftel:9160",
+      "number": "P-046",
+      "variant": "special",
+      "edition": "P",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:9160",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》サボ 【SR】【パラレル】【青】【OP15-046】",
+      "model": "70914668",
+      "price": 880,
+      "url": "https://www.tcg-raftel.com/product/12208",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "12208",
+      "key": "OP15-046:unverified:raftel:12208",
+      "number": "OP15-046",
+      "variant": "parallel",
+      "edition": "OP15",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:12208",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》ヤマト 【SR】【パラレル】【黒】【EB05-046】",
+      "model": "175104817",
+      "price": 1280,
+      "url": "https://www.tcg-raftel.com/product/14307",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "14307",
+      "key": "EB05-046:unverified:raftel:14307",
+      "number": "EB05-046",
+      "variant": "parallel",
+      "edition": "EB05",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:14307",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態B》センゴク 【R】【パラレル】【青】【OP07-046】",
+      "model": "47241896",
+      "price": 280,
+      "url": "https://www.tcg-raftel.com/product/8065",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "8065",
+      "key": "OP07-046:unverified:raftel:8065",
+      "number": "OP07-046",
+      "variant": "parallel",
+      "edition": "OP07",
+      "condition": "B",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:8065",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》ブルック 【SR】【パラレル】【黒】【EB01-046】",
+      "model": "14758754",
+      "price": 980,
+      "url": "https://www.tcg-raftel.com/product/8312",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "8312",
+      "key": "EB01-046:unverified:raftel:8312",
+      "number": "EB01-046",
+      "variant": "parallel",
+      "edition": "EB01",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:8312",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》センゴク 【R】【SP】【パラレル】【青】【OP07-046】",
+      "model": "53568819",
+      "price": 4980,
+      "url": "https://www.tcg-raftel.com/product/11295",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "11295",
+      "key": "OP07-046:unverified:raftel:11295",
+      "number": "OP07-046",
+      "variant": "parallel",
+      "edition": "OP07",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:11295",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態B》ブルック 【SR】【パラレル】【黒】【EB01-046】",
+      "model": "47241982",
+      "price": 480,
+      "url": "https://www.tcg-raftel.com/product/8313",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "8313",
+      "key": "EB01-046:unverified:raftel:8313",
+      "number": "EB01-046",
+      "variant": "parallel",
+      "edition": "EB01",
+      "condition": "B",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:8313",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態B》キュロス 【SR】【パラレル】【青】【OP10-046】",
+      "model": "47240788",
+      "price": 180,
+      "url": "https://www.tcg-raftel.com/product/8085",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "8085",
+      "key": "OP10-046:unverified:raftel:8085",
+      "number": "OP10-046",
+      "variant": "parallel",
+      "edition": "OP10",
+      "condition": "B",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:8085",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態B》クロコダイル 【SR】【パラレル】【青】【OP09-046】",
+      "model": "47240975",
+      "price": 380,
+      "url": "https://www.tcg-raftel.com/product/8075",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "8075",
+      "key": "OP09-046:unverified:raftel:8075",
+      "number": "OP09-046",
+      "variant": "parallel",
+      "edition": "OP09",
+      "condition": "B",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:8075",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "【☆SALE商品☆】《状態A-》Mr.0＆ミス・オールサンデー 【SR】【パラレル】【青】【OP18-046】",
+      "model": "186870716",
+      "price": 1480,
+      "url": "https://www.tcg-raftel.com/product/14596",
+      "stock": "out",
+      "stockQuantity": 0,
+      "productId": "14596",
+      "key": "OP18-046:unverified:raftel:14596",
+      "number": "OP18-046",
+      "variant": "parallel",
+      "edition": "OP18",
+      "condition": "A-",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "raftel:14596",
+      "shopId": "raftel",
+      "pageUrl": "https://www.tcg-raftel.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:15.797Z"
+    },
+    {
+      "title": "ロロノア・ゾロ【プロモ】《紫》 交流会配布版 P-045",
+      "model": "交流会配布版 P-045",
+      "price": 780,
+      "url": "https://www.mercardop.jp/product/1337",
+      "stock": "in",
+      "stockQuantity": 54,
+      "identityText": "ロロノア・ゾロ【プロモ】《紫》 交流会配布版 P-045 交流会配布版 P-045",
+      "productId": "1337",
+      "key": "P-045:unverified:mercard:1337",
+      "number": "P-045",
+      "variant": "special",
+      "edition": "P",
+      "condition": "standard",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "mercard:1337",
+      "shopId": "mercard",
+      "pageUrl": "https://www.mercardop.jp/product-list?keyword=P-045",
+      "observedAt": "2026-12-20T19:22:28.980Z"
+    },
+    {
+      "title": "〔特価品〕ロロノア・ゾロ【プロモ】《紫》 交流会配布 P-045",
+      "model": "交流会配布 P-045",
+      "price": 380,
+      "url": "https://www.mercardop.jp/product/1529",
+      "stock": "out",
+      "stockQuantity": 0,
+      "identityText": "〔特価品〕ロロノア・ゾロ【プロモ】《紫》 交流会配布 P-045 交流会配布 P-045",
+      "productId": "1529",
+      "key": "P-045:unverified:mercard:1529",
+      "number": "P-045",
+      "variant": "special",
+      "edition": "P",
+      "condition": "standard",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "mercard:1529",
+      "shopId": "mercard",
+      "pageUrl": "https://www.mercardop.jp/product-list?keyword=P-045",
+      "observedAt": "2026-12-20T19:22:28.980Z"
+    },
+    {
+      "title": "〔特価品・状態難〕ロロノア・ゾロ【プロモ】《紫》 交流会配布 P-045",
+      "model": "交流会配布 P-045",
+      "price": 180,
+      "url": "https://www.mercardop.jp/product/8655",
+      "stock": "out",
+      "stockQuantity": 0,
+      "identityText": "〔特価品・状態難〕ロロノア・ゾロ【プロモ】《紫》 交流会配布 P-045 交流会配布 P-045",
+      "productId": "8655",
+      "key": "P-045:unverified:mercard:8655",
+      "number": "P-045",
+      "variant": "special",
+      "edition": "P",
+      "condition": "standard",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "mercard:8655",
+      "shopId": "mercard",
+      "pageUrl": "https://www.mercardop.jp/product-list?keyword=P-045",
+      "observedAt": "2026-12-20T19:22:28.980Z"
+    },
+    {
+      "title": "【状態B特価】ヤマト(P)( P-046",
+      "model": "240811168",
+      "price": 1380,
+      "url": "https://www.torezamunet.com/product/36899",
+      "stock": "in",
+      "stockQuantity": null,
+      "identityText": "【状態B特価】ヤマト(P)( P-046",
+      "productId": "36899",
+      "key": "P-046:unverified:samurai:36899",
+      "number": "P-046",
+      "variant": "normal",
+      "edition": "P",
+      "condition": "B",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "samurai:36899",
+      "shopId": "samurai",
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
+    },
+    {
+      "title": "【状態B】サボ(SR)(OP15-046)",
+      "model": "240814371",
+      "price": 50,
+      "url": "https://www.torezamunet.com/product/36007",
+      "stock": "in",
+      "stockQuantity": null,
+      "identityText": "【状態B】サボ(SR)(OP15-046)",
+      "productId": "36007",
+      "key": "OP15-046:unverified:samurai:36007",
+      "number": "OP15-046",
+      "variant": "normal",
+      "edition": "OP15",
+      "condition": "B",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "samurai:36007",
+      "shopId": "samurai",
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
+    },
+    {
+      "title": "【状態B特価】ヤマト(SR)(EB05-046)",
+      "model": "240815235",
+      "price": 180,
+      "url": "https://www.torezamunet.com/product/36957",
+      "stock": "in",
+      "stockQuantity": null,
+      "identityText": "【状態B特価】ヤマト(SR)(EB05-046)",
+      "productId": "36957",
+      "key": "EB05-046:unverified:samurai:36957",
+      "number": "EB05-046",
+      "variant": "normal",
+      "edition": "EB05",
+      "condition": "B",
+      "language": "ja",
+      "verified": false,
+      "label": "版・状態を要確認",
+      "id": "samurai:36957",
+      "shopId": "samurai",
+      "pageUrl": "https://www.torezamunet.com/product-list?keyword=P-046",
+      "observedAt": "2026-12-20T19:22:42.011Z"
     }
   ],
   "sweep": {
-    "generatedAt": "2026-12-20T12:30:09.550Z",
+    "generatedAt": "2026-12-20T19:23:36.143Z",
     "catalogCards": 3052,
     "shops": [
       {
@@ -767702,14 +768245,14 @@
         "knownPages": 191,
         "savedPages": 155,
         "unvisitedPages": 36,
-        "freshPages": 21,
-        "stalePages": 134,
+        "freshPages": 17,
+        "stalePages": 138,
         "oldestObservedAt": "2026-11-22T16:42:00.798Z",
         "catalogCards": 3052,
         "foundCards": 2839,
-        "freshCards": 864,
-        "freshNormalCards": 478,
-        "staleCards": 1975,
+        "freshCards": 700,
+        "freshNormalCards": 330,
+        "staleCards": 2139,
         "unseenCards": 213,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -767742,14 +768285,14 @@
         "knownPages": 172,
         "savedPages": 90,
         "unvisitedPages": 82,
-        "freshPages": 11,
-        "stalePages": 79,
+        "freshPages": 9,
+        "stalePages": 81,
         "oldestObservedAt": "2026-11-22T16:42:13.002Z",
         "catalogCards": 3052,
         "foundCards": 2717,
-        "freshCards": 470,
-        "freshNormalCards": 356,
-        "staleCards": 2247,
+        "freshCards": 400,
+        "freshNormalCards": 300,
+        "staleCards": 2317,
         "unseenCards": 335,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -767782,15 +768325,15 @@
         "knownPages": 83,
         "savedPages": 75,
         "unvisitedPages": 8,
-        "freshPages": 20,
-        "stalePages": 55,
+        "freshPages": 16,
+        "stalePages": 59,
         "oldestObservedAt": "2026-12-08T11:00:00.722Z",
         "catalogCards": 3052,
-        "foundCards": 2671,
-        "freshCards": 882,
-        "freshNormalCards": 764,
-        "staleCards": 1789,
-        "unseenCards": 381,
+        "foundCards": 2672,
+        "freshCards": 747,
+        "freshNormalCards": 617,
+        "staleCards": 1925,
+        "unseenCards": 380,
         "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
@@ -767802,15 +768345,15 @@
         "knownPages": 112,
         "savedPages": 88,
         "unvisitedPages": 24,
-        "freshPages": 20,
-        "stalePages": 68,
+        "freshPages": 17,
+        "stalePages": 71,
         "oldestObservedAt": "2026-12-07T22:57:56.680Z",
         "catalogCards": 3052,
-        "foundCards": 2293,
-        "freshCards": 586,
-        "freshNormalCards": 344,
-        "staleCards": 1707,
-        "unseenCards": 759,
+        "foundCards": 2294,
+        "freshCards": 521,
+        "freshNormalCards": 274,
+        "staleCards": 1773,
+        "unseenCards": 758,
         "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
@@ -767842,14 +768385,14 @@
         "knownPages": 100,
         "savedPages": 87,
         "unvisitedPages": 13,
-        "freshPages": 21,
-        "stalePages": 66,
+        "freshPages": 17,
+        "stalePages": 70,
         "oldestObservedAt": "2026-12-08T23:39:50.743Z",
         "catalogCards": 3052,
         "foundCards": 2670,
-        "freshCards": 769,
-        "freshNormalCards": 529,
-        "staleCards": 1901,
+        "freshCards": 632,
+        "freshNormalCards": 454,
+        "staleCards": 2038,
         "unseenCards": 382,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -767862,14 +768405,14 @@
         "knownPages": 150,
         "savedPages": 136,
         "unvisitedPages": 14,
-        "freshPages": 26,
-        "stalePages": 110,
+        "freshPages": 22,
+        "stalePages": 114,
         "oldestObservedAt": "2026-12-05T18:07:20.676Z",
         "catalogCards": 3052,
         "foundCards": 2692,
-        "freshCards": 454,
-        "freshNormalCards": 306,
-        "staleCards": 2238,
+        "freshCards": 413,
+        "freshNormalCards": 286,
+        "staleCards": 2279,
         "unseenCards": 360,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -767882,14 +768425,14 @@
         "knownPages": 161,
         "savedPages": 143,
         "unvisitedPages": 18,
-        "freshPages": 25,
-        "stalePages": 118,
+        "freshPages": 21,
+        "stalePages": 122,
         "oldestObservedAt": "2026-12-04T22:38:21.253Z",
         "catalogCards": 3052,
         "foundCards": 2760,
-        "freshCards": 545,
-        "freshNormalCards": 325,
-        "staleCards": 2215,
+        "freshCards": 482,
+        "freshNormalCards": 260,
+        "staleCards": 2278,
         "unseenCards": 292,
         "requestsLast24h": 20,
         "requestLimit": 20,
@@ -767904,13 +768447,13 @@
         "unvisitedPages": 0,
         "freshPages": 7,
         "stalePages": 0,
-        "oldestObservedAt": "2026-12-20T05:11:51.510Z",
+        "oldestObservedAt": "2026-12-20T05:12:02.177Z",
         "catalogCards": 3052,
-        "foundCards": 349,
+        "foundCards": 350,
         "freshCards": 304,
         "freshNormalCards": 256,
-        "staleCards": 45,
-        "unseenCards": 2703,
+        "staleCards": 46,
+        "unseenCards": 2702,
         "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
@@ -767924,13 +768467,13 @@
         "unvisitedPages": 0,
         "freshPages": 13,
         "stalePages": 0,
-        "oldestObservedAt": "2026-12-20T00:01:36.712Z",
+        "oldestObservedAt": "2026-12-20T00:01:47.717Z",
         "catalogCards": 3052,
-        "foundCards": 268,
-        "freshCards": 268,
+        "foundCards": 270,
+        "freshCards": 270,
         "freshNormalCards": 87,
         "staleCards": 0,
-        "unseenCards": 2784,
+        "unseenCards": 2782,
         "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
