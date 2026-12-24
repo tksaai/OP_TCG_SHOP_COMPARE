@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:35:20.664Z",
-  "snapshotGeneratedAt": "2026-12-24T10:34:57.362Z",
+  "generatedAt": "2026-12-24T18:54:18.177Z",
+  "snapshotGeneratedAt": "2026-12-24T18:53:47.446Z",
   "scope": "OP_TCG_DBと登録弾マスターにあるシリーズの、発見・登録した商品一覧を検証。全店舗での掲載を保証するものではありません。",
   "catalogSource": "https://www.onepiece-cardgame.com/cardlist/",
   "notes": [
@@ -27,14 +27,14 @@
       "label": "エクストラブースター メモリアルコレクション【EB-01】",
       "registeredShops": 7,
       "knownPagesCoveredShops": 5,
-      "offers": 792
+      "offers": 794
     },
     {
       "id": "EB02",
       "label": "エクストラブースター Anime 25th collection【EB-02】",
       "registeredShops": 9,
       "knownPagesCoveredShops": 7,
-      "offers": 997
+      "offers": 994
     },
     {
       "id": "EB03",
@@ -62,56 +62,56 @@
       "label": "ブースターパック ROMANCE DAWN【OP-01】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 1,
-      "offers": 1262
+      "offers": 1358
     },
     {
       "id": "OP02",
       "label": "ブースターパック 頂上決戦【OP-02】",
       "registeredShops": 8,
-      "knownPagesCoveredShops": 3,
-      "offers": 1330
+      "knownPagesCoveredShops": 4,
+      "offers": 1363
     },
     {
       "id": "OP03",
       "label": "ブースターパック 強大な敵【OP-03】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 4,
-      "offers": 1356
+      "offers": 1364
     },
     {
       "id": "OP04",
       "label": "ブースターパック 謀略の王国【OP-04】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 4,
-      "offers": 1205
+      "offers": 1202
     },
     {
       "id": "OP05",
       "label": "ブースターパック 新時代の主役【OP-05】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1413
+      "offers": 1418
     },
     {
       "id": "OP06",
       "label": "ブースターパック 双璧の覇者【OP-06】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1306
+      "offers": 1324
     },
     {
       "id": "OP07",
       "label": "ブースターパック 500年後の未来【OP-07】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1383
+      "offers": 1396
     },
     {
       "id": "OP08",
       "label": "ブースターパック 二つの伝説【OP-08】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1285
+      "offers": 1286
     },
     {
       "id": "OP09",
@@ -125,56 +125,56 @@
       "label": "ブースターパック 王族の血統【OP-10】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1287
+      "offers": 1286
     },
     {
       "id": "OP11",
       "label": "ブースターパック 神速の拳【OP-11】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1278
+      "offers": 1280
     },
     {
       "id": "OP12",
       "label": "ブースターパック 師弟の絆【OP-12】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1326
+      "offers": 1331
     },
     {
       "id": "OP13",
       "label": "ブースターパック 受け継がれる意志【OP-13】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1559
+      "offers": 1555
     },
     {
       "id": "OP14",
       "label": "ブースターパック 蒼海の七傑【OP-14】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1304
+      "offers": 1302
     },
     {
       "id": "OP15",
       "label": "ブースターパック 神の島の冒険【OP-15】",
       "registeredShops": 8,
       "knownPagesCoveredShops": 5,
-      "offers": 1252
+      "offers": 1250
     },
     {
       "id": "OP16",
       "label": "ブースターパック 決戦の刻【OP-16】",
       "registeredShops": 9,
       "knownPagesCoveredShops": 6,
-      "offers": 1337
+      "offers": 1339
     },
     {
       "id": "OP17",
       "label": "ブースターパック 世界最強の戦士【OP-17】",
       "registeredShops": 9,
       "knownPagesCoveredShops": 6,
-      "offers": 1677
+      "offers": 1690
     },
     {
       "id": "OP18",
@@ -188,42 +188,42 @@
       "label": "プレミアムブースター ONE PIECE CARD THE BEST【PRB-01】",
       "registeredShops": 7,
       "knownPagesCoveredShops": 1,
-      "offers": 850
+      "offers": 841
     },
     {
       "id": "PRB02",
       "label": "プレミアムブースター ONE PIECE CARD THE BEST vol.2【PRB-02】",
       "registeredShops": 6,
       "knownPagesCoveredShops": 3,
-      "offers": 1448
+      "offers": 1433
     },
     {
       "id": "ST01",
       "label": "スタートデッキ 麦わらの一味【ST-01】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 325
+      "offers": 324
     },
     {
       "id": "ST02",
       "label": "スタートデッキ 最悪の世代【ST-02】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 156
+      "offers": 155
     },
     {
       "id": "ST03",
       "label": "スタートデッキ 王下七武海【ST-03】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 187
+      "offers": 188
     },
     {
       "id": "ST04",
       "label": "スタートデッキ 百獣海賊団【ST-04】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 153
+      "offers": 154
     },
     {
       "id": "ST05",
@@ -237,7 +237,7 @@
       "label": "スタートデッキ 海軍【ST-06】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 127
+      "offers": 126
     },
     {
       "id": "ST07",
@@ -265,7 +265,7 @@
       "label": "アルティメットデッキ “三船長”集結【ST-10】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 140
+      "offers": 138
     },
     {
       "id": "ST11",
@@ -279,49 +279,49 @@
       "label": "スタートデッキ ゾロ&サンジ【ST-12】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 98
+      "offers": 96
     },
     {
       "id": "ST13",
       "label": "アルティメットデッキ 3兄弟の絆【ST-13】",
       "registeredShops": 5,
       "knownPagesCoveredShops": 3,
-      "offers": 321
+      "offers": 316
     },
     {
       "id": "ST14",
       "label": "スタートデッキ 3D2Y【ST-14】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 73
+      "offers": 68
     },
     {
       "id": "ST15",
       "label": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
       "registeredShops": 4,
       "knownPagesCoveredShops": 2,
-      "offers": 48
+      "offers": 60
     },
     {
       "id": "ST16",
       "label": "スタートデッキ 緑 ウタ【ST-16】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 64
+      "offers": 63
     },
     {
       "id": "ST17",
       "label": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 93
+      "offers": 89
     },
     {
       "id": "ST18",
       "label": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 82
+      "offers": 83
     },
     {
       "id": "ST19",
@@ -356,7 +356,7 @@
       "label": "スタートデッキ 赤 シャンクス【ST-23】",
       "registeredShops": 5,
       "knownPagesCoveredShops": 3,
-      "offers": 182
+      "offers": 179
     },
     {
       "id": "ST24",
@@ -377,7 +377,7 @@
       "label": "スタートデッキ 紫黒 モンキー・D・ルフィ【ST-26】",
       "registeredShops": 3,
       "knownPagesCoveredShops": 2,
-      "offers": 34
+      "offers": 37
     },
     {
       "id": "ST27",
@@ -412,7 +412,7 @@
       "label": "スタートデッキ 赤 モンキー・D・ルフィ【ST-31】",
       "registeredShops": 5,
       "knownPagesCoveredShops": 4,
-      "offers": 132
+      "offers": 131
     },
     {
       "id": "ST32",
@@ -468,7 +468,7 @@
       "label": "プロモーションカード",
       "registeredShops": 0,
       "knownPagesCoveredShops": 0,
-      "offers": 983
+      "offers": 987
     }
   ],
   "rows": [
@@ -478,7 +478,7 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 212,
+      "offerCount": 214,
       "cardNumbers": 61,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/40"
@@ -504,8 +504,8 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 270,
-      "cardNumbers": 85,
+      "offerCount": 268,
+      "cardNumbers": 84,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/59"
       ],
@@ -664,7 +664,7 @@
       "shopName": "カードラッシュ",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 243,
+      "offerCount": 248,
       "cardNumbers": 101,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/29"
@@ -692,7 +692,7 @@
       "shopName": "カードラッシュ",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 221,
+      "offerCount": 223,
       "cardNumbers": 103,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/30"
@@ -720,7 +720,7 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 385,
+      "offerCount": 390,
       "cardNumbers": 121,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/31"
@@ -746,8 +746,8 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 376,
-      "cardNumbers": 121,
+      "offerCount": 379,
+      "cardNumbers": 120,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/35"
       ],
@@ -772,7 +772,7 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 384,
+      "offerCount": 396,
       "cardNumbers": 118,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/41"
@@ -798,7 +798,7 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 336,
+      "offerCount": 337,
       "cardNumbers": 124,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/44"
@@ -824,8 +824,8 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 405,
-      "cardNumbers": 114,
+      "offerCount": 407,
+      "cardNumbers": 115,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/53"
       ],
@@ -851,7 +851,7 @@
       "status": "known_pages_covered",
       "fresh": false,
       "offerCount": 326,
-      "cardNumbers": 119,
+      "cardNumbers": 120,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/54"
       ],
@@ -876,8 +876,8 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 302,
-      "cardNumbers": 122,
+      "offerCount": 303,
+      "cardNumbers": 121,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/89"
       ],
@@ -902,7 +902,7 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 362,
+      "offerCount": 367,
       "cardNumbers": 118,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/93"
@@ -917,7 +917,7 @@
           "savedPageCount": 4,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-05T18:02:38.799Z",
+          "oldestObservedAt": "2026-12-15T23:12:14.657Z",
           "knownPagesComplete": true
         }
       ]
@@ -928,7 +928,7 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 434,
+      "offerCount": 433,
       "cardNumbers": 126,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/103"
@@ -954,7 +954,7 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 326,
+      "offerCount": 325,
       "cardNumbers": 124,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/113"
@@ -1112,8 +1112,8 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 270,
-      "cardNumbers": 93,
+      "offerCount": 265,
+      "cardNumbers": 92,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/102"
       ],
@@ -1348,7 +1348,7 @@
       "shopName": "カードラッシュ",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 8,
+      "offerCount": 10,
       "cardNumbers": 4,
       "registeredRoots": [],
       "discoveredRoots": [],
@@ -1372,7 +1372,7 @@
       "shopName": "カードラッシュ",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 20,
+      "offerCount": 22,
       "cardNumbers": 5,
       "registeredRoots": [],
       "discoveredRoots": [],
@@ -1433,7 +1433,7 @@
       "shopId": "cardrush",
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
-      "fresh": false,
+      "fresh": true,
       "offerCount": 68,
       "cardNumbers": 17,
       "registeredRoots": [
@@ -1449,7 +1449,7 @@
           "savedPageCount": 1,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-06T00:08:34.125Z",
+          "oldestObservedAt": "2026-12-24T18:46:58.948Z",
           "knownPagesComplete": true
         }
       ]
@@ -1460,8 +1460,8 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 115,
-      "cardNumbers": 90,
+      "offerCount": 112,
+      "cardNumbers": 89,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/95"
       ],
@@ -1510,8 +1510,8 @@
       "shopName": "カードラッシュ",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 1,
-      "cardNumbers": 1,
+      "offerCount": 3,
+      "cardNumbers": 2,
       "registeredRoots": [],
       "discoveredRoots": [],
       "lists": []
@@ -1584,8 +1584,8 @@
       "shopName": "カードラッシュ",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 82,
-      "cardNumbers": 70,
+      "offerCount": 81,
+      "cardNumbers": 69,
       "registeredRoots": [
         "https://www.cardrush-op.jp/product-group/125"
       ],
@@ -1722,8 +1722,8 @@
       "shopName": "カードラッシュ",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 534,
-      "cardNumbers": 134,
+      "offerCount": 541,
+      "cardNumbers": 136,
       "registeredRoots": [],
       "discoveredRoots": [],
       "lists": []
@@ -2990,7 +2990,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 188,
+      "offerCount": 190,
       "cardNumbers": 116,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-op01"
@@ -3018,7 +3018,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 171,
+      "offerCount": 175,
       "cardNumbers": 112,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-op02"
@@ -3046,7 +3046,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 198,
+      "offerCount": 200,
       "cardNumbers": 121,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-op03"
@@ -3074,7 +3074,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 161,
+      "offerCount": 156,
       "cardNumbers": 111,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-op04"
@@ -3555,7 +3555,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 32,
+      "offerCount": 35,
       "cardNumbers": 18,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-prb02"
@@ -3583,7 +3583,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 42,
+      "offerCount": 41,
       "cardNumbers": 16,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st01"
@@ -3611,7 +3611,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 27,
+      "offerCount": 26,
       "cardNumbers": 17,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st02"
@@ -3639,7 +3639,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 31,
+      "offerCount": 32,
       "cardNumbers": 17,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st03"
@@ -3667,7 +3667,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 28,
+      "offerCount": 29,
       "cardNumbers": 17,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st04"
@@ -3723,7 +3723,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 24,
+      "offerCount": 23,
       "cardNumbers": 17,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st06"
@@ -3835,7 +3835,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 24,
+      "offerCount": 22,
       "cardNumbers": 16,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st10"
@@ -3891,8 +3891,8 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 17,
-      "cardNumbers": 14,
+      "offerCount": 15,
+      "cardNumbers": 13,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st12"
       ],
@@ -3919,7 +3919,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 14,
+      "offerCount": 9,
       "cardNumbers": 9,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st13"
@@ -3947,8 +3947,8 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 5,
-      "cardNumbers": 5,
+      "offerCount": 0,
+      "cardNumbers": 0,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st14"
       ],
@@ -4003,7 +4003,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 8,
+      "offerCount": 6,
       "cardNumbers": 5,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st16"
@@ -4031,7 +4031,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 9,
+      "offerCount": 7,
       "cardNumbers": 5,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st17"
@@ -4059,7 +4059,7 @@
       "shopName": "フルアヘッド",
       "status": "not_collected",
       "fresh": false,
-      "offerCount": 9,
+      "offerCount": 8,
       "cardNumbers": 4,
       "registeredRoots": [
         "https://fullahead-onepiece-cardgame.com/view/category/opc-st18"
@@ -4647,8 +4647,8 @@
       "shopName": "フルアヘッド",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 172,
-      "cardNumbers": 130,
+      "offerCount": 168,
+      "cardNumbers": 129,
       "registeredRoots": [],
       "discoveredRoots": [],
       "lists": []
@@ -5583,7 +5583,7 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 185,
+      "offerCount": 184,
       "cardNumbers": 121,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/11"
@@ -5598,7 +5598,7 @@
           "savedPageCount": 3,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-16T21:08:29.995Z",
+          "oldestObservedAt": "2026-12-17T01:50:13.257Z",
           "knownPagesComplete": true
         }
       ]
@@ -5676,7 +5676,7 @@
           "savedPageCount": 3,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-17T01:49:52.185Z",
+          "oldestObservedAt": "2026-12-19T00:34:23.790Z",
           "knownPagesComplete": true
         }
       ]
@@ -5687,8 +5687,8 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 164,
-      "cardNumbers": 125,
+      "offerCount": 163,
+      "cardNumbers": 124,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/15"
       ],
@@ -5702,7 +5702,7 @@
           "savedPageCount": 3,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-17T01:50:02.569Z",
+          "oldestObservedAt": "2026-12-17T09:55:15.911Z",
           "knownPagesComplete": true
         }
       ]
@@ -5765,8 +5765,8 @@
       "shopName": "トレカラフテル",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 193,
-      "cardNumbers": 126,
+      "offerCount": 191,
+      "cardNumbers": 125,
       "registeredRoots": [
         "https://www.tcg-raftel.com/product-list/187"
       ],
@@ -5780,7 +5780,7 @@
           "savedPageCount": 3,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-16T21:08:51.479Z",
+          "oldestObservedAt": "2026-12-17T01:50:34.348Z",
           "knownPagesComplete": true
         }
       ]
@@ -6717,10 +6717,10 @@
       "series": "OP02",
       "shopId": "mercard",
       "shopName": "メルカード",
-      "status": "partial",
+      "status": "known_pages_covered",
       "fresh": true,
-      "offerCount": 152,
-      "cardNumbers": 92,
+      "offerCount": 187,
+      "cardNumbers": 121,
       "registeredRoots": [
         "https://www.mercardop.jp/product-group/11"
       ],
@@ -6731,13 +6731,11 @@
         {
           "root": "https://www.mercardop.jp/product-group/11",
           "knownPageCount": 3,
-          "savedPageCount": 2,
-          "missingPages": [
-            3
-          ],
+          "savedPageCount": 3,
+          "missingPages": [],
           "errors": [],
           "oldestObservedAt": "2026-12-24T01:33:08.552Z",
-          "knownPagesComplete": false
+          "knownPagesComplete": true
         }
       ]
     },
@@ -6747,7 +6745,7 @@
       "shopName": "メルカード",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 168,
+      "offerCount": 174,
       "cardNumbers": 123,
       "registeredRoots": [
         "https://www.mercardop.jp/product-group/15"
@@ -6825,8 +6823,8 @@
       "shopName": "メルカード",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 123,
-      "cardNumbers": 94,
+      "offerCount": 139,
+      "cardNumbers": 111,
       "registeredRoots": [
         "https://www.mercardop.jp/product-group/26"
       ],
@@ -6840,7 +6838,7 @@
           "savedPageCount": 3,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-15T01:53:22.651Z",
+          "oldestObservedAt": "2026-12-15T01:53:54.073Z",
           "knownPagesComplete": true
         }
       ]
@@ -6851,8 +6849,8 @@
       "shopName": "メルカード",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 151,
-      "cardNumbers": 118,
+      "offerCount": 152,
+      "cardNumbers": 119,
       "registeredRoots": [
         "https://www.mercardop.jp/product-group/31"
       ],
@@ -6866,7 +6864,7 @@
           "savedPageCount": 3,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-14T05:45:39.242Z",
+          "oldestObservedAt": "2026-12-17T01:51:29.868Z",
           "knownPagesComplete": true
         }
       ]
@@ -7048,7 +7046,7 @@
           "savedPageCount": 3,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-15T01:53:11.666Z",
+          "oldestObservedAt": "2026-12-21T10:42:49.151Z",
           "knownPagesComplete": true
         }
       ]
@@ -7163,8 +7161,8 @@
       "shopName": "メルカード",
       "status": "partial",
       "fresh": false,
-      "offerCount": 129,
-      "cardNumbers": 89,
+      "offerCount": 121,
+      "cardNumbers": 83,
       "registeredRoots": [
         "https://www.mercardop.jp/product-group/40"
       ],
@@ -7194,8 +7192,8 @@
       "shopName": "メルカード",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 274,
-      "cardNumbers": 145,
+      "offerCount": 263,
+      "cardNumbers": 144,
       "registeredRoots": [
         "https://www.mercardop.jp/product-group/63"
       ],
@@ -8758,8 +8756,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-049&main_category=346&sub_category=624"
       ],
       "discoveredRoots": [
-        "https://www.torezamunet.com/product-list/624",
         "https://www.torezamunet.com/product-list?keyword=EB02-017&main_category=346&sub_category=624",
+        "https://www.torezamunet.com/product-list/624",
         "https://www.torezamunet.com/product-list?keyword=P-001&main_category=346&sub_category=624",
         "https://www.torezamunet.com/product-list?keyword=EB01-001&main_category=346&sub_category=624",
         "https://www.torezamunet.com/product-list?keyword=P-002&main_category=346&sub_category=624",
@@ -9990,13 +9988,11 @@
         {
           "root": "https://www.torezamunet.com/product-list/348",
           "knownPageCount": 3,
-          "savedPageCount": 2,
-          "missingPages": [
-            3
-          ],
+          "savedPageCount": 3,
+          "missingPages": [],
           "errors": [],
           "oldestObservedAt": "2026-12-24T01:34:02.701Z",
-          "knownPagesComplete": false
+          "knownPagesComplete": true
         }
       ]
     },
@@ -10221,7 +10217,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-048&main_category=346&sub_category=350",
         "https://www.torezamunet.com/product-list?keyword=P-004&main_category=346&sub_category=350",
         "https://www.torezamunet.com/product-list?keyword=P-049&main_category=346&sub_category=350",
-        "https://www.torezamunet.com/product-list?keyword=OP04-016&main_category=346&sub_category=350"
+        "https://www.torezamunet.com/product-list?keyword=OP04-016&main_category=346&sub_category=350",
+        "https://www.torezamunet.com/product-list?keyword=OP04-077&main_category=346&sub_category=350"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/350",
@@ -10240,7 +10237,8 @@
         "https://www.torezamunet.com/product-list?keyword=P-048&main_category=346&sub_category=350",
         "https://www.torezamunet.com/product-list?keyword=P-004&main_category=346&sub_category=350",
         "https://www.torezamunet.com/product-list?keyword=P-049&main_category=346&sub_category=350",
-        "https://www.torezamunet.com/product-list?keyword=OP04-016&main_category=346&sub_category=350"
+        "https://www.torezamunet.com/product-list?keyword=OP04-016&main_category=346&sub_category=350",
+        "https://www.torezamunet.com/product-list?keyword=OP04-077&main_category=346&sub_category=350"
       ],
       "lists": [
         {
@@ -10386,6 +10384,17 @@
         },
         {
           "root": "https://www.torezamunet.com/product-list?keyword=OP04-016&main_category=346&sub_category=350",
+          "knownPageCount": 1,
+          "savedPageCount": 0,
+          "missingPages": [
+            1
+          ],
+          "errors": [],
+          "oldestObservedAt": null,
+          "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list?keyword=OP04-077&main_category=346&sub_category=350",
           "knownPageCount": 1,
           "savedPageCount": 0,
           "missingPages": [
@@ -11488,8 +11497,8 @@
       "shopName": "トレカ侍",
       "status": "partial",
       "fresh": false,
-      "offerCount": 162,
-      "cardNumbers": 125,
+      "offerCount": 163,
+      "cardNumbers": 126,
       "registeredRoots": [
         "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=634",
@@ -11497,12 +11506,12 @@
         "https://www.torezamunet.com/product-list?keyword=P-044&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-043&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-045&main_category=346&sub_category=634",
-        "https://www.torezamunet.com/product-list/634",
         "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-047&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-048&main_category=346&sub_category=634",
         "https://www.torezamunet.com/product-list?keyword=P-004&main_category=346&sub_category=634",
-        "https://www.torezamunet.com/product-list?keyword=P-049&main_category=346&sub_category=634"
+        "https://www.torezamunet.com/product-list?keyword=P-049&main_category=346&sub_category=634",
+        "https://www.torezamunet.com/product-list/634"
       ],
       "discoveredRoots": [
         "https://www.torezamunet.com/product-list/634",
@@ -11589,15 +11598,6 @@
           "knownPagesComplete": false
         },
         {
-          "root": "https://www.torezamunet.com/product-list/634",
-          "knownPageCount": 3,
-          "savedPageCount": 3,
-          "missingPages": [],
-          "errors": [],
-          "oldestObservedAt": "2026-12-15T23:15:55.719Z",
-          "knownPagesComplete": true
-        },
-        {
           "root": "https://www.torezamunet.com/product-list?keyword=P-046&main_category=346&sub_category=634",
           "knownPageCount": 1,
           "savedPageCount": 0,
@@ -11651,6 +11651,15 @@
           "errors": [],
           "oldestObservedAt": null,
           "knownPagesComplete": false
+        },
+        {
+          "root": "https://www.torezamunet.com/product-list/634",
+          "knownPageCount": 3,
+          "savedPageCount": 3,
+          "missingPages": [],
+          "errors": [],
+          "oldestObservedAt": "2026-12-20T12:25:51.612Z",
+          "knownPagesComplete": true
         }
       ]
     },
@@ -12176,8 +12185,8 @@
       "shopName": "トレカ侍",
       "status": "partial",
       "fresh": false,
-      "offerCount": 161,
-      "cardNumbers": 125,
+      "offerCount": 159,
+      "cardNumbers": 123,
       "registeredRoots": [
         "https://www.torezamunet.com/product-list?keyword=P-040&main_category=346&sub_category=680",
         "https://www.torezamunet.com/product-list?keyword=P-041&main_category=346&sub_category=680",
@@ -13261,7 +13270,7 @@
       "shopName": "トレカ侍",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 8,
+      "offerCount": 7,
       "cardNumbers": 5,
       "registeredRoots": [],
       "discoveredRoots": [],
@@ -13454,8 +13463,8 @@
       "shopName": "トレカ侍",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 1,
-      "cardNumbers": 1,
+      "offerCount": 2,
+      "cardNumbers": 2,
       "registeredRoots": [],
       "discoveredRoots": [],
       "lists": []
@@ -13672,8 +13681,8 @@
       "shopName": "トレカ侍",
       "status": "not_configured",
       "fresh": false,
-      "offerCount": 69,
-      "cardNumbers": 44,
+      "offerCount": 70,
+      "cardNumbers": 45,
       "registeredRoots": [],
       "discoveredRoots": [],
       "lists": []
@@ -13710,7 +13719,7 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 113,
+      "offerCount": 112,
       "cardNumbers": 87,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct263"
@@ -13814,8 +13823,8 @@
       "shopName": "ワンハッピー",
       "status": "partial",
       "fresh": true,
-      "offerCount": 96,
-      "cardNumbers": 63,
+      "offerCount": 143,
+      "cardNumbers": 102,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct22"
       ],
@@ -13826,9 +13835,8 @@
         {
           "root": "https://www.onehappy.co.jp/view/category/ct22",
           "knownPageCount": 5,
-          "savedPageCount": 2,
+          "savedPageCount": 3,
           "missingPages": [
-            3,
             4,
             5
           ],
@@ -13844,8 +13852,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 176,
-      "cardNumbers": 112,
+      "offerCount": 171,
+      "cardNumbers": 110,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct21"
       ],
@@ -13870,8 +13878,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 183,
-      "cardNumbers": 123,
+      "offerCount": 178,
+      "cardNumbers": 119,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct20"
       ],
@@ -14052,8 +14060,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 138,
-      "cardNumbers": 112,
+      "offerCount": 137,
+      "cardNumbers": 111,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct235"
       ],
@@ -14130,8 +14138,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 182,
-      "cardNumbers": 124,
+      "offerCount": 179,
+      "cardNumbers": 120,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct665"
       ],
@@ -14145,7 +14153,7 @@
           "savedPageCount": 5,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-11T09:23:56.126Z",
+          "oldestObservedAt": "2026-12-12T22:19:28.611Z",
           "knownPagesComplete": true
         }
       ]
@@ -14156,8 +14164,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": true,
-      "offerCount": 169,
-      "cardNumbers": 128,
+      "offerCount": 168,
+      "cardNumbers": 127,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct670"
       ],
@@ -14234,8 +14242,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 160,
-      "cardNumbers": 120,
+      "offerCount": 173,
+      "cardNumbers": 128,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct689"
       ],
@@ -14249,7 +14257,7 @@
           "savedPageCount": 4,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-12T05:59:33.224Z",
+          "oldestObservedAt": "2026-12-23T01:30:33.543Z",
           "knownPagesComplete": true
         }
       ]
@@ -14286,7 +14294,7 @@
       "shopName": "ワンハッピー",
       "status": "partial",
       "fresh": false,
-      "offerCount": 153,
+      "offerCount": 152,
       "cardNumbers": 92,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct204"
@@ -14315,7 +14323,7 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": false,
-      "offerCount": 270,
+      "offerCount": 268,
       "cardNumbers": 158,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct663"
@@ -14704,9 +14712,9 @@
       "shopId": "onehappy",
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
-      "fresh": false,
-      "offerCount": 5,
-      "cardNumbers": 4,
+      "fresh": true,
+      "offerCount": 17,
+      "cardNumbers": 15,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct181"
       ],
@@ -14720,7 +14728,7 @@
           "savedPageCount": 1,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-08T11:02:45.105Z",
+          "oldestObservedAt": "2026-12-24T18:51:19.547Z",
           "knownPagesComplete": true
         }
       ]
@@ -14757,8 +14765,8 @@
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
       "fresh": true,
-      "offerCount": 19,
-      "cardNumbers": 15,
+      "offerCount": 17,
+      "cardNumbers": 13,
       "registeredRoots": [
         "https://www.onehappy.co.jp/view/category/ct187"
       ],
@@ -14808,7 +14816,7 @@
       "shopId": "onehappy",
       "shopName": "ワンハッピー",
       "status": "known_pages_covered",
-      "fresh": true,
+      "fresh": false,
       "offerCount": 16,
       "cardNumbers": 15,
       "registeredRoots": [
@@ -15484,8 +15492,8 @@
       "shopName": "ティアワン",
       "status": "partial",
       "fresh": true,
-      "offerCount": 144,
-      "cardNumbers": 118,
+      "offerCount": 191,
+      "cardNumbers": 121,
       "registeredRoots": [
         "https://tier-one-onepiece.jp/view/category/op01"
       ],
@@ -15496,9 +15504,8 @@
         {
           "root": "https://tier-one-onepiece.jp/view/category/op01",
           "knownPageCount": 5,
-          "savedPageCount": 3,
+          "savedPageCount": 4,
           "missingPages": [
-            4,
             5
           ],
           "errors": [],
@@ -15876,9 +15883,9 @@
       "shopId": "tierone",
       "shopName": "ティアワン",
       "status": "known_pages_covered",
-      "fresh": false,
-      "offerCount": 197,
-      "cardNumbers": 124,
+      "fresh": true,
+      "offerCount": 199,
+      "cardNumbers": 125,
       "registeredRoots": [
         "https://tier-one-onepiece.jp/view/category/op16"
       ],
@@ -15892,7 +15899,7 @@
           "savedPageCount": 5,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-10T03:11:47.539Z",
+          "oldestObservedAt": "2026-12-24T10:32:45.203Z",
           "knownPagesComplete": true
         }
       ]
@@ -16550,7 +16557,7 @@
       "shopId": "tierone",
       "shopName": "ティアワン",
       "status": "known_pages_covered",
-      "fresh": false,
+      "fresh": true,
       "offerCount": 15,
       "cardNumbers": 15,
       "registeredRoots": [
@@ -16566,7 +16573,7 @@
           "savedPageCount": 1,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-07T08:39:45.669Z",
+          "oldestObservedAt": "2026-12-24T18:52:15.243Z",
           "knownPagesComplete": true
         }
       ]
@@ -17406,7 +17413,7 @@
           "savedPageCount": 1,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-24T01:36:57.937Z",
+          "oldestObservedAt": "2026-12-24T18:52:51.302Z",
           "knownPagesComplete": true
         }
       ]
@@ -17976,7 +17983,7 @@
           "savedPageCount": 4,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-23T10:13:42.229Z",
+          "oldestObservedAt": "2026-12-24T01:38:14.881Z",
           "knownPagesComplete": true
         }
       ]
@@ -18120,7 +18127,7 @@
       "status": "known_pages_covered",
       "fresh": true,
       "offerCount": 239,
-      "cardNumbers": 125,
+      "cardNumbers": 126,
       "registeredRoots": [
         "https://www.torecolo.jp/shop/c/c10732080/"
       ],
@@ -18134,7 +18141,7 @@
           "savedPageCount": 5,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-23T10:13:32.318Z",
+          "oldestObservedAt": "2026-12-24T01:38:04.545Z",
           "knownPagesComplete": true
         }
       ]
@@ -18256,7 +18263,7 @@
           "savedPageCount": 4,
           "missingPages": [],
           "errors": [],
-          "oldestObservedAt": "2026-12-24T01:37:33.192Z",
+          "oldestObservedAt": "2026-12-24T01:37:53.635Z",
           "knownPagesComplete": true
         }
       ]
@@ -18755,25 +18762,25 @@
     }
   ],
   "sweep": {
-    "generatedAt": "2026-12-24T10:34:57.508Z",
+    "generatedAt": "2026-12-24T18:53:47.612Z",
     "catalogCards": 3052,
     "shops": [
       {
         "shopId": "cardrush",
         "enabled": true,
         "knownPages": 192,
-        "savedPages": 164,
-        "unvisitedPages": 28,
+        "savedPages": 165,
+        "unvisitedPages": 27,
         "freshPages": 17,
-        "stalePages": 147,
+        "stalePages": 148,
         "oldestObservedAt": "2026-11-22T16:42:00.798Z",
         "catalogCards": 3052,
-        "foundCards": 2916,
-        "freshCards": 847,
-        "freshNormalCards": 498,
-        "staleCards": 2069,
-        "unseenCards": 136,
-        "requestsLast24h": 14,
+        "foundCards": 2918,
+        "freshCards": 784,
+        "freshNormalCards": 445,
+        "staleCards": 2134,
+        "unseenCards": 134,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 10
@@ -18806,14 +18813,14 @@
         "unvisitedPages": 70,
         "freshPages": 13,
         "stalePages": 89,
-        "oldestObservedAt": "2026-11-22T16:42:23.243Z",
+        "oldestObservedAt": "2026-11-22T17:11:43.707Z",
         "catalogCards": 3052,
-        "foundCards": 2781,
-        "freshCards": 420,
-        "freshNormalCards": 281,
-        "staleCards": 2361,
-        "unseenCards": 271,
-        "requestsLast24h": 14,
+        "foundCards": 2774,
+        "freshCards": 439,
+        "freshNormalCards": 279,
+        "staleCards": 2335,
+        "unseenCards": 278,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 9
@@ -18846,14 +18853,14 @@
         "unvisitedPages": 7,
         "freshPages": 16,
         "stalePages": 62,
-        "oldestObservedAt": "2026-12-16T21:08:29.995Z",
+        "oldestObservedAt": "2026-12-17T01:50:13.257Z",
         "catalogCards": 3052,
         "foundCards": 2697,
-        "freshCards": 577,
-        "freshNormalCards": 430,
-        "staleCards": 2120,
+        "freshCards": 641,
+        "freshNormalCards": 524,
+        "staleCards": 2056,
         "unseenCards": 355,
-        "requestsLast24h": 14,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 5
@@ -18862,18 +18869,18 @@
         "shopId": "mercard",
         "enabled": true,
         "knownPages": 112,
-        "savedPages": 93,
-        "unvisitedPages": 19,
+        "savedPages": 94,
+        "unvisitedPages": 18,
         "freshPages": 17,
-        "stalePages": 76,
+        "stalePages": 77,
         "oldestObservedAt": "2026-12-09T11:31:28.378Z",
         "catalogCards": 3052,
-        "foundCards": 2507,
-        "freshCards": 697,
-        "freshNormalCards": 595,
-        "staleCards": 1810,
-        "unseenCards": 545,
-        "requestsLast24h": 14,
+        "foundCards": 2536,
+        "freshCards": 651,
+        "freshNormalCards": 570,
+        "staleCards": 1885,
+        "unseenCards": 516,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 6
@@ -18902,18 +18909,18 @@
         "shopId": "samurai",
         "enabled": true,
         "knownPages": 100,
-        "savedPages": 93,
-        "unvisitedPages": 7,
+        "savedPages": 94,
+        "unvisitedPages": 6,
         "freshPages": 17,
-        "stalePages": 76,
+        "stalePages": 77,
         "oldestObservedAt": "2026-12-10T18:21:08.562Z",
         "catalogCards": 3052,
         "foundCards": 2752,
-        "freshCards": 772,
-        "freshNormalCards": 727,
-        "staleCards": 1980,
+        "freshCards": 763,
+        "freshNormalCards": 721,
+        "staleCards": 1989,
         "unseenCards": 300,
-        "requestsLast24h": 14,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 5
@@ -18922,18 +18929,18 @@
         "shopId": "onehappy",
         "enabled": true,
         "knownPages": 150,
-        "savedPages": 144,
-        "unvisitedPages": 6,
+        "savedPages": 145,
+        "unvisitedPages": 5,
         "freshPages": 21,
-        "stalePages": 123,
-        "oldestObservedAt": "2026-12-08T11:02:45.105Z",
+        "stalePages": 124,
+        "oldestObservedAt": "2026-12-08T11:02:55.112Z",
         "catalogCards": 3052,
-        "foundCards": 2823,
-        "freshCards": 633,
-        "freshNormalCards": 506,
-        "staleCards": 2190,
-        "unseenCards": 229,
-        "requestsLast24h": 14,
+        "foundCards": 2862,
+        "freshCards": 614,
+        "freshNormalCards": 515,
+        "staleCards": 2248,
+        "unseenCards": 190,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 8
@@ -18942,18 +18949,18 @@
         "shopId": "tierone",
         "enabled": true,
         "knownPages": 161,
-        "savedPages": 152,
-        "unvisitedPages": 9,
+        "savedPages": 153,
+        "unvisitedPages": 8,
         "freshPages": 21,
-        "stalePages": 131,
-        "oldestObservedAt": "2026-12-07T08:39:45.669Z",
+        "stalePages": 132,
+        "oldestObservedAt": "2026-12-07T23:00:37.880Z",
         "catalogCards": 3052,
-        "foundCards": 2906,
-        "freshCards": 617,
-        "freshNormalCards": 516,
-        "staleCards": 2289,
-        "unseenCards": 146,
-        "requestsLast24h": 14,
+        "foundCards": 2908,
+        "freshCards": 586,
+        "freshNormalCards": 494,
+        "staleCards": 2322,
+        "unseenCards": 144,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 9
@@ -18966,14 +18973,14 @@
         "unvisitedPages": 0,
         "freshPages": 7,
         "stalePages": 0,
-        "oldestObservedAt": "2026-12-24T01:36:57.937Z",
+        "oldestObservedAt": "2026-12-24T01:37:08.520Z",
         "catalogCards": 3052,
         "foundCards": 365,
-        "freshCards": 308,
-        "freshNormalCards": 266,
-        "staleCards": 57,
+        "freshCards": 307,
+        "freshNormalCards": 265,
+        "staleCards": 58,
         "unseenCards": 2687,
-        "requestsLast24h": 18,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 1
@@ -18986,14 +18993,14 @@
         "unvisitedPages": 0,
         "freshPages": 13,
         "stalePages": 0,
-        "oldestObservedAt": "2026-12-23T10:13:32.318Z",
+        "oldestObservedAt": "2026-12-24T01:37:53.635Z",
         "catalogCards": 3052,
-        "foundCards": 270,
-        "freshCards": 270,
-        "freshNormalCards": 85,
+        "foundCards": 271,
+        "freshCards": 271,
+        "freshNormalCards": 84,
         "staleCards": 0,
-        "unseenCards": 2782,
-        "requestsLast24h": 14,
+        "unseenCards": 2781,
+        "requestsLast24h": 20,
         "requestLimit": 20,
         "cooldownUntil": null,
         "minimumSweepDays": 1
