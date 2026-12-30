@@ -1,7 +1,10 @@
 {
   "schemaVersion": 1,
   "savedAt": "2026-12-29T23:50:31.475Z",
-  "lease": null,
+  "lease": {
+    "runId": "52695561700",
+    "until": "2026-12-31T08:33:40.538Z"
+  },
   "files": {
     ".cache/http/http.json": {
       "hosts": {
